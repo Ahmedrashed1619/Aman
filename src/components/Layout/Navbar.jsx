@@ -193,49 +193,61 @@ const Navbar = () => {
           </div>
         </div>
 
-        {/* Mobile Navigation */}
+        {/* Mobile Navigation Overlay */}
         {isMenuOpen && (
-          <div className="nav-mobile">
-            <div className="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-gradient-to-r from-gray-50 to-green-50 rounded-lg mt-2 shadow-lg">
-              {navigation.map((item) => (
-                <Link
-                  key={item.name}
-                  to={item.href}
-                  className={`block px-4 py-3 rounded-lg text-base font-medium transition-all duration-300 ${
-                    isActive(item.href)
-                      ? "bg-green-100 text-green-700 shadow-md"
-                      : "text-gray-700 hover:text-green-600 hover:bg-white hover:shadow-md"
-                  }`}
-                  onClick={() => setIsMenuOpen(false)}
-                >
-                  {item.name}
-                </Link>
-              ))}
+          <>
+            {/* Backdrop Overlay */}
+            <div
+              className="fixed inset-0 bg-black/50 backdrop-blur-sm z-[60] transition-opacity duration-300"
+              onClick={() => setIsMenuOpen(false)}
+            ></div>
 
-              {/* Mobile Contact */}
-              <div className="pt-4 border-t border-gray-200">
-                <a
-                  href="tel:+966501234567"
-                  className="flex items-center justify-center w-full px-4 py-3 bg-green-600 text-white rounded-lg hover:bg-green-700 transition-colors duration-300 shadow-lg"
-                >
-                  <svg
-                    className="w-5 h-5 mr-2"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
+            {/* Mobile Navigation Menu */}
+            <div className="nav-mobile fixed top-20 left-0 right-0 z-[70] px-4 pb-6 animate-slide-down">
+              <div className="bg-white rounded-2xl shadow-2xl border border-gray-100 overflow-hidden">
+                <div className="px-4 pt-4 pb-3 space-y-2">
+                  {navigation.map((item) => (
+                    <Link
+                      key={item.name}
+                      to={item.href}
+                      className={`block px-4 py-3 rounded-xl text-base font-medium transition-all duration-300 ${
+                        isActive(item.href)
+                          ? "bg-green-600 text-white shadow-lg transform scale-105"
+                          : "text-gray-700 hover:text-green-600 hover:bg-green-50 hover:shadow-md"
+                      }`}
+                      onClick={() => setIsMenuOpen(false)}
+                    >
+                      {item.name}
+                    </Link>
+                  ))}
+                </div>
+
+                {/* Mobile Contact */}
+                <div className="px-4 pt-4 pb-4 border-t border-gray-100">
+                  <a
+                    href="tel:+966501234567"
+                    className="flex items-center justify-center w-full px-4 py-3 bg-gradient-to-r from-green-600 to-green-700 text-white rounded-xl hover:from-green-700 hover:to-green-800 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:scale-105"
+                    onClick={() => setIsMenuOpen(false)}
                   >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
-                    />
-                  </svg>
-                  <span className="font-semibold">800-24325</span>
-                </a>
+                    <svg
+                      className="w-5 h-5 mr-2"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        strokeWidth={2}
+                        d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
+                      />
+                    </svg>
+                    <span className="font-semibold">800-24325</span>
+                  </a>
+                </div>
               </div>
             </div>
-          </div>
+          </>
         )}
       </div>
     </header>
