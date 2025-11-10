@@ -1,142 +1,79 @@
-import { useState } from "react";
-
 const Contact = () => {
-  const [formData, setFormData] = useState({
-    name: "",
-    email: "",
-    subject: "",
-    message: "",
-  });
-
-  const handleChange = (e) => {
-    setFormData({
-      ...formData,
-      [e.target.name]: e.target.value,
-    });
-  };
-
-  const handleSubmit = (e) => {
-    e.preventDefault();
-    // Handle form submission here
-    console.log("Form submitted:", formData);
-    alert("Message sent successfully!");
-    setFormData({ name: "", email: "", subject: "", message: "" });
-  };
-
   return (
-    <div className="min-h-screen py-20">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+    <div className="min-h-screen py-6 sm:py-8 md:py-12 lg:py-20 bg-gradient-to-b from-gray-50 to-white">
+      <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
         {/* Header */}
-        <div className="text-center mb-16">
-          <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
-            Contact Us
+        <div className="text-center mb-10 sm:mb-12 md:mb-16">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 sm:mb-6">
+            <span className="text-green-600 relative inline-block">
+              Contact
+              <span className="absolute bottom-0 left-0 w-full h-1 bg-green-600 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300"></span>
+            </span>{" "}
+            <span className="text-gray-900">Us</span>
           </h1>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+          <p className="text-sm sm:text-base md:text-lg text-gray-600 max-w-3xl mx-auto leading-relaxed">
             We're here to help. Contact us and we'll get back to you as soon as
             possible
           </p>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
-          {/* Contact Form */}
-          <div className="bg-white p-8 rounded-lg shadow-lg">
-            <h2 className="text-2xl font-bold text-gray-900 mb-6">
-              Send us a message
-            </h2>
-            <form onSubmit={handleSubmit} className="space-y-6">
-              <div>
-                <label
-                  htmlFor="name"
-                  className="block text-sm font-medium text-gray-700 mb-2"
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 md:gap-10 lg:gap-12">
+          {/* Google Map */}
+          <div className="bg-white rounded-xl shadow-xl overflow-hidden border border-gray-100 hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1">
+            <div className="bg-gradient-to-r from-green-600 to-green-700 p-4 sm:p-6">
+              <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-white flex items-center">
+                <svg
+                  className="w-6 h-6 sm:w-7 sm:h-7 md:w-8 md:h-8 mr-3"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
                 >
-                  Full Name
-                </label>
-                <input
-                  type="text"
-                  id="name"
-                  name="name"
-                  value={formData.name}
-                  onChange={handleChange}
-                  required
-                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-transparent transition-colors duration-200"
-                  placeholder="Enter your full name"
-                />
-              </div>
-
-              <div>
-                <label
-                  htmlFor="email"
-                  className="block text-sm font-medium text-gray-700 mb-2"
-                >
-                  Email Address
-                </label>
-                <input
-                  type="email"
-                  id="email"
-                  name="email"
-                  value={formData.email}
-                  onChange={handleChange}
-                  required
-                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-transparent transition-colors duration-200"
-                  placeholder="Enter your email address"
-                />
-              </div>
-
-              <div>
-                <label
-                  htmlFor="subject"
-                  className="block text-sm font-medium text-gray-700 mb-2"
-                >
-                  Subject
-                </label>
-                <input
-                  type="text"
-                  id="subject"
-                  name="subject"
-                  value={formData.subject}
-                  onChange={handleChange}
-                  required
-                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-transparent transition-colors duration-200"
-                  placeholder="Enter message subject"
-                />
-              </div>
-
-              <div>
-                <label
-                  htmlFor="message"
-                  className="block text-sm font-medium text-gray-700 mb-2"
-                >
-                  Message
-                </label>
-                <textarea
-                  id="message"
-                  name="message"
-                  value={formData.message}
-                  onChange={handleChange}
-                  required
-                  rows={6}
-                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-transparent transition-colors duration-200"
-                  placeholder="Enter your message here..."
-                />
-              </div>
-
-              <button type="submit" className="w-full btn-primary py-3 text-lg">
-                Send Message
-              </button>
-            </form>
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={2}
+                    d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
+                  />
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={2}
+                    d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
+                  />
+                </svg>
+                Our Location
+              </h2>
+            </div>
+            <div className="w-full h-[300px] sm:h-[400px] md:h-[500px] relative">
+              <div className="absolute inset-0 bg-gradient-to-br from-green-50/50 to-transparent pointer-events-none z-10"></div>
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3622.1234567890123!2d46.6753!3d24.7136!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e2f03890d489399%3A0xba974d1c98e79fd5!2sKing%20Fahd%20Rd%2C%20Al%20Olaya%2C%20Riyadh%2012231%2C%20Saudi%20Arabia!5e0!3m2!1sen!2sae!4v1234567890123!5m2!1sen!2sae"
+                width="100%"
+                height="100%"
+                style={{ border: 0 }}
+                allowFullScreen=""
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                title="Our Location - King Fahd Road, Al Olaya, Riyadh, Saudi Arabia"
+                className="w-full h-full"
+              ></iframe>
+            </div>
           </div>
 
           {/* Contact Information */}
-          <div className="space-y-8">
-            <div className="bg-white p-8 rounded-lg shadow-lg">
-              <h2 className="text-2xl font-bold text-gray-900 mb-6">
-                Contact Information
-              </h2>
-              <div className="space-y-6">
-                <div className="flex items-start">
-                  <div className="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mr-4">
+          <div className="space-y-6 sm:space-y-7 md:space-y-8">
+            <div className="bg-white p-4 sm:p-6 md:p-8 rounded-xl shadow-xl border border-gray-100 hover:shadow-2xl transition-all duration-300">
+              <div className="flex items-center mb-4 sm:mb-5 md:mb-6">
+                <div className="w-1 h-8 sm:h-10 bg-gradient-to-b from-green-600 to-green-700 rounded-full mr-3"></div>
+                <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900">
+                  Contact Information
+                </h2>
+              </div>
+              <div className="space-y-4 sm:space-y-5 md:space-y-6">
+                <div className="flex items-start group hover:bg-green-50 p-3 sm:p-4 rounded-lg transition-all duration-300 cursor-pointer">
+                  <div className="w-12 h-12 sm:w-14 sm:h-14 bg-gradient-to-br from-green-500 to-green-600 rounded-xl flex items-center justify-center mr-3 sm:mr-4 flex-shrink-0 shadow-lg group-hover:shadow-xl group-hover:scale-110 transition-all duration-300">
                     <svg
-                      className="w-6 h-6 text-green-600"
+                      className="w-6 h-6 sm:w-7 sm:h-7 text-white"
                       fill="none"
                       stroke="currentColor"
                       viewBox="0 0 24 24"
@@ -149,19 +86,29 @@ const Contact = () => {
                       />
                     </svg>
                   </div>
-                  <div>
-                    <h3 className="text-lg font-semibold text-gray-900 mb-1">
+                  <div className="flex-1">
+                    <h3 className="text-base sm:text-lg md:text-xl font-semibold text-gray-900 mb-1 sm:mb-2 group-hover:text-green-600 transition-colors duration-300">
                       Email Address
                     </h3>
-                    <p className="text-gray-600">info@aman.com</p>
-                    <p className="text-gray-600">support@aman.com</p>
+                    <a
+                      href="mailto:info@aman.com"
+                      className="block text-sm sm:text-base text-gray-600 hover:text-green-600 transition-colors duration-300"
+                    >
+                      info@aman.com
+                    </a>
+                    <a
+                      href="mailto:support@aman.com"
+                      className="block text-sm sm:text-base text-gray-600 hover:text-green-600 transition-colors duration-300"
+                    >
+                      support@aman.com
+                    </a>
                   </div>
                 </div>
 
-                <div className="flex items-start">
-                  <div className="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mr-4">
+                <div className="flex items-start group hover:bg-green-50 p-3 sm:p-4 rounded-lg transition-all duration-300 cursor-pointer">
+                  <div className="w-12 h-12 sm:w-14 sm:h-14 bg-gradient-to-br from-green-500 to-green-600 rounded-xl flex items-center justify-center mr-3 sm:mr-4 flex-shrink-0 shadow-lg group-hover:shadow-xl group-hover:scale-110 transition-all duration-300">
                     <svg
-                      className="w-6 h-6 text-green-600"
+                      className="w-6 h-6 sm:w-7 sm:h-7 text-white"
                       fill="none"
                       stroke="currentColor"
                       viewBox="0 0 24 24"
@@ -174,19 +121,29 @@ const Contact = () => {
                       />
                     </svg>
                   </div>
-                  <div>
-                    <h3 className="text-lg font-semibold text-gray-900 mb-1">
+                  <div className="flex-1">
+                    <h3 className="text-base sm:text-lg md:text-xl font-semibold text-gray-900 mb-1 sm:mb-2 group-hover:text-green-600 transition-colors duration-300">
                       Phone
                     </h3>
-                    <p className="text-gray-600">+966 50 123 4567</p>
-                    <p className="text-gray-600">+966 11 234 5678</p>
+                    <a
+                      href="tel:+966501234567"
+                      className="block text-sm sm:text-base text-gray-600 hover:text-green-600 transition-colors duration-300"
+                    >
+                      +966 50 123 4567
+                    </a>
+                    <a
+                      href="tel:+966112345678"
+                      className="block text-sm sm:text-base text-gray-600 hover:text-green-600 transition-colors duration-300"
+                    >
+                      +966 11 234 5678
+                    </a>
                   </div>
                 </div>
 
-                <div className="flex items-start">
-                  <div className="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mr-4">
+                <div className="flex items-start group hover:bg-green-50 p-3 sm:p-4 rounded-lg transition-all duration-300 cursor-pointer">
+                  <div className="w-12 h-12 sm:w-14 sm:h-14 bg-gradient-to-br from-green-500 to-green-600 rounded-xl flex items-center justify-center mr-3 sm:mr-4 flex-shrink-0 shadow-lg group-hover:shadow-xl group-hover:scale-110 transition-all duration-300">
                     <svg
-                      className="w-6 h-6 text-green-600"
+                      className="w-6 h-6 sm:w-7 sm:h-7 text-white"
                       fill="none"
                       stroke="currentColor"
                       viewBox="0 0 24 24"
@@ -205,12 +162,14 @@ const Contact = () => {
                       />
                     </svg>
                   </div>
-                  <div>
-                    <h3 className="text-lg font-semibold text-gray-900 mb-1">
+                  <div className="flex-1">
+                    <h3 className="text-base sm:text-lg md:text-xl font-semibold text-gray-900 mb-1 sm:mb-2 group-hover:text-green-600 transition-colors duration-300">
                       Address
                     </h3>
-                    <p className="text-gray-600">Riyadh, Saudi Arabia</p>
-                    <p className="text-gray-600">
+                    <p className="text-sm sm:text-base text-gray-600">
+                      Riyadh, Saudi Arabia
+                    </p>
+                    <p className="text-sm sm:text-base text-gray-600">
                       King Fahd Road, Al Olaya District
                     </p>
                   </div>
@@ -218,14 +177,52 @@ const Contact = () => {
               </div>
             </div>
 
-            <div className="bg-green-50 p-8 rounded-lg">
-              <h3 className="text-xl font-bold text-gray-900 mb-4">
-                Working Hours
-              </h3>
-              <div className="space-y-2 text-gray-700">
-                <p>Sunday - Thursday: 9:00 AM - 6:00 PM</p>
-                <p>Friday: 2:00 PM - 6:00 PM</p>
-                <p>Saturday: Closed</p>
+            <div className="bg-gradient-to-br from-green-50 via-green-50/50 to-white p-4 sm:p-6 md:p-8 rounded-xl shadow-xl border border-green-100 hover:shadow-2xl transition-all duration-300">
+              <div className="flex items-center mb-3 sm:mb-4">
+                <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-green-500 to-green-600 rounded-lg flex items-center justify-center mr-3 shadow-lg">
+                  <svg
+                    className="w-5 h-5 sm:w-6 sm:h-6 text-white"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      strokeWidth={2}
+                      d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+                    />
+                  </svg>
+                </div>
+                <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-900">
+                  Working Hours
+                </h3>
+              </div>
+              <div className="space-y-3 sm:space-y-4">
+                <div className="flex items-center p-2 sm:p-3 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300">
+                  <div className="w-2 h-2 bg-green-500 rounded-full mr-3 flex-shrink-0"></div>
+                  <p className="text-sm sm:text-base text-gray-700 font-medium">
+                    Sunday - Thursday:{" "}
+                    <span className="text-green-600 font-semibold">
+                      9:00 AM - 6:00 PM
+                    </span>
+                  </p>
+                </div>
+                <div className="flex items-center p-2 sm:p-3 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300">
+                  <div className="w-2 h-2 bg-green-500 rounded-full mr-3 flex-shrink-0"></div>
+                  <p className="text-sm sm:text-base text-gray-700 font-medium">
+                    Friday:{" "}
+                    <span className="text-green-600 font-semibold">
+                      2:00 PM - 6:00 PM
+                    </span>
+                  </p>
+                </div>
+                <div className="flex items-center p-2 sm:p-3 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300">
+                  <div className="w-2 h-2 bg-gray-400 rounded-full mr-3 flex-shrink-0"></div>
+                  <p className="text-sm sm:text-base text-gray-700 font-medium">
+                    Saturday: <span className="text-gray-500">Closed</span>
+                  </p>
+                </div>
               </div>
             </div>
           </div>

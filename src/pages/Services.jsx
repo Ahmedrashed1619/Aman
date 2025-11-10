@@ -363,7 +363,7 @@ const Services = () => {
     <div className="min-h-screen">
       {/* Hero Section */}
       <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
-        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-sm mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
+        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 md:gap-12">
             {/* Left Section - Text Content */}
             <div className="order-2 lg:order-1">
@@ -428,7 +428,7 @@ const Services = () => {
               <figure className="relative w-full">
                 <div className="relative w-full h-full min-h-[250px] sm:min-h-[300px] md:min-h-[400px] xl:min-h-[450px] rounded-lg overflow-hidden">
                   <img
-                    src="/checkanycar.webp"
+                    src="/aman.webp"
                     alt="Mobile Car Service"
                     className="w-full h-full object-cover rounded-lg"
                     loading="lazy"
@@ -445,20 +445,19 @@ const Services = () => {
 
       {/* Professional Mobile Car Service Section */}
       <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
-        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-sm mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
+        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="text-center mb-6 sm:mb-8">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-6 leading-tight">
               Professional Mobile Car Service At Home in Dubai |{" "}
               <span className="text-green-600">Doorstep Car Servicing</span>
             </h2>
             <p className="text-[12px] sm:text-sm md:text-base text-gray-700 leading-relaxed">
-              At CheckAnyCar, we believe car servicing should be simple,
-              transparent, & stress-free. That is why we bring our expertise
-              straight to your doorstep. Whether you're at home, in the office,
-              or managing a busy schedule, our{" "}
-              <strong>mobile car service Dubai</strong> ensures your vehicle
-              gets the attention it deserves—without the hassle of visiting a
-              workshop. Our goal is to make{" "}
+              At Aman, we believe car servicing should be simple, transparent, &
+              stress-free. That is why we bring our expertise straight to your
+              doorstep. Whether you're at home, in the office, or managing a
+              busy schedule, our <strong>mobile car service Dubai</strong>{" "}
+              ensures your vehicle gets the attention it deserves—without the
+              hassle of visiting a workshop. Our goal is to make{" "}
               <strong>doorstep car service UAE</strong> as reliable and
               professional as a traditional service center, but with added
               convenience.
@@ -469,7 +468,7 @@ const Services = () => {
 
       {/* Why Customers Love Our Doorstep Mobile Car Service */}
       <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
-        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-sm mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
+        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="text-center mb-6 sm:mb-8">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-3 sm:mb-4 leading-tight">
               Why <span className="text-green-600">Customers ❤️</span> Our
@@ -508,7 +507,7 @@ const Services = () => {
 
       {/* Comprehensive Home Car Service in Dubai */}
       <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
-        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-sm mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
+        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 md:gap-12">
             {/* Text Content */}
             <div className="order-2 lg:order-1">
@@ -517,7 +516,7 @@ const Services = () => {
                 <span className="text-green-600">Car Service</span> in Dubai
               </h1>
               <p className="text-[12px] sm:text-sm md:text-base text-gray-700 leading-relaxed mb-6 sm:mb-8">
-                At CheckAnyCar, we know that convenience matters just as much as
+                At Aman, we know that convenience matters just as much as
                 quality when it comes to car care. That's why our{" "}
                 <strong>home car service Dubai</strong> is designed to give you
                 the best of both worlds. Instead of taking time out of your
@@ -528,9 +527,8 @@ const Services = () => {
                 advanced equipment and genuine parts, so you can trust that your
                 car is in safe hands. We've built our service model around one
                 simple idea: you shouldn't have to choose between convenience
-                and quality. With CheckAnyCar, your car gets expert attention at
-                your doorstep, and you get to carry on with your day
-                uninterrupted.
+                and quality. With Aman, your car gets expert attention at your
+                doorstep, and you get to carry on with your day uninterrupted.
               </p>
               <Link
                 to="/contact"
@@ -557,7 +555,7 @@ const Services = () => {
 
       {/* Our Minor Mobile Car Service Packages in UAE */}
       <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
-        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-sm mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
+        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="text-center mb-6 sm:mb-8">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-6 leading-tight">
               Our Minor Mobile{" "}
@@ -565,9 +563,9 @@ const Services = () => {
               UAE
             </h2>
             <p className="text-[12px] sm:text-sm md:text-base text-gray-600">
-              Every car has unique needs, and so do our customers. At
-              CheckAnyCar, we've designed minor car service package in UAE to
-              fit different requirements.
+              Every car has unique needs, and so do our customers. At Aman,
+              we've designed minor car service package in UAE to fit different
+              requirements.
             </p>
           </div>
 
@@ -599,7 +597,7 @@ const Services = () => {
 
       {/* Service Areas Mobile Car Service Coverage */}
       <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
-        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-sm mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
+        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="text-center mb-6 sm:mb-8">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-6 leading-tight">
               Service Areas <span className="text-green-600">Mobile Car</span>{" "}
@@ -611,9 +609,9 @@ const Services = () => {
             {/* Left Section - Text */}
             <div className="order-2 lg:order-1">
               <p className="text-[12px] sm:text-sm md:text-base text-gray-700 mb-6 sm:mb-8 leading-relaxed">
-                CheckAnyCar is proud to serve customers across Dubai with our
-                mobile car service. Our team covers key locations, ensuring
-                timely support wherever you are:
+                Aman is proud to serve customers across Dubai with our mobile
+                car service. Our team covers key locations, ensuring timely
+                support wherever you are:
               </p>
 
               <ul className="space-y-3 sm:space-y-4 mb-6 sm:mb-8">
@@ -690,7 +688,7 @@ const Services = () => {
 
       {/* How Our Home Car Service in Dubai Process Works */}
       <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
-        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-sm mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
+        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="text-center mb-6 sm:mb-8">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-6 leading-tight">
               How Our Home Car Service in Dubai Process Works
@@ -729,7 +727,7 @@ const Services = () => {
 
       {/* Expert Tips & Car Care Resources */}
       <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
-        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-sm mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
+        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 md:gap-12">
             {/* Text Content */}
             <div className="order-2 lg:order-1">
@@ -739,12 +737,12 @@ const Services = () => {
                 Service In Dubai
               </h2>
               <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed">
-                At CheckAnyCar, we don't just service your car—we guide you on
-                how to maintain it between visits. Regular oil changes,
-                monitoring tire pressure, and keeping an eye on warning lights
-                can extend the life of your vehicle. We also publish resources
-                to help car owners in Dubai understand seasonal challenges, such
-                as protecting engines during extreme heat or maintaining battery
+                At Aman, we don't just service your car—we guide you on how to
+                maintain it between visits. Regular oil changes, monitoring tire
+                pressure, and keeping an eye on warning lights can extend the
+                life of your vehicle. We also publish resources to help car
+                owners in Dubai understand seasonal challenges, such as
+                protecting engines during extreme heat or maintaining battery
                 health in humid conditions. Our goal is to empower you with
                 knowledge so that your car stays dependable all year.
               </p>
@@ -767,7 +765,7 @@ const Services = () => {
 
       {/* Get Zero-Stress Services at Doorstep */}
       <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
-        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-sm mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
+        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="text-center mb-6 sm:mb-8">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-3 sm:mb-4 leading-tight">
               Get <span className="text-green-600">Zero-Stress</span> Services
@@ -799,7 +797,7 @@ const Services = () => {
 
       {/* Why Choose Our Doorstep Car Servicing in UAE */}
       <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
-        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-sm mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
+        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="text-center mb-6 sm:mb-8">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-6 leading-tight">
               Why Choose Our Doorstep{" "}
@@ -807,7 +805,7 @@ const Services = () => {
             </h2>
             <p className="text-[12px] sm:text-sm md:text-base text-gray-700 leading-relaxed mb-12">
               <Link to="/contact" className="text-green-600 hover:underline">
-                CheckAnyCar
+                Aman
               </Link>{" "}
               isn't just another car service provider—we are your trusted
               partner in vehicle care. Here is why customers rely on us:
@@ -856,7 +854,7 @@ const Services = () => {
               <p className="text-[12px] sm:text-sm md:text-base text-gray-700 leading-relaxed">
                 When you select{" "}
                 <Link to="/contact" className="text-green-600 hover:underline">
-                  CheckAnyCar
+                  Aman
                 </Link>
                 , you're not just booking a service—you're investing in a
                 smoother, safer driving experience.
@@ -868,7 +866,7 @@ const Services = () => {
 
       {/* Book Your Mobile Car Service Now & Pay Later */}
       <section className="bg-gray-100 py-6 sm:py-8 md:py-12 lg:py-16">
-        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-sm mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
+        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="text-center">
             <h2 className="text-2xl sm:text-3xl md:text-4xl xl:text-5xl font-bold text-gray-900 mb-3 sm:mb-4 leading-tight">
               Book Your Mobile Car Service Now{" "}
@@ -879,10 +877,10 @@ const Services = () => {
             </p>
             <p className="text-sm sm:text-base md:text-lg text-gray-700 mb-6 sm:mb-8 leading-relaxed max-w-6xl mx-auto">
               Your car deserves professional care, and you deserve peace of
-              mind. With CheckAnyCar, you get both—delivered straight to your
-              doorstep. We make sure every vehicle receives expert attention.
-              Book your home car service in Dubai today and let CheckAnyCar keep
-              you moving with confidence. We also provide{" "}
+              mind. With Aman, you get both—delivered straight to your doorstep.
+              We make sure every vehicle receives expert attention. Book your
+              home car service in Dubai today and let Aman keep you moving with
+              confidence. We also provide{" "}
               <Link to="/contact" className="text-green-600 hover:underline">
                 pre-delivery inspection in dubai
               </Link>

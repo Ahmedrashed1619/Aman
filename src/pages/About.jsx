@@ -1,7 +1,7 @@
 const About = () => {
   return (
     <div className="min-h-screen py-6 sm:py-8 md:py-12 lg:py-20">
-      <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-sm mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
+      <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-10 sm:mb-12 md:mb-16">
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 sm:mb-6">
@@ -18,7 +18,7 @@ const About = () => {
               <div className="relative w-full h-full min-h-[250px] sm:min-h-[300px] md:min-h-[400px] rounded-lg overflow-hidden">
                 <img
                   src="/about.webp"
-                  alt="About CheckAnyCar - Modern office buildings"
+                  alt="About Aman - Modern office buildings"
                   className="w-full h-full min-h-[250px] sm:min-h-[300px] md:min-h-[400px] object-cover rounded-lg"
                   loading="lazy"
                 />
@@ -32,18 +32,18 @@ const About = () => {
               </h4>
               <div className="space-y-4 sm:space-y-5 text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed">
                 <p>
-                  CheckAnyCar was established by NubiaCars FZCO, a renowned
-                  entity with extensive experience in exporting new and used
-                  vehicles worldwide. With two operational offices, we have
-                  built a reputation for excellence in quality control, a
-                  critical component in fulfilling our clients' requirements.
+                  Aman was established by NubiaCars FZCO, a renowned entity with
+                  extensive experience in exporting new and used vehicles
+                  worldwide. With two operational offices, we have built a
+                  reputation for excellence in quality control, a critical
+                  component in fulfilling our clients' requirements.
                 </p>
                 <p>
-                  Leveraging our expertise, CheckAnyCar aims to assist
-                  individuals across Dubai and globally in acquiring vehicles
-                  that are free from fraud, scams, and non-GCC specifications.
-                  Our commitment is to ensure transparency and trust in every
-                  vehicle transaction.
+                  Leveraging our expertise, Aman aims to assist individuals
+                  across Dubai and globally in acquiring vehicles that are free
+                  from fraud, scams, and non-GCC specifications. Our commitment
+                  is to ensure transparency and trust in every vehicle
+                  transaction.
                 </p>
               </div>
             </div>
@@ -58,8 +58,8 @@ const About = () => {
                 Vision
               </h3>
               <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed mx-auto">
-                At CheckAnyCar, our vision is to empower individuals in Dubai
-                and worldwide to make informed car-buying decisions by providing
+                At Aman, our vision is to empower individuals in Dubai and
+                worldwide to make informed car-buying decisions by providing
                 transparent, reliable, and mobile vehicle inspections, ensuring
                 every purchase is free from fraud and meets the highest quality
                 standards.
@@ -78,7 +78,7 @@ const About = () => {
               </h4>
               <div className="space-y-4 sm:space-y-5 text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed">
                 <p>
-                  At CheckAnyCar, our mission is to provide meticulous vehicle
+                  At Aman, our mission is to provide meticulous vehicle
                   inspections that cover a broad spectrum of critical
                   assessments. We strive to be the trusted choice for
                   individuals, dealerships, and businesses seeking transparency

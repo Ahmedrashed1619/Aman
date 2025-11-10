@@ -3,6 +3,9 @@ export default {
   content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"],
   theme: {
     extend: {
+      screens: {
+        nav: "1080px",
+      },
       colors: {
         primary: {
           50: "#f0fdf4",

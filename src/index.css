@@ -30,3 +30,32 @@
     @apply bg-gray-200 hover:bg-gray-300 text-gray-800 font-medium py-2 px-4 rounded-lg transition-colors duration-200;
   }
 }
+
+/* Custom breakpoint for navigation at 1080px */
+@media (min-width: 1080px) {
+  .nav-desktop {
+    display: block !important;
+  }
+  
+  .nav-desktop-flex {
+    display: flex !important;
+  }
+  
+  .nav-mobile {
+    display: none !important;
+  }
+}
+
+@media (max-width: 1080px) {
+  .nav-desktop {
+    display: none !important;
+  }
+  
+  .nav-desktop-flex {
+    display: none !important;
+  }
+  
+  .nav-mobile {
+    display: block !important;
+  }
+}

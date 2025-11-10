@@ -12,7 +12,7 @@ const Home = () => {
     <div className="min-h-screen">
       {/* Hero Section */}
       <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
-        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-sm mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
+        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 lg:gap-12">
             {/* Left Section - Text Content */}
             <div className="order-2 lg:order-1 flex flex-col justify-center">
@@ -106,7 +106,7 @@ const Home = () => {
 
       {/* Why Pre-Purchase Inspection Important Section */}
       <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
-        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-sm mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
+        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="text-center mb-10 sm:mb-12 md:mb-16">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-3 sm:mb-4 leading-tight">
               Why is a <span className="text-green-600">Pre-Purchase</span>{" "}
@@ -186,7 +186,7 @@ const Home = () => {
 
       {/* 3 Simple Steps Section */}
       <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
-        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-sm mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
+        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="text-center mb-10 sm:mb-12 md:mb-16">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-3 sm:mb-4 leading-tight">
               Get Your{" "}
@@ -285,7 +285,7 @@ const Home = () => {
 
       {/* Trusted Partner Section */}
       <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
-        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-sm mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
+        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="text-center">
             <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-6 sm:mb-8 leading-tight">
               Your Trusted Partner for Used Car{" "}
@@ -296,11 +296,11 @@ const Home = () => {
               Purchasing a used car in Dubai can be an excellent investment but
               comes with risks. Hidden mechanical issues, past accidents, or
               concealed defects can turn your dream car into a costly nightmare.
-              At CheckAnyCar, we provide comprehensive Pre-Purchase Car
-              Inspection (PPI) services to ensure you make an informed decision.
-              Our AI Powered Inspection technology offers detailed, accurate
-              reports, while our expert vehicle inspection services in Dubai
-              provide on-the-spot assessments. We also offer the convenience of
+              At Aman, we provide comprehensive Pre-Purchase Car Inspection
+              (PPI) services to ensure you make an informed decision. Our AI
+              Powered Inspection technology offers detailed, accurate reports,
+              while our expert vehicle inspection services in Dubai provide
+              on-the-spot assessments. We also offer the convenience of
               inspection at doorstep, allowing you to have your car thoroughly
               inspected wherever you are.
             </p>
@@ -310,7 +310,7 @@ const Home = () => {
 
       {/* What is Pre-Purchase Inspection Section */}
       <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
-        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-sm mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
+        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="mb-8 sm:mb-10 md:mb-12 text-center">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-5 leading-tight">
               What is a Pre-Purchase{" "}
@@ -376,15 +376,15 @@ const Home = () => {
 
       {/* Why Choose Our Vehicle Inspection Services Section */}
       <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
-        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-sm mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
+        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="mb-8 sm:mb-10 md:mb-12 text-center">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-5 leading-tight">
               Why Choose Our Vehicle Inspection{" "}
               <span className="text-green-600">Services in Dubai?</span>
             </h2>
             <p className="text-[12px] sm:text-sm md:text-base text-gray-700 leading-relaxed">
-              At <strong>CheckAnyCar</strong>, we prioritize transparency and
-              quality. Here's why we are the preferred choice for{" "}
+              At <strong>Aman</strong>, we prioritize transparency and quality.
+              Here's why we are the preferred choice for{" "}
               <strong>vehicle inspection services in Dubai</strong>:
             </p>
           </div>
@@ -460,7 +460,7 @@ const Home = () => {
 
       {/* Mobile Car Inspection Service Section */}
       <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
-        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-sm mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
+        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="mb-8 sm:mb-10 md:mb-12 text-center">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-5 leading-tight">
               Mobile Car Inspection Service{" "}
@@ -562,7 +562,7 @@ const Home = () => {
 
       {/* Book Car PPI Service Section */}
       <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
-        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-sm mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
+        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="mb-8 sm:mb-10 md:mb-12 text-center">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-5 leading-tight">
               Book Car PPI{" "}
@@ -613,8 +613,8 @@ const Home = () => {
                 ))}
               </ul>
               <p className="text-[12px] sm:text-sm md:text-base text-gray-700 leading-relaxed">
-                With <strong>CheckAnyCar</strong>, you can book your PPI service
-                online in just a few clicks!
+                With <strong>Aman</strong>, you can book your PPI service online
+                in just a few clicks!
               </p>
             </div>
           </div>
@@ -623,7 +623,7 @@ const Home = () => {
 
       {/* Benefits of Mobile Car Inspections Section */}
       <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
-        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-sm mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
+        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="text-center mb-10 sm:mb-12 md:mb-16">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-3 sm:mb-4 leading-tight">
               Benefits of Mobile{" "}
@@ -762,7 +762,7 @@ const Home = () => {
 
       {/* How Does Pre-Purchase Car Inspection Work Section */}
       <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
-        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-sm mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
+        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="mb-8 sm:mb-10 md:mb-12 text-center">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-5 leading-tight">
               How Does a Pre-Purchase{" "}
@@ -821,7 +821,7 @@ const Home = () => {
 
       {/* Areas We Serve Section */}
       <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
-        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-sm mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
+        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="mb-8 sm:mb-10 md:mb-12 text-center">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-5 leading-tight">
               Areas We Serve <span className="text-green-600">in Dubai</span>
@@ -873,7 +873,7 @@ const Home = () => {
                 ))}
               </ul>
               <p className="text-[12px] sm:text-sm md:text-base text-gray-700 leading-relaxed">
-                No matter where you are, <strong>CheckAnyCar</strong> ensures a
+                No matter where you are, <strong>Aman</strong> ensures a
                 seamless inspection experience.
               </p>
             </div>
@@ -883,7 +883,7 @@ const Home = () => {
 
       {/* Book Your Pre-Purchase Car Inspection Today Section */}
       <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
-        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-sm mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
+        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto text-center">
             <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-6 sm:mb-8 leading-tight">
               Book Your Pre-Purchase{" "}
@@ -891,7 +891,7 @@ const Home = () => {
             </h2>
             <p className="text-[12px] sm:text-sm md:text-base text-gray-700 leading-relaxed mb-8 sm:mb-10">
               Don't take risks when buying a used car in Dubai. Let{" "}
-              <strong>CheckAnyCar</strong> provide a{" "}
+              <strong>Aman</strong> provide a{" "}
               <strong>comprehensive vehicle inspection</strong> to ensure you
               make a wise investment.{" "}
               <strong>Book your inspection today!</strong>
