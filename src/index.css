@@ -75,3 +75,30 @@
 .animate-slide-down {
   animation: slide-down 0.3s ease-out;
 }
+
+/* WhatsApp Button Animations */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* WhatsApp Button Styles */
+.whatsapp-button {
+  transition: all 0.3s ease;
+}
+
+.whatsapp-button:hover .animate-ping {
+  animation-duration: 1s;
+}
+
+.whatsapp-button:hover .animate-pulse {
+  animation-duration: 2s;
+}
