@@ -21,15 +21,19 @@ const Navbar = () => {
           {/* Logo */}
           <div className="flex-shrink-0">
             <Link to="/" className="flex items-center group">
-              <div className="h-12 w-12 bg-gradient-to-br from-green-500 to-green-700 rounded-xl flex items-center justify-center shadow-lg group-hover:shadow-xl transition-all duration-300 group-hover:scale-105">
+              {/* <div className="h-12 w-12 bg-gradient-to-br from-green-500 to-green-700 rounded-xl flex items-center justify-center shadow-lg group-hover:shadow-xl transition-all duration-300 group-hover:scale-105">
                 <span className="text-white font-bold text-xl">A</span>
               </div>
               <div className="ml-2">
                 <span className="text-2xl font-bold text-gray-900 group-hover:text-green-600 transition-colors duration-300">
                   Aman
                 </span>
-                {/* <p className="text-xs text-gray-500 font-medium">Professional Services</p> */}
-              </div>
+              </div> */}
+              <img
+                src="/logo.webp"
+                alt="Aman Al Nukhba Logo"
+                className="sm:h-16 h-12 w-auto object-contain group-hover:scale-105 transition-transform duration-300"
+              />
             </Link>
           </div>
 

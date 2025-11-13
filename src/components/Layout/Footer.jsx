@@ -8,10 +8,15 @@ const Footer = () => {
           {/* Company Info */}
           <div className="col-span-1 md:col-span-2">
             <div className="flex items-center mb-4">
-              <div className="h-8 w-8 bg-green-600 rounded-lg flex items-center justify-center">
+              {/* <div className="h-8 w-8 bg-green-600 rounded-lg flex items-center justify-center">
                 <span className="text-white font-bold text-lg">A</span>
               </div>
-              <span className="ml-3 text-xl font-bold">Aman</span>
+              <span className="ml-3 text-xl font-bold">Aman</span> */}
+              <img
+                src="/logo.webp"
+                alt="Aman Al Nukhba Logo"
+                className="sm:h-20 h-16 w-auto object-contain"
+              />
             </div>
             <p className="text-gray-300 mb-4 max-w-md">
               Professional React project built with the latest technologies and
@@ -151,7 +156,10 @@ const Footer = () => {
             <div className="space-y-2 text-gray-300">
               <p>📧 Amanalnukhba@gmail.com</p>
               <p>📞 (06) 535 6383</p>
-              <p>📍 Sharjah - Al Ruqa Al Hamra - Al Weam Center - Opposite Souq Al Haraj - Shop No. 8</p>
+              <p>
+                📍 Sharjah - Al Ruqa Al Hamra - Al Weam Center - Opposite Souq
+                Al Haraj - Shop No. 8
+              </p>
             </div>
           </div>
         </div>
