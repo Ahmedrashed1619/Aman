@@ -13,9 +13,9 @@ const Footer = () => {
               </div>
               <span className="ml-3 text-xl font-bold">Aman</span> */}
               <img
-                src="/logo.webp"
+                src="/logo.png"
                 alt="Aman Al Nukhba Logo"
-                className="sm:h-20 h-16 w-auto object-contain"
+                className="h-24 w-auto object-contain"
               />
             </div>
             <p className="text-gray-300 mb-4 max-w-md">

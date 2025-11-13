@@ -14,6 +14,12 @@
   
   html {
     scroll-behavior: smooth;
+    scroll-padding-top: 0;
+  }
+  
+  /* Enhanced smooth scrolling */
+  * {
+    scroll-behavior: inherit;
   }
 }
 
