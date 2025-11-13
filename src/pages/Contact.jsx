@@ -47,14 +47,14 @@ const Contact = () => {
             <div className="w-full h-[300px] sm:h-[400px] md:h-[500px] relative">
               <div className="absolute inset-0 bg-gradient-to-br from-green-50/50 to-transparent pointer-events-none z-10"></div>
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3622.1234567890123!2d46.6753!3d24.7136!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e2f03890d489399%3A0xba974d1c98e79fd5!2sKing%20Fahd%20Rd%2C%20Al%20Olaya%2C%20Riyadh%2012231%2C%20Saudi%20Arabia!5e0!3m2!1sen!2sae!4v1234567890123!5m2!1sen!2sae"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3605.610888960841!2d55.477090878448955!3d25.350834967757923!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f58a4cdb4229d%3A0xf7eacc681a7378c8!2z2LPZiNmCINin2YTYrdix2KfYrCDZhNmE2LPZitin2LHYp9iqINin2YTYtNin2LHZgtip!5e0!3m2!1sen!2seg!4v1763064448117!5m2!1sen!2seg"
                 width="100%"
                 height="100%"
                 style={{ border: 0 }}
                 allowFullScreen=""
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="Our Location - King Fahd Road, Al Olaya, Riyadh, Saudi Arabia"
+                title="Our Location - Sharjah, Al Ruqa Al Hamra, Al Weam Center, Opposite Souq Al Haraj, Shop No. 8"
                 className="w-full h-full"
               ></iframe>
             </div>
@@ -91,17 +91,17 @@ const Contact = () => {
                       Email Address
                     </h3>
                     <a
-                      href="mailto:info@aman.com"
+                      href="mailto:Amanalnukhba@gmail.com"
                       className="block text-sm sm:text-base text-gray-600 hover:text-green-600 transition-colors duration-300"
                     >
-                      info@aman.com
+                      Amanalnukhba@gmail.com
                     </a>
-                    <a
+                    {/* <a
                       href="mailto:support@aman.com"
                       className="block text-sm sm:text-base text-gray-600 hover:text-green-600 transition-colors duration-300"
                     >
                       support@aman.com
-                    </a>
+                    </a> */}
                   </div>
                 </div>
 
@@ -126,16 +126,10 @@ const Contact = () => {
                       Phone
                     </h3>
                     <a
-                      href="tel:+966501234567"
+                      href="tel:+97165356383"
                       className="block text-sm sm:text-base text-gray-600 hover:text-green-600 transition-colors duration-300"
                     >
-                      +966 50 123 4567
-                    </a>
-                    <a
-                      href="tel:+966112345678"
-                      className="block text-sm sm:text-base text-gray-600 hover:text-green-600 transition-colors duration-300"
-                    >
-                      +966 11 234 5678
+                      (06) 535 6383
                     </a>
                   </div>
                 </div>
@@ -167,10 +161,10 @@ const Contact = () => {
                       Address
                     </h3>
                     <p className="text-sm sm:text-base text-gray-600">
-                      Riyadh, Saudi Arabia
+                      Sharjah - Al Ruqa Al Hamra - Al Weam Center
                     </p>
                     <p className="text-sm sm:text-base text-gray-600">
-                      King Fahd Road, Al Olaya District
+                      Opposite Souq Al Haraj - Shop No. 8
                     </p>
                   </div>
                 </div>

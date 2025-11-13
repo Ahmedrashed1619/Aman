@@ -1,10 +1,11 @@
 const WhatsAppButton = () => {
-  const phoneNumber = "+201092999658";
+  const phoneNumber = "0555000315";
   const message = "Hello! I'm interested in your car inspection services.";
-  const whatsappUrl = `https://wa.me/${phoneNumber.replace(
-    /[^0-9]/g,
-    ""
-  )}?text=${encodeURIComponent(message)}`;
+  // Remove all non-digits, then remove leading zero if present
+  const cleanNumber = phoneNumber.replace(/[^0-9]/g, "").replace(/^0+/, "");
+  const whatsappUrl = `https://wa.me/971${cleanNumber}?text=${encodeURIComponent(
+    message
+  )}`;
 
   return (
     <a
