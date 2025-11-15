@@ -104,6 +104,33 @@ const Home = () => {
         </div>
       </section>
 
+      {/* Welcome to Aman Section */}
+      <section className="bg-gray-50 py-6 sm:py-8 md:py-12 lg:py-16">
+        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
+          <div className="text-center mb-8 sm:mb-10 md:mb-12">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-5 leading-tight">
+              Welcome to <span className="text-green-600">Aman Al Nukhba</span>{" "}
+              – Comprehensive Vehicle Inspection Center
+            </h2>
+          </div>
+
+          <div className="mx-auto">
+            <p className="text-[12px] sm:text-sm md:text-base text-gray-700 leading-relaxed mb-6 sm:mb-8 text-center">
+              At <strong className="text-gray-700">Aman Al Nukhba</strong>, we
+              provide a professional, AI-powered vehicle inspection experience
+              built on the latest diagnostic technologies and the highest
+              standards of accuracy and transparency.
+            </p>
+            <p className="text-[12px] sm:text-sm md:text-base text-gray-700 leading-relaxed text-center">
+              All inspections are performed inside our advanced testing center
+              in Sharjah, where we provide every client with a detailed
+              explanation of each inspection point—ensuring full understanding
+              of the vehicle's true condition before buying or selling.
+            </p>
+          </div>
+        </div>
+      </section>
+
       {/* Why Pre-Purchase Inspection Important Section */}
       <section className="bg-gray-50 py-6 sm:py-8 md:py-12 lg:py-16">
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
@@ -116,7 +143,7 @@ const Home = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
             {/* Card 1 */}
-            <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-xl hover:border-gray-300 transition-all duration-300">
+            <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-lg hover:border-gray-300 transition-all duration-300">
               <div className="flex flex-col items-center text-center mb-4">
                 <div className="w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 mb-4 flex items-center justify-center">
                   <img
@@ -138,7 +165,7 @@ const Home = () => {
             </div>
 
             {/* Card 2 */}
-            <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-xl hover:border-gray-300 transition-all duration-300">
+            <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-lg hover:border-gray-300 transition-all duration-300">
               <div className="flex flex-col items-center text-center mb-4">
                 <div className="w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 mb-4 flex items-center justify-center">
                   <img
@@ -160,7 +187,7 @@ const Home = () => {
             </div>
 
             {/* Card 3 */}
-            <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-xl hover:border-gray-300 transition-all duration-300">
+            <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-lg hover:border-gray-300 transition-all duration-300">
               <div className="flex flex-col items-center text-center mb-4">
                 <div className="w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 mb-4 flex items-center justify-center">
                   <img
@@ -287,7 +314,7 @@ const Home = () => {
       <section className="bg-gray-50 py-6 sm:py-8 md:py-12 lg:py-16">
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="text-center">
-            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-6 sm:mb-8 leading-tight">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-8 sm:mb-10 leading-tight">
               Your Trusted Partner for Used Car{" "}
               <span className="text-green-600">Inspections and Mobile</span> PPI
               Services
@@ -296,13 +323,13 @@ const Home = () => {
               Purchasing a used car in Dubai can be an excellent investment but
               comes with risks. Hidden mechanical issues, past accidents, or
               concealed defects can turn your dream car into a costly nightmare.
-              At Aman Al Nukhba, we provide comprehensive Pre-Purchase Car Inspection
-              (PPI) services to ensure you make an informed decision. Our AI
-              Powered Inspection technology offers detailed, accurate reports,
-              while our expert vehicle inspection services in Dubai provide
-              on-the-spot assessments. We also offer the convenience of
-              inspection at doorstep, allowing you to have your car thoroughly
-              inspected wherever you are.
+              At <strong>Aman Al Nukhba</strong>, we provide comprehensive
+              Pre-Purchase Car Inspection (PPI) services to ensure you make an
+              informed decision. Our AI Powered Inspection technology offers
+              detailed, accurate reports, while our expert vehicle inspection
+              services in Dubai provide on-the-spot assessments. We also offer
+              the convenience of inspection at doorstep, allowing you to have
+              your car thoroughly inspected wherever you are.
             </p>
           </div>
         </div>
@@ -365,35 +392,28 @@ const Home = () => {
                 ))}
               </ul>
               <p className="text-[12px] sm:text-sm md:text-base text-gray-700 leading-relaxed">
-                With our{" "}
-                <strong className="text-green-600">detailed PPI reports</strong>
-                , you can confidently negotiate the right price and avoid
-                unexpected repairs.
+                With our <strong>detailed PPI reports</strong>, you can
+                confidently negotiate the right price and avoid unexpected
+                repairs.
               </p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Why Choose Our Vehicle Inspection Services Section */}
+      {/* Why Choose Aman Section */}
       <section className="bg-gray-50 py-6 sm:py-8 md:py-12 lg:py-16">
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="mb-8 sm:mb-10 md:mb-12 text-center">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-5 leading-tight">
-              Why Choose Our Vehicle Inspection{" "}
-              <span className="text-green-600">Services in Dubai?</span>
+              Why Choose <span className="text-green-600">Aman?</span>
             </h2>
-            <p className="text-[12px] sm:text-sm md:text-base text-gray-700 leading-relaxed">
-              At <strong>Aman Al Nukhba</strong>, we prioritize
-              transparency and quality. Here's why we are the preferred choice
-              for <strong>vehicle inspection services in Dubai</strong>:
-            </p>
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 sm:gap-10 md:gap-12 items-center">
             {/* Image */}
             <div className="order-2 lg:order-1">
-              <div className="relative w-full h-full min-h-[250px] sm:min-h-[300px] md:min-h-[450px] rounded-lg overflow-hidden bg-red-500">
+              <div className="relative w-full h-full min-h-[250px] sm:min-h-[300px] md:min-h-[450px] rounded-lg overflow-hidden">
                 <img
                   src="/imgi2.webp"
                   alt="Car inspection service"
@@ -408,28 +428,28 @@ const Home = () => {
               <ul className="space-y-3 sm:space-y-4">
                 {[
                   {
-                    title: "Certified Inspectors",
-                    text: "Our expert team has extensive experience evaluating various makes and models of vehicles.",
+                    title: "Certified in-center inspection",
+                    text: "No mobile inspection services",
                   },
                   {
-                    title: "Detailed Reports",
-                    text: "We provide a comprehensive inspection report highlighting any potential issues.",
+                    title: "Full inspection of all systems",
+                    text: "Body – Chassis – Engine – Gearbox – Electrical – Computer",
                   },
                   {
-                    title: "Affordable Pricing",
-                    text: "Get high-quality inspections at competitive rates.",
+                    title: "AI-supported detailed reports",
+                    text: "Comprehensive reports with advanced AI technology",
                   },
                   {
-                    title: "Quick Turnaround",
-                    text: "Receive your report promptly to make timely purchasing decisions.",
+                    title: "Highly experienced and specialized technicians",
+                    text: "Expert team with extensive knowledge",
                   },
                   {
-                    title: "100% Unbiased",
-                    text: "We work for you, not the seller, ensuring a neutral evaluation.",
+                    title: "Clear, direct explanation of all findings",
+                    text: "Full understanding of every inspection point",
                   },
                   {
-                    title: "AI Powered Inspection",
-                    text: "We offers AI-powered inspection technology that delivers precise, reliable, and efficient vehicle evaluations.",
+                    title: "Fast processing time + full report with photos",
+                    text: "Quick turnaround with detailed visual documentation",
                   },
                 ].map((item, index) => (
                   <li key={index} className="flex items-start">
@@ -455,6 +475,86 @@ const Home = () => {
                 ))}
               </ul>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Our Main Services Section */}
+      <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
+        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
+          <div className="mb-8 sm:mb-10 md:mb-12 text-center">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-5 leading-tight">
+              Our <span className="text-green-600">Main Services</span>
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+            {[
+              {
+                title: "Pre-Purchase Inspection (PPI)",
+                description:
+                  "A complete inspection before buying any vehicle—ensuring it is free from major faults, hidden repairs, or accident damage.",
+              },
+              {
+                title: "Pre-Sale Inspection",
+                description:
+                  "Prepare your car for sale with a trusted technical report that increases buyer confidence and improves sales opportunities.",
+              },
+              {
+                title: "Chassis & Body Inspection",
+                description:
+                  "Instant and precise detection of bends, cuts, welding, or previous accident repairs using advanced measuring equipment.",
+              },
+              {
+                title: "Engine & Gearbox Inspection",
+                description:
+                  "Detailed evaluation of engine performance, cylinder compression, abnormal noises, temperature, leaks, and transmission shift quality.",
+              },
+              {
+                title: "Computer Diagnostic (OBD)",
+                description:
+                  "Scanning all current and hidden fault codes with technical interpretation of their impact on the vehicle.",
+              },
+              {
+                title: "Electrical System Inspection",
+                description:
+                  "Full check of lights, sensors, wiring harnesses, battery, alternator, starter, and all electrical circuits.",
+              },
+              {
+                title: "Suspension & Brake Inspection",
+                description:
+                  "Shock absorbers, bushings, arms, brake discs & pads, ABS, and more.",
+              },
+              {
+                title: "Full Comprehensive Inspection",
+                description:
+                  "Our most complete package — the gold standard for accurate inspection before purchase or long-distance travel.",
+              },
+            ].map((service, index) => (
+              <div
+                key={index}
+                className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-lg hover:border-gray-300 transition-all duration-300"
+              >
+                <div className="flex flex-col">
+                  <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-900 mb-3 sm:mb-4 flex items-start">
+                    <span className="mr-2 flex-shrink-0 mt-1">
+                      <svg
+                        className="w-5 h-5 sm:w-6 sm:h-6 text-green-600"
+                        fill="currentColor"
+                        viewBox="0 0 24 24"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path d="M12 2L6 12L12 22L18 12L12 2Z" />
+                      </svg>
+                    </span>
+                    <span>{service.title}</span>
+                  </h3>
+                  <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
+                    {service.description}
+                  </p>
+                </div>
+              </div>
+            ))}
           </div>
         </div>
       </section>
@@ -614,8 +714,8 @@ const Home = () => {
                 ))}
               </ul>
               <p className="text-[12px] sm:text-sm md:text-base text-gray-700 leading-relaxed">
-                With <strong className="text-green-600">Aman Al Nukhba</strong>, you can
-                book your PPI service online in just a few clicks!
+                With <strong>Aman Al Nukhba</strong>, you can book your PPI
+                service online in just a few clicks!
               </p>
             </div>
           </div>
@@ -874,9 +974,8 @@ const Home = () => {
                 ))}
               </ul>
               <p className="text-[12px] sm:text-sm md:text-base text-gray-700 leading-relaxed">
-                No matter where you are,{" "}
-                <strong className="text-green-600">Aman Al Nukhba</strong> ensures a
-                seamless inspection experience.
+                No matter where you are, <strong>Aman Al Nukhba</strong> ensures
+                a seamless inspection experience.
               </p>
             </div>
           </div>

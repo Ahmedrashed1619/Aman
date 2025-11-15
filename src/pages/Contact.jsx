@@ -125,9 +125,15 @@ const Contact = () => {
                       </h3>
                       <a
                         href="tel:+97165356383"
-                        className="block text-sm sm:text-base text-gray-600 hover:text-green-600 transition-colors duration-300"
+                        className="mb-2 block text-sm sm:text-base text-gray-600 hover:text-green-600 transition-colors duration-300"
                       >
                         (06) 535 6383
+                      </a>
+                      <a
+                        href="tel:+971555000315"
+                        className="block text-sm sm:text-base text-gray-600 hover:text-green-600 transition-colors duration-300"
+                      >
+                        (55) 500 0315
                       </a>
                     </div>
                   </div>
@@ -162,7 +168,7 @@ const Contact = () => {
                         Sharjah - Al Ruqa Al Hamra - Al Weam Center
                       </p>
                       <p className="text-sm sm:text-base text-gray-600">
-                        Opposite Souq Al Haraj - Shop No. 8
+                        Opposite Souq Al Haraj - Showroom No. 8
                       </p>
                     </div>
                   </div>
@@ -196,7 +202,7 @@ const Contact = () => {
                     <p className="text-sm sm:text-base text-gray-700 font-medium">
                       Sunday - Thursday:{" "}
                       <span className="text-green-600 font-semibold">
-                        9:00 AM - 6:00 PM
+                        9:00 AM - 9:00 PM
                       </span>
                     </p>
                   </div>
@@ -205,16 +211,16 @@ const Contact = () => {
                     <p className="text-sm sm:text-base text-gray-700 font-medium">
                       Friday:{" "}
                       <span className="text-green-600 font-semibold">
-                        2:00 PM - 6:00 PM
+                        4:00 PM - 9:00 PM
                       </span>
                     </p>
                   </div>
-                  <div className="flex items-center p-2 sm:p-3 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300">
+                  {/* <div className="flex items-center p-2 sm:p-3 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300">
                     <div className="w-2 h-2 bg-gray-400 rounded-full mr-3 flex-shrink-0"></div>
                     <p className="text-sm sm:text-base text-gray-700 font-medium">
                       Saturday: <span className="text-gray-500">Closed</span>
                     </p>
-                  </div>
+                  </div> */}
                 </div>
               </div>
             </div>

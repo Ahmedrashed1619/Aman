@@ -158,7 +158,7 @@ const Footer = () => {
               <p>📞 (06) 535 6383</p>
               <p>
                 📍 Sharjah - Al Ruqa Al Hamra - Al Weam Center - Opposite Souq
-                Al Haraj - Shop No. 8
+                Al Haraj - Showroom No. 8
               </p>
             </div>
           </div>
@@ -167,7 +167,7 @@ const Footer = () => {
         <div className="border-t border-gray-800 mt-8 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <p className="text-gray-400 text-sm">
-              © 2025 Aman Al Nukhba. All rights reserved.
+              © 2025 <strong className="text-green-600">Aman Al Nukhba</strong>. All rights reserved.
             </p>
             <div className="flex space-x-6 mt-4 md:mt-0">
               <Link

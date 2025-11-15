@@ -16,209 +16,56 @@ const Terms = () => {
 
           {/* Content */}
           <div className="bg-white rounded-lg border border-gray-200 shadow-sm p-6 sm:p-8 md:p-10 lg:p-12">
-            {/* Section 1 */}
-            <div className="mb-8 sm:mb-10 md:mb-12">
-              <div className="flex items-start mb-4 sm:mb-5">
-                <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-green-500 to-green-600 rounded-lg flex items-center justify-center mr-4 flex-shrink-0 shadow-lg">
-                  <span className="text-white font-bold text-lg sm:text-xl">
-                    1
-                  </span>
-                </div>
-                <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 pt-2">
-                  Introduction
-                </h2>
-              </div>
-              <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed ml-14 sm:ml-16">
-                Welcome to <strong>Aman Al Nukhba</strong>. These Terms and
-                Conditions govern your use of our services. By accessing or
-                using our services, you agree to comply with these terms.
-              </p>
-            </div>
-
-            {/* Section 2 */}
-            <div className="mb-8 sm:mb-10 md:mb-12">
-              <div className="flex items-start mb-4 sm:mb-5">
-                <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-green-500 to-green-600 rounded-lg flex items-center justify-center mr-4 flex-shrink-0 shadow-lg">
-                  <span className="text-white font-bold text-lg sm:text-xl">
-                    2
-                  </span>
-                </div>
-                <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 pt-2">
-                  Services Offered
-                </h2>
-              </div>
-              <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed mb-4 sm:mb-5 ml-14 sm:ml-16">
-                <strong>Aman Al Nukhba</strong> provides vehicle inspection
-                services to help you make informed decisions before purchasing
-                or exporting vehicles. Our services include:
-              </p>
-              <ul className="space-y-3 sm:space-y-4 ml-14 sm:ml-16">
-                {[
-                  "Pre-purchase vehicle inspections",
-                  "Export vehicle inspections",
-                  "Detailed inspection reports",
-                ].map((item, index) => (
-                  <li key={index} className="flex items-start">
-                    <span className="flex-shrink-0 mr-3 mt-1">
-                      <svg
-                        className="w-5 h-5 sm:w-6 sm:h-6 text-green-600"
-                        fill="currentColor"
-                        viewBox="0 0 512 512"
-                      >
-                        <path d="M173.898 439.404l-166.4-166.4c-9.997-9.997-9.997-26.206 0-36.204l36.203-36.204c9.997-9.998 26.207-9.998 36.204 0L192 312.69 432.095 72.596c9.997-9.997 26.207-9.997 36.204 0l36.203 36.204c9.997 9.997 9.997 26.206 0 36.204l-294.4 294.401c-9.998 9.997-26.207 9.997-36.204-.001z" />
-                      </svg>
+            {/* Terms and Conditions List */}
+            <div className="space-y-5 sm:space-y-6 md:space-y-7 xl:space-y-8">
+              {[
+                "The company is responsible only within the scope of the inspection and is not liable for any damages caused by misuse, poor vehicle condition, or vehicle height during inspection.",
+                "The vehicle must be delivered in a proper technical condition suitable for inspection, with all underbody components securely installed.",
+                "The client must not perform any action that may distract or endanger inspection staff.",
+                "The company is not responsible for any damage occurring due to vehicle movement inside or outside the inspection zone.",
+                "No additives, chemicals, or maintenance fluids may be used before or during inspection.",
+                "Warranty does not cover issues caused by low oil levels, overheating, or misuse.",
+                "Engine evaluation is based on the judgment of the inspection engineers using both human expertise and diagnostic systems.",
+                "The company is not responsible for any damages caused by vehicle height or contact with electronic measuring systems.",
+                "The client must review and approve the inspection terms before service begins.",
+                "Warranty does not cover damages caused by misuse, negligence, or abnormal operating conditions.",
+                "Rust, corrosion, and accident-related damages are not covered under responsibility.",
+                "Additional systems such as air suspension, hydraulics, turbo, exhaust, or modified automatic gearboxes are not included unless specifically requested.",
+                "Warranty does not include painting or external body repairs.",
+                "The center reserves the right to stop the inspection if the client interferes or creates unsafe conditions.",
+                "The company is not responsible for issues caused by previous accidents, structural repairs, rust, or hidden defects.",
+                "Warranty does not include electrical systems, batteries, computers, ECUs, A/C systems, or hydraulic systems.",
+              ].map((item, index) => (
+                <div key={index} className="flex items-start">
+                  <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-green-500 to-green-600 rounded-lg flex items-center justify-center mr-4 flex-shrink-0 shadow-lg">
+                    <span className="text-white font-bold text-lg sm:text-xl">
+                      {index + 1}
                     </span>
-                    <span className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed">
-                      {item}
-                    </span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            {/* Section 3 */}
-            <div className="mb-8 sm:mb-10 md:mb-12">
-              <div className="flex items-start mb-4 sm:mb-5">
-                <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-green-500 to-green-600 rounded-lg flex items-center justify-center mr-4 flex-shrink-0 shadow-lg">
-                  <span className="text-white font-bold text-lg sm:text-xl">
-                    3
-                  </span>
+                  </div>
+                  <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed pt-2 flex-1">
+                    {item}
+                  </p>
                 </div>
-                <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 pt-2">
-                  Payments
-                </h2>
-              </div>
-              <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed ml-14 sm:ml-16">
-                All payments for services must be made upfront. We accept
-                payments via credit/debit cards, bank transfers, or other
-                payment methods as indicated on our platform. Taxes and
-                additional fees may apply.
-              </p>
+              ))}
             </div>
 
-            {/* Section 4 */}
-            <div className="mb-8 sm:mb-10 md:mb-12">
+            {/* Contact Us Section */}
+            <div className="mt-12 sm:mt-16 md:mt-20 pt-8 sm:pt-10 md:pt-12 border-t border-gray-200">
               <div className="flex items-start mb-4 sm:mb-5">
                 <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-green-500 to-green-600 rounded-lg flex items-center justify-center mr-4 flex-shrink-0 shadow-lg">
-                  <span className="text-white font-bold text-lg sm:text-xl">
-                    4
-                  </span>
-                </div>
-                <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 pt-2">
-                  Cancellation and Refund Policy
-                </h2>
-              </div>
-              <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed ml-14 sm:ml-16">
-                Refunds are only available for cancellations made 24 hours prior
-                to the scheduled inspection time. No refunds will be provided
-                for cancellations made within 24 hours of the appointment.
-              </p>
-            </div>
-
-            {/* Section 5 */}
-            <div className="mb-8 sm:mb-10 md:mb-12">
-              <div className="flex items-start mb-4 sm:mb-5">
-                <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-green-500 to-green-600 rounded-lg flex items-center justify-center mr-4 flex-shrink-0 shadow-lg">
-                  <span className="text-white font-bold text-lg sm:text-xl">
-                    5
-                  </span>
-                </div>
-                <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 pt-2">
-                  Accuracy of Information
-                </h2>
-              </div>
-              <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed ml-14 sm:ml-16">
-                While we strive to provide accurate inspection reports, we
-                cannot guarantee complete accuracy due to varying conditions and
-                accessibility of vehicles.
-              </p>
-            </div>
-
-            {/* Section 6 */}
-            <div className="mb-8 sm:mb-10 md:mb-12">
-              <div className="flex items-start mb-4 sm:mb-5">
-                <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-green-500 to-green-600 rounded-lg flex items-center justify-center mr-4 flex-shrink-0 shadow-lg">
-                  <span className="text-white font-bold text-lg sm:text-xl">
-                    6
-                  </span>
-                </div>
-                <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 pt-2">
-                  Limitation of Liability
-                </h2>
-              </div>
-              <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed ml-14 sm:ml-16">
-                <strong>Aman Al Nukhba</strong> shall not be held liable for any
-                indirect, incidental, or consequential damages arising from the
-                use of our services. Our liability is limited to the amount paid
-                for the specific service.
-              </p>
-            </div>
-
-            {/* Section 7 */}
-            <div className="mb-8 sm:mb-10 md:mb-12">
-              <div className="flex items-start mb-4 sm:mb-5">
-                <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-green-500 to-green-600 rounded-lg flex items-center justify-center mr-4 flex-shrink-0 shadow-lg">
-                  <span className="text-white font-bold text-lg sm:text-xl">
-                    7
-                  </span>
-                </div>
-                <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 pt-2">
-                  Privacy Policy
-                </h2>
-              </div>
-              <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed ml-14 sm:ml-16">
-                Your personal information is handled in accordance with our
-                Privacy Policy. By using our services, you consent to the
-                collection and use of your information as outlined in our
-                Privacy Policy.
-              </p>
-            </div>
-
-            {/* Section 8 */}
-            <div className="mb-8 sm:mb-10 md:mb-12">
-              <div className="flex items-start mb-4 sm:mb-5">
-                <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-green-500 to-green-600 rounded-lg flex items-center justify-center mr-4 flex-shrink-0 shadow-lg">
-                  <span className="text-white font-bold text-lg sm:text-xl">
-                    8
-                  </span>
-                </div>
-                <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 pt-2">
-                  Changes to Terms
-                </h2>
-              </div>
-              <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed ml-14 sm:ml-16">
-                We reserve the right to update or modify these Terms and
-                Conditions at any time. Any changes will be communicated through
-                our website or other channels.
-              </p>
-            </div>
-
-            {/* Section 9 */}
-            <div className="mb-8 sm:mb-10 md:mb-12">
-              <div className="flex items-start mb-4 sm:mb-5">
-                <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-green-500 to-green-600 rounded-lg flex items-center justify-center mr-4 flex-shrink-0 shadow-lg">
-                  <span className="text-white font-bold text-lg sm:text-xl">
-                    9
-                  </span>
-                </div>
-                <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 pt-2">
-                  Governing Law
-                </h2>
-              </div>
-              <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed ml-14 sm:ml-16">
-                These Terms and Conditions are governed by the laws of the
-                United Arab Emirates. Any disputes shall be resolved in
-                accordance with UAE law.
-              </p>
-            </div>
-
-            {/* Section 10 */}
-            <div className="mb-8 sm:mb-10 md:mb-12">
-              <div className="flex items-start mb-4 sm:mb-5">
-                <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-green-500 to-green-600 rounded-lg flex items-center justify-center mr-4 flex-shrink-0 shadow-lg">
-                  <span className="text-white font-bold text-lg sm:text-xl">
-                    10
-                  </span>
+                  <svg
+                    className="w-5 h-5 sm:w-6 sm:h-6 text-white"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      strokeWidth={2}
+                      d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+                    />
+                  </svg>
                 </div>
                 <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 pt-2">
                   Contact Us

@@ -408,7 +408,7 @@ const Services = () => {
               {/* CTA Button */}
               <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 items-stretch sm:items-center mb-3 sm:mb-4">
                 <Link
-                  to="/services"
+                  to="/contact"
                   className="inline-flex items-center justify-center px-4 sm:px-5 md:px-6 py-3 sm:py-4 bg-gray-900 text-white text-xs sm:text-sm md:text-base font-semibold rounded-lg hover:bg-gray-800 transition-colors duration-300 shadow-lg hover:shadow-xl transform hover:scale-105 w-full sm:w-auto"
                 >
                   <svg
@@ -610,6 +610,509 @@ const Services = () => {
         </div>
       </section>
 
+      {/* Technical Vehicle Inspection Services */}
+      <section className="bg-gray-50 py-6 sm:py-8 md:py-12 lg:py-16">
+        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
+          <div className="text-center mb-10 sm:mb-12 md:mb-16">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-5 leading-tight">
+              Technical Vehicle{" "}
+              <span className="text-green-600">Inspection Services</span>
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+            {/* Full Inspection (200 Points) */}
+            <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-lg hover:border-gray-300 transition-all duration-300">
+              <div className="flex flex-col">
+                <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-900 mb-3 sm:mb-4 flex items-start">
+                  <span className="mr-2 flex-shrink-0 mt-1">
+                    <svg
+                      className="w-5 h-5 sm:w-6 sm:h-6 text-green-600"
+                      fill="currentColor"
+                      viewBox="0 0 24 24"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path d="M12 2L6 12L12 22L18 12L12 2Z" />
+                    </svg>
+                  </span>
+                  <span>Full Inspection (200 Points)</span>
+                </h3>
+                <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
+                  A complete inspection covering every part of the vehicle —
+                  ideal for buying or selling.
+                </p>
+              </div>
+            </div>
+
+            {/* Body & Chassis Inspection */}
+            <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-lg hover:border-gray-300 transition-all duration-300">
+              <div className="flex flex-col">
+                <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-900 mb-3 sm:mb-4 flex items-start">
+                  <span className="mr-2 flex-shrink-0 mt-1">
+                    <svg
+                      className="w-5 h-5 sm:w-6 sm:h-6 text-green-600"
+                      fill="currentColor"
+                      viewBox="0 0 24 24"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path d="M12 2L6 12L12 22L18 12L12 2Z" />
+                    </svg>
+                  </span>
+                  <span>Body & Chassis Inspection</span>
+                </h3>
+                <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
+                  Detection of accident damage, repairs, chassis bends, cuts,
+                  welding, or structural issues.
+                </p>
+              </div>
+            </div>
+
+            {/* Engine Inspection */}
+            <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-lg hover:border-gray-300 transition-all duration-300">
+              <div className="flex flex-col">
+                <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-900 mb-3 sm:mb-4 flex items-start">
+                  <span className="mr-2 flex-shrink-0 mt-1">
+                    <svg
+                      className="w-5 h-5 sm:w-6 sm:h-6 text-green-600"
+                      fill="currentColor"
+                      viewBox="0 0 24 24"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path d="M12 2L6 12L12 22L18 12L12 2Z" />
+                    </svg>
+                  </span>
+                  <span>Engine Inspection</span>
+                </h3>
+                <ul className="text-sm sm:text-base text-gray-700 leading-relaxed space-y-2 mt-2">
+                  <li className="flex items-start">
+                    <span className="mr-2 text-green-600">•</span>
+                    <span>Engine compression test</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="mr-2 text-green-600">•</span>
+                    <span>Leak inspection</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="mr-2 text-green-600">•</span>
+                    <span>Temperature evaluation</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="mr-2 text-green-600">•</span>
+                    <span>Abnormal noise diagnostics</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            {/* Gearbox Inspection */}
+            <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-lg hover:border-gray-300 transition-all duration-300">
+              <div className="flex flex-col">
+                <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-900 mb-3 sm:mb-4 flex items-start">
+                  <span className="mr-2 flex-shrink-0 mt-1">
+                    <svg
+                      className="w-5 h-5 sm:w-6 sm:h-6 text-green-600"
+                      fill="currentColor"
+                      viewBox="0 0 24 24"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path d="M12 2L6 12L12 22L18 12L12 2Z" />
+                    </svg>
+                  </span>
+                  <span>Gearbox Inspection</span>
+                </h3>
+                <ul className="text-sm sm:text-base text-gray-700 leading-relaxed space-y-2 mt-2">
+                  <li className="flex items-start">
+                    <span className="mr-2 text-green-600">•</span>
+                    <span>Shift testing</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="mr-2 text-green-600">•</span>
+                    <span>Oil condition</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="mr-2 text-green-600">•</span>
+                    <span>Performance across all speeds</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            {/* Computer Diagnostic */}
+            <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-lg hover:border-gray-300 transition-all duration-300">
+              <div className="flex flex-col">
+                <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-900 mb-3 sm:mb-4 flex items-start">
+                  <span className="mr-2 flex-shrink-0 mt-1">
+                    <svg
+                      className="w-5 h-5 sm:w-6 sm:h-6 text-green-600"
+                      fill="currentColor"
+                      viewBox="0 0 24 24"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path d="M12 2L6 12L12 22L18 12L12 2Z" />
+                    </svg>
+                  </span>
+                  <span>Computer Diagnostic</span>
+                </h3>
+                <ul className="text-sm sm:text-base text-gray-700 leading-relaxed space-y-2 mt-2">
+                  <li className="flex items-start">
+                    <span className="mr-2 text-green-600">•</span>
+                    <span>Reading hidden & active fault codes</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="mr-2 text-green-600">•</span>
+                    <span>Sensor evaluation</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="mr-2 text-green-600">•</span>
+                    <span>ABS, Airbag, ECU analysis</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            {/* Electrical & Electronic Systems Inspection */}
+            <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-lg hover:border-gray-300 transition-all duration-300">
+              <div className="flex flex-col">
+                <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-900 mb-3 sm:mb-4 flex items-start">
+                  <span className="mr-2 flex-shrink-0 mt-1">
+                    <svg
+                      className="w-5 h-5 sm:w-6 sm:h-6 text-green-600"
+                      fill="currentColor"
+                      viewBox="0 0 24 24"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path d="M12 2L6 12L12 22L18 12L12 2Z" />
+                    </svg>
+                  </span>
+                  <span>Electrical & Electronic Systems Inspection</span>
+                </h3>
+                <ul className="text-sm sm:text-base text-gray-700 leading-relaxed space-y-2 mt-2">
+                  <li className="flex items-start">
+                    <span className="mr-2 text-green-600">•</span>
+                    <span>Lighting system</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="mr-2 text-green-600">•</span>
+                    <span>Battery & alternator</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="mr-2 text-green-600">•</span>
+                    <span>Starter motor</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="mr-2 text-green-600">•</span>
+                    <span>All sensors & wiring systems</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            {/* Suspension System Inspection */}
+            <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-lg hover:border-gray-300 transition-all duration-300">
+              <div className="flex flex-col">
+                <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-900 mb-3 sm:mb-4 flex items-start">
+                  <span className="mr-2 flex-shrink-0 mt-1">
+                    <svg
+                      className="w-5 h-5 sm:w-6 sm:h-6 text-green-600"
+                      fill="currentColor"
+                      viewBox="0 0 24 24"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path d="M12 2L6 12L12 22L18 12L12 2Z" />
+                    </svg>
+                  </span>
+                  <span>Suspension System Inspection</span>
+                </h3>
+                <ul className="text-sm sm:text-base text-gray-700 leading-relaxed space-y-2 mt-2">
+                  <li className="flex items-start">
+                    <span className="mr-2 text-green-600">•</span>
+                    <span>Shocks</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="mr-2 text-green-600">•</span>
+                    <span>Struts</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="mr-2 text-green-600">•</span>
+                    <span>Bushings</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="mr-2 text-green-600">•</span>
+                    <span>Arms</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="mr-2 text-green-600">•</span>
+                    <span>Subframe condition</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            {/* Pre-Travel Inspection */}
+            <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-lg hover:border-gray-300 transition-all duration-300 md:col-span-2 lg:col-span-1">
+              <div className="flex flex-col">
+                <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-900 mb-3 sm:mb-4 flex items-start">
+                  <span className="mr-2 flex-shrink-0 mt-1">
+                    <svg
+                      className="w-5 h-5 sm:w-6 sm:h-6 text-green-600"
+                      fill="currentColor"
+                      viewBox="0 0 24 24"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path d="M12 2L6 12L12 22L18 12L12 2Z" />
+                    </svg>
+                  </span>
+                  <span>Pre-Travel Inspection</span>
+                </h3>
+                <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
+                  Ensuring the vehicle is ready for long-distance travel safely.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Aman Vehicle Inspection Packages */}
+      <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
+        <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
+          <div className="text-center mb-10 sm:mb-12 md:mb-16">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-5 leading-tight">
+              Aman Vehicle{" "}
+              <span className="text-green-600">Inspection Packages</span>
+            </h2>
+            <p className="text-[12px] sm:text-sm md:text-base text-gray-700 leading-relaxed max-w-4xl mx-auto">
+              We offer a range of carefully designed inspection packages to suit
+              all needs—whether for buying, selling, or checking your car's
+              condition. All inspections are performed inside our advanced
+              AI-supported facility, with a detailed report and direct
+              explanation from our experts.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+            {/* Basic Inspection */}
+            <div className="bg-white p-6 sm:p-8 rounded-xl border-2 border-gray-200 shadow-sm hover:shadow-lg hover:border-gray-300 transition-all duration-300 flex flex-col">
+              <div className="mb-6">
+                <div className="flex mb-4">
+                  <span className="mr-2 flex-shrink-0 mt-1">
+                    <svg
+                      className="w-5 h-5 sm:w-6 sm:h-6 text-green-600"
+                      fill="currentColor"
+                      viewBox="0 0 24 24"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path d="M12 2L6 12L12 22L18 12L12 2Z" />
+                    </svg>
+                  </span>
+                  <h3 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900">
+                    Basic Inspection
+                  </h3>
+                </div>
+                <p className="text-sm sm:text-base text-gray-600 italic mb-4">
+                  Best for: Quick evaluation before selling or checking vehicle
+                  condition.
+                </p>
+              </div>
+
+              <div className="flex-1">
+                <h4 className="text-base sm:text-lg font-semibold text-gray-900 mb-3">
+                  Includes:
+                </h4>
+                <ul className="space-y-2 mb-6">
+                  {[
+                    "Full computer diagnostic (visible + hidden faults)",
+                    "Electrical system check (lights, sensors, battery, alternator)",
+                    "External body inspection (no lift)",
+                    "Initial engine evaluation",
+                    "Initial gearbox evaluation",
+                    "Summary report",
+                  ].map((item, index) => (
+                    <li key={index} className="flex items-start">
+                      <span className="mr-2 text-green-600 flex-shrink-0 mt-1">
+                        •
+                      </span>
+                      <span className="text-sm sm:text-base text-gray-700 leading-relaxed">
+                        {item}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+
+                <h4 className="text-base sm:text-lg font-semibold text-gray-900 mb-3">
+                  Deliverables:
+                </h4>
+                <ul className="space-y-2">
+                  {[
+                    "Summary report",
+                    "Key notes",
+                    "Initial condition assessment",
+                  ].map((item, index) => (
+                    <li key={index} className="flex items-start">
+                      <span className="mr-2 text-green-600 flex-shrink-0 mt-1">
+                        ✔
+                      </span>
+                      <span className="text-sm sm:text-base text-gray-700 leading-relaxed">
+                        {item}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+
+            {/* Advanced Inspection */}
+            <div className="bg-white p-6 sm:p-8 rounded-xl border-2 border-green-300 shadow-lg hover:shadow-xl hover:border-green-400 transition-all duration-300 flex flex-col transform hover:-translate-y-1">
+              <div className="mb-6">
+                <div className="flex mb-4">
+                  <span className="mr-2 flex-shrink-0 mt-1">
+                    <svg
+                      className="w-5 h-5 sm:w-6 sm:h-6 text-green-600"
+                      fill="currentColor"
+                      viewBox="0 0 24 24"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path d="M12 2L6 12L12 22L18 12L12 2Z" />
+                    </svg>
+                  </span>
+                  <h3 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900">
+                    Advanced Inspection
+                  </h3>
+                </div>
+                <p className="text-sm sm:text-base text-gray-600 italic mb-4">
+                  Best for: Detailed inspection before buying or selling.
+                </p>
+              </div>
+
+              <div className="flex-1">
+                <h4 className="text-base sm:text-lg font-semibold text-gray-900 mb-3">
+                  Includes:
+                </h4>
+                <ul className="space-y-2 mb-6">
+                  {[
+                    "Everything in the Basic Package",
+                    "Full exterior body inspection",
+                    "Chassis check (cuts, welding, repairs)",
+                    "Full engine inspection (compression, temperature, performance)",
+                    "Full gearbox inspection (programming, shift response, leaks)",
+                    "Suspension & brake inspection",
+                    "Tire and underbody check",
+                    "Detailed report with photos",
+                  ].map((item, index) => (
+                    <li key={index} className="flex items-start">
+                      <span className="mr-2 text-green-600 flex-shrink-0 mt-1">
+                        •
+                      </span>
+                      <span className="text-sm sm:text-base text-gray-700 leading-relaxed">
+                        {item}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+
+                <h4 className="text-base sm:text-lg font-semibold text-gray-900 mb-3">
+                  Deliverables:
+                </h4>
+                <ul className="space-y-2">
+                  {[
+                    "Detailed report",
+                    "Repair recommendations",
+                    "Full condition evaluation",
+                  ].map((item, index) => (
+                    <li key={index} className="flex items-start">
+                      <span className="mr-2 text-green-600 flex-shrink-0 mt-1">
+                        ✔
+                      </span>
+                      <span className="text-sm sm:text-base text-gray-700 leading-relaxed">
+                        {item}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+
+            {/* Platinum Inspection */}
+            <div className="bg-gradient-to-br from-green-50 to-white p-6 sm:p-8 rounded-xl border-2 border-green-500 shadow-xl hover:shadow-2xl hover:border-green-600 transition-all duration-300 flex flex-col transform hover:-translate-y-2 relative overflow-hidden">
+              <div className="absolute top-0 right-0 bg-green-600 text-white px-4 py-1 text-xs sm:text-sm font-bold rounded-bl-lg">
+                ⚡ PREMIUM
+              </div>
+              <div className="mb-6 mt-4">
+                <div className="flex mb-4">
+                  <span className="mr-2 flex-shrink-0 mt-1">
+                    <svg
+                      className="w-5 h-5 sm:w-6 sm:h-6 text-green-600"
+                      fill="currentColor"
+                      viewBox="0 0 24 24"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path d="M12 2L6 12L12 22L18 12L12 2Z" />
+                    </svg>
+                  </span>
+                  <h3 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900">
+                    Platinum Inspection
+                  </h3>
+                </div>
+                <p className="text-sm sm:text-base text-gray-600 italic mb-4">
+                  ⚡ The most complete and accurate package — ideal for serious
+                  buyers.
+                </p>
+              </div>
+
+              <div className="flex-1">
+                <h4 className="text-base sm:text-lg font-semibold text-gray-900 mb-3">
+                  Includes:
+                </h4>
+                <ul className="space-y-2 mb-6">
+                  {[
+                    "Everything in the Advanced Package",
+                    "AI-powered inspection for all systems",
+                    "Computerized chassis & body measurement",
+                    "Advanced engine diagnostics (performance tests, live data)",
+                    "Advanced gearbox diagnostics",
+                    "Full electrical & electronic system inspection",
+                    "Precision suspension & brake analysis",
+                    "Deep interior & underbody inspection",
+                    "Full report with photos + optional video",
+                    "Expert consultation session",
+                  ].map((item, index) => (
+                    <li key={index} className="flex items-start">
+                      <span className="mr-2 text-green-600 flex-shrink-0 mt-1">
+                        •
+                      </span>
+                      <span className="text-sm sm:text-base text-gray-700 leading-relaxed">
+                        {item}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+
+                <h4 className="text-base sm:text-lg font-semibold text-gray-900 mb-3">
+                  Deliverables:
+                </h4>
+                <ul className="space-y-2">
+                  {[
+                    "Complete comprehensive report",
+                    "Accurate market value assessment",
+                    "Clear buyer recommendations",
+                    "Maximum confidence before purchase",
+                  ].map((item, index) => (
+                    <li key={index} className="flex items-start">
+                      <span className="mr-2 text-green-600 flex-shrink-0 mt-1">
+                        ✔
+                      </span>
+                      <span className="text-sm sm:text-base text-gray-700 leading-relaxed">
+                        {item}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Service Areas Mobile Car Service Coverage */}
       <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
@@ -658,7 +1161,7 @@ const Services = () => {
 
               <div className="mb-4 sm:mb-6">
                 <Link
-                  to="/services"
+                  to="/contact"
                   className="inline-flex items-center justify-center px-4 sm:px-5 md:px-6 py-3 sm:py-4 bg-gray-900 text-white text-xs sm:text-sm md:text-base font-semibold rounded-lg hover:bg-gray-800 transition-colors duration-300 shadow-lg hover:shadow-xl transform hover:scale-105 w-full sm:w-auto"
                 >
                   <svg
