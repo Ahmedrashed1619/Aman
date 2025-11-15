@@ -30,9 +30,9 @@ const Navbar = () => {
                 </span>
               </div> */}
               <img
-                src="/logo.webp"
+                src="/logo.png"
                 alt="Aman Al Nukhba Logo"
-                className="sm:h-16 h-12 w-auto object-contain group-hover:scale-105 transition-transform duration-300"
+                className="sm:h-24 h-20 w-auto object-contain group-hover:scale-105 transition-transform duration-300 brightness-0"
               />
             </Link>
           </div>
@@ -44,7 +44,7 @@ const Navbar = () => {
                 <Link
                   key={item.name}
                   to={item.href}
-                  className={`relative px-4 py-2 text-sm font-medium transition-all duration-300 group ${
+                  className={`relative px-4 py-2 text-sm font-semibold transition-all duration-300 group ${
                     isActive(item.href)
                       ? "text-green-600"
                       : "text-gray-700 hover:text-green-600"
@@ -89,7 +89,7 @@ const Navbar = () => {
             {/* Social Icons */}
             <div className="flex items-center space-x-2">
               {/* X (Twitter) */}
-              <a
+              {/* <a
                 href="https://twitter.com"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -103,7 +103,7 @@ const Navbar = () => {
                 >
                   <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
                 </svg>
-              </a>
+              </a> */}
               {/* Instagram */}
               <a
                 href="https://www.instagram.com/amanalnukhba?igsh=MXE4bTgydmI3cm44YQ=="

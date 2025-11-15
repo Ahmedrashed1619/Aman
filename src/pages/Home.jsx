@@ -63,8 +63,8 @@ const Home = () => {
               {/* CTA Button */}
               <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 items-stretch sm:items-center">
                 <Link
-                  to="/plans"
-                  className="inline-flex items-center justify-center px-4 sm:px-5 md:px-6 py-3 sm:py-3.5 md:py-4 bg-green-600 text-white text-xs sm:text-sm md:text-base font-semibold rounded-lg hover:bg-green-700 transition-colors duration-300 shadow-lg hover:shadow-xl transform hover:scale-105 w-full sm:w-auto"
+                  to="/services"
+                  className="inline-flex items-center justify-center px-4 sm:px-5 md:px-6 py-3 sm:py-4 bg-gray-900 text-white text-xs sm:text-sm md:text-base font-semibold rounded-lg hover:bg-gray-800 transition-colors duration-300 shadow-lg hover:shadow-xl transform hover:scale-105 w-full sm:w-auto"
                 >
                   <svg
                     className="w-4 h-4 sm:w-5 sm:h-5 mr-2 flex-shrink-0"
@@ -105,18 +105,18 @@ const Home = () => {
       </section>
 
       {/* Why Pre-Purchase Inspection Important Section */}
-      <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
+      <section className="bg-gray-50 py-6 sm:py-8 md:py-12 lg:py-16">
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="text-center mb-10 sm:mb-12 md:mb-16">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-3 sm:mb-4 leading-tight">
-              Why is a <span className="text-green-600">Pre-Purchase</span>{" "}
+              Why is a <span className="text-gray-900">Pre-Purchase</span>{" "}
               Inspection Important?
             </h2>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
             {/* Card 1 */}
-            <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-lg transition-shadow duration-300">
+            <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-xl hover:border-gray-300 transition-all duration-300">
               <div className="flex flex-col items-center text-center mb-4">
                 <div className="w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 mb-4 flex items-center justify-center">
                   <img
@@ -129,7 +129,7 @@ const Home = () => {
                 <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-900 mb-3">
                   Avoid Costly Repairs Later
                 </h3>
-                <p className="text-sm sm:text-base text-gray-600 leading-relaxed">
+                <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
                   Our inspection uncovers hidden issues like engine problems,
                   structural damage, or wear and tear, saving you from expensive
                   repairs after purchase.
@@ -138,7 +138,7 @@ const Home = () => {
             </div>
 
             {/* Card 2 */}
-            <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-lg transition-shadow duration-300">
+            <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-xl hover:border-gray-300 transition-all duration-300">
               <div className="flex flex-col items-center text-center mb-4">
                 <div className="w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 mb-4 flex items-center justify-center">
                   <img
@@ -151,7 +151,7 @@ const Home = () => {
                 <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-900 mb-3">
                   Negotiate a Better Deal
                 </h3>
-                <p className="text-sm sm:text-base text-gray-600 leading-relaxed">
+                <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
                   Save money by knowing the car's actual condition, giving you
                   leverage to negotiate the price or request necessary repairs
                   before buying.
@@ -160,7 +160,7 @@ const Home = () => {
             </div>
 
             {/* Card 3 */}
-            <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-lg transition-shadow duration-300">
+            <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-xl hover:border-gray-300 transition-all duration-300">
               <div className="flex flex-col items-center text-center mb-4">
                 <div className="w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 mb-4 flex items-center justify-center">
                   <img
@@ -173,7 +173,7 @@ const Home = () => {
                 <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-900 mb-3">
                   Buy with Confidence
                 </h3>
-                <p className="text-sm sm:text-base text-gray-600 leading-relaxed">
+                <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
                   Our thorough inspection ensures the car is safe, reliable, and
                   worth the investment, giving you peace of mind before making a
                   decision.
@@ -187,8 +187,8 @@ const Home = () => {
       {/* 3 Simple Steps Section */}
       <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
-          <div className="text-center mb-10 sm:mb-12 md:mb-16">
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-3 sm:mb-4 leading-tight">
+          <div className="mb-8 sm:mb-10 md:mb-12 text-center">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-5 leading-tight">
               Get Your{" "}
               <span className="text-green-600">
                 Comprehensive Car Inspection
@@ -261,7 +261,7 @@ const Home = () => {
             <div className="text-center mt-10 sm:mt-12 md:mt-16">
               <Link
                 to="/contact"
-                className="inline-flex items-center justify-center px-6 sm:px-8 md:px-10 py-3 sm:py-4 bg-green-600 text-white text-sm sm:text-base md:text-lg font-semibold rounded-lg hover:bg-green-700 transition-colors duration-300 shadow-lg hover:shadow-xl transform hover:scale-105"
+                className="inline-flex items-center justify-center px-6 sm:px-8 md:px-10 py-3 sm:py-4 bg-gray-900 text-white text-sm sm:text-base md:text-lg font-semibold rounded-lg hover:bg-gray-800 transition-colors duration-300 shadow-lg hover:shadow-xl transform hover:scale-105"
               >
                 <svg
                   className="w-4 h-4 sm:w-5 sm:h-5 mr-2"
@@ -284,7 +284,7 @@ const Home = () => {
       </section>
 
       {/* Trusted Partner Section */}
-      <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
+      <section className="bg-gray-50 py-6 sm:py-8 md:py-12 lg:py-16">
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="text-center">
             <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-6 sm:mb-8 leading-tight">
@@ -296,7 +296,7 @@ const Home = () => {
               Purchasing a used car in Dubai can be an excellent investment but
               comes with risks. Hidden mechanical issues, past accidents, or
               concealed defects can turn your dream car into a costly nightmare.
-              At Aman, we provide comprehensive Pre-Purchase Car Inspection
+              At Aman Al Nukhba, we provide comprehensive Pre-Purchase Car Inspection
               (PPI) services to ensure you make an informed decision. Our AI
               Powered Inspection technology offers detailed, accurate reports,
               while our expert vehicle inspection services in Dubai provide
@@ -365,9 +365,10 @@ const Home = () => {
                 ))}
               </ul>
               <p className="text-[12px] sm:text-sm md:text-base text-gray-700 leading-relaxed">
-                With our <strong>detailed PPI reports</strong>, you can
-                confidently negotiate the right price and avoid unexpected
-                repairs.
+                With our{" "}
+                <strong className="text-green-600">detailed PPI reports</strong>
+                , you can confidently negotiate the right price and avoid
+                unexpected repairs.
               </p>
             </div>
           </div>
@@ -375,7 +376,7 @@ const Home = () => {
       </section>
 
       {/* Why Choose Our Vehicle Inspection Services Section */}
-      <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
+      <section className="bg-gray-50 py-6 sm:py-8 md:py-12 lg:py-16">
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="mb-8 sm:mb-10 md:mb-12 text-center">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-5 leading-tight">
@@ -383,9 +384,9 @@ const Home = () => {
               <span className="text-green-600">Services in Dubai?</span>
             </h2>
             <p className="text-[12px] sm:text-sm md:text-base text-gray-700 leading-relaxed">
-              At <strong>Aman</strong>, we prioritize transparency and quality.
-              Here's why we are the preferred choice for{" "}
-              <strong>vehicle inspection services in Dubai</strong>:
+              At <strong>Aman Al Nukhba</strong>, we prioritize
+              transparency and quality. Here's why we are the preferred choice
+              for <strong>vehicle inspection services in Dubai</strong>:
             </p>
           </div>
 
@@ -538,7 +539,7 @@ const Home = () => {
             <div className="text-center mt-10 sm:mt-12 md:mt-16">
               <Link
                 to="/contact"
-                className="inline-flex items-center justify-center px-6 sm:px-8 md:px-10 py-3 sm:py-4 bg-green-600 text-white text-sm sm:text-base md:text-lg font-semibold rounded-lg hover:bg-green-700 transition-colors duration-300 shadow-lg hover:shadow-xl transform hover:scale-105"
+                className="inline-flex items-center justify-center px-6 sm:px-8 md:px-10 py-3 sm:py-4 bg-gray-900 text-white text-sm sm:text-base md:text-lg font-semibold rounded-lg hover:bg-gray-800 transition-colors duration-300 shadow-lg hover:shadow-xl transform hover:scale-105"
               >
                 <svg
                   className="w-4 h-4 sm:w-5 sm:h-5 mr-2"
@@ -561,7 +562,7 @@ const Home = () => {
       </section>
 
       {/* Book Car PPI Service Section */}
-      <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
+      <section className="bg-gray-50 py-6 sm:py-8 md:py-12 lg:py-16">
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="mb-8 sm:mb-10 md:mb-12 text-center">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-5 leading-tight">
@@ -613,8 +614,8 @@ const Home = () => {
                 ))}
               </ul>
               <p className="text-[12px] sm:text-sm md:text-base text-gray-700 leading-relaxed">
-                With <strong>Aman</strong>, you can book your PPI service online
-                in just a few clicks!
+                With <strong className="text-green-600">Aman Al Nukhba</strong>, you can
+                book your PPI service online in just a few clicks!
               </p>
             </div>
           </div>
@@ -627,13 +628,13 @@ const Home = () => {
           <div className="text-center mb-10 sm:mb-12 md:mb-16">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-3 sm:mb-4 leading-tight">
               Benefits of Mobile{" "}
-              <span className="text-green-600">Car Inspections</span> in Dubai
+              <span className="text-gray-900">Car Inspections</span> in Dubai
             </h2>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 sm:gap-8">
             {/* Card 1 */}
-            <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-lg transition-shadow duration-300">
+            <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-lg hover:border-gray-300 transition-all duration-300">
               <div className="flex flex-col items-center text-center">
                 <div className="w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 mb-4 flex items-center justify-center">
                   <img
@@ -654,7 +655,7 @@ const Home = () => {
             </div>
 
             {/* Card 2 */}
-            <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-lg transition-shadow duration-300">
+            <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-lg hover:border-gray-300 transition-all duration-300">
               <div className="flex flex-col items-center text-center">
                 <div className="w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 mb-4 flex items-center justify-center">
                   <img
@@ -667,14 +668,14 @@ const Home = () => {
                 <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-900 mb-3">
                   Expert Analysis
                 </h3>
-                <p className="text-sm sm:text-base text-gray-600 leading-relaxed">
+                <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
                   Our professionals assess the vehicle's condition in detail.
                 </p>
               </div>
             </div>
 
             {/* Card 3 */}
-            <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-lg transition-shadow duration-300">
+            <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-lg hover:border-gray-300 transition-all duration-300">
               <div className="flex flex-col items-center text-center">
                 <div className="w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 mb-4 flex items-center justify-center">
                   <img
@@ -687,14 +688,14 @@ const Home = () => {
                 <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-900 mb-3">
                   Better Decision Making
                 </h3>
-                <p className="text-sm sm:text-base text-gray-600 leading-relaxed">
+                <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
                   Receive a full report before making a purchase.
                 </p>
               </div>
             </div>
 
             {/* Card 4 */}
-            <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-lg transition-shadow duration-300">
+            <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-lg hover:border-gray-300 transition-all duration-300">
               <div className="flex flex-col items-center text-center">
                 <div className="w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 mb-4 flex items-center justify-center">
                   <img
@@ -707,14 +708,14 @@ const Home = () => {
                 <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-900 mb-3">
                   Avoid Costly Repairs
                 </h3>
-                <p className="text-sm sm:text-base text-gray-600 leading-relaxed">
+                <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
                   Detect potential mechanical issues before buying.
                 </p>
               </div>
             </div>
 
             {/* Card 5 */}
-            <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-lg transition-shadow duration-300 sm:col-span-2 md:col-span-1">
+            <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-lg hover:border-gray-300 transition-all duration-300 sm:col-span-2 md:col-span-1">
               <div className="flex flex-col items-center text-center">
                 <div className="w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 mb-4 flex items-center justify-center">
                   <img
@@ -727,7 +728,7 @@ const Home = () => {
                 <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-900 mb-3">
                   Inspection at Doorstep
                 </h3>
-                <p className="text-sm sm:text-base text-gray-600 leading-relaxed">
+                <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
                   Enjoy the convenience of a professional car inspection at your
                   doorstep. Save time and effort while ensuring a reliable,
                   hassle-free inspection experience.
@@ -736,7 +737,7 @@ const Home = () => {
             </div>
 
             {/* Card 6 */}
-            <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-lg transition-shadow duration-300 sm:col-span-2 md:col-span-1">
+            <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-lg hover:border-gray-300 transition-all duration-300 sm:col-span-2 md:col-span-1">
               <div className="flex flex-col items-center text-center">
                 <div className="w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 mb-4 flex items-center justify-center">
                   <img
@@ -749,7 +750,7 @@ const Home = () => {
                 <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-900 mb-3">
                   AI Powered Inspection
                 </h3>
-                <p className="text-sm sm:text-base text-gray-600 leading-relaxed">
+                <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
                   Leverage cutting-edge AI technology for accurate and efficient
                   mobile car inspections. Get detailed reports instantly,
                   ensuring your car's condition is thoroughly assessed.
@@ -761,7 +762,7 @@ const Home = () => {
       </section>
 
       {/* How Does Pre-Purchase Car Inspection Work Section */}
-      <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
+      <section className="bg-gray-50 py-6 sm:py-8 md:py-12 lg:py-16">
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="mb-8 sm:mb-10 md:mb-12 text-center">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-5 leading-tight">
@@ -873,7 +874,8 @@ const Home = () => {
                 ))}
               </ul>
               <p className="text-[12px] sm:text-sm md:text-base text-gray-700 leading-relaxed">
-                No matter where you are, <strong>Aman</strong> ensures a
+                No matter where you are,{" "}
+                <strong className="text-green-600">Aman Al Nukhba</strong> ensures a
                 seamless inspection experience.
               </p>
             </div>
@@ -891,14 +893,14 @@ const Home = () => {
             </h2>
             <p className="text-[12px] sm:text-sm md:text-base text-gray-700 leading-relaxed mb-8 sm:mb-10">
               Don't take risks when buying a used car in Dubai. Let{" "}
-              <strong>Aman</strong> provide a{" "}
+              <strong>Aman Al Nukhba</strong> provide a{" "}
               <strong>comprehensive vehicle inspection</strong> to ensure you
               make a wise investment.{" "}
               <strong>Book your inspection today!</strong>
             </p>
             <Link
               to="/contact"
-              className="inline-flex items-center justify-center px-6 sm:px-8 md:px-10 py-3 sm:py-4 bg-green-600 text-white text-sm sm:text-base md:text-lg font-semibold rounded-lg hover:bg-green-700 transition-colors duration-300 shadow-lg hover:shadow-xl transform hover:scale-105"
+              className="inline-flex items-center justify-center px-6 sm:px-8 md:px-10 py-3 sm:py-4 bg-gray-900 text-white text-sm sm:text-base md:text-lg font-semibold rounded-lg hover:bg-gray-800 transition-colors duration-300 shadow-lg hover:shadow-xl transform hover:scale-105"
             >
               <span className="uppercase tracking-wide">Book now</span>
             </Link>
