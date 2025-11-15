@@ -30,7 +30,7 @@ const Privacy = () => {
             {/* Section 1 */}
             <div className="mb-8 sm:mb-10 md:mb-12">
               <div className="flex items-start mb-4 sm:mb-5">
-                <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-green-500 to-green-600 rounded-lg flex items-center justify-center mr-4 flex-shrink-0 shadow-lg">
+                <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-green-500 to-green-600 rounded-lg flex items-center justify-center me-4 flex-shrink-0 shadow-lg">
                   <span className="text-white font-bold text-lg sm:text-xl">
                     1
                   </span>
@@ -39,10 +39,10 @@ const Privacy = () => {
                   Information We Collect
                 </h2>
               </div>
-              <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed mb-4 sm:mb-5 ml-14 sm:ml-16">
+              <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed mb-4 sm:mb-5 ms-14 sm:ms-16">
                 We may collect the following types of information:
               </p>
-              <ul className="space-y-3 sm:space-y-4 ml-14 sm:ml-16">
+              <ul className="space-y-3 sm:space-y-4 ms-14 sm:ms-16">
                 {[
                   {
                     title: "Personal Information:",
@@ -58,7 +58,7 @@ const Privacy = () => {
                   },
                 ].map((item, index) => (
                   <li key={index} className="flex items-start">
-                    <span className="flex-shrink-0 mr-3 mt-1">
+                    <span className="flex-shrink-0 me-3 mt-1">
                       <svg
                         className="w-5 h-5 sm:w-6 sm:h-6 text-green-600"
                         fill="currentColor"
@@ -81,7 +81,7 @@ const Privacy = () => {
             {/* Section 2 */}
             <div className="mb-8 sm:mb-10 md:mb-12">
               <div className="flex items-start mb-4 sm:mb-5">
-                <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-green-500 to-green-600 rounded-lg flex items-center justify-center mr-4 flex-shrink-0 shadow-lg">
+                <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-green-500 to-green-600 rounded-lg flex items-center justify-center me-4 flex-shrink-0 shadow-lg">
                   <span className="text-white font-bold text-lg sm:text-xl">
                     2
                   </span>
@@ -90,10 +90,10 @@ const Privacy = () => {
                   How We Use Your Information
                 </h2>
               </div>
-              <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed mb-4 sm:mb-5 ml-14 sm:ml-16">
+              <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed mb-4 sm:mb-5 ms-14 sm:ms-16">
                 Your information is used for the following purposes:
               </p>
-              <ul className="space-y-3 sm:space-y-4 ml-14 sm:ml-16">
+              <ul className="space-y-3 sm:space-y-4 ms-14 sm:ms-16">
                 {[
                   "To provide and improve our services.",
                   "To process payments and manage subscriptions.",
@@ -102,7 +102,7 @@ const Privacy = () => {
                   "To comply with legal obligations.",
                 ].map((item, index) => (
                   <li key={index} className="flex items-start">
-                    <span className="flex-shrink-0 mr-3 mt-1">
+                    <span className="flex-shrink-0 me-3 mt-1">
                       <svg
                         className="w-5 h-5 sm:w-6 sm:h-6 text-green-600"
                         fill="currentColor"
@@ -122,7 +122,7 @@ const Privacy = () => {
             {/* Section 3 */}
             <div className="mb-8 sm:mb-10 md:mb-12">
               <div className="flex items-start mb-4 sm:mb-5">
-                <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-green-500 to-green-600 rounded-lg flex items-center justify-center mr-4 flex-shrink-0 shadow-lg">
+                <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-green-500 to-green-600 rounded-lg flex items-center justify-center me-4 flex-shrink-0 shadow-lg">
                   <span className="text-white font-bold text-lg sm:text-xl">
                     3
                   </span>
@@ -131,18 +131,18 @@ const Privacy = () => {
                   Sharing Your Information
                 </h2>
               </div>
-              <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed mb-4 sm:mb-5 ml-14 sm:ml-16">
+              <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed mb-4 sm:mb-5 ms-14 sm:ms-16">
                 We do not sell your personal information. However, we may share
                 your information with:
               </p>
-              <ul className="space-y-3 sm:space-y-4 ml-14 sm:ml-16">
+              <ul className="space-y-3 sm:space-y-4 ms-14 sm:ms-16">
                 {[
                   "Service providers who assist in operating our business, such as payment processors or hosting providers.",
                   "Legal authorities if required by law or to protect our legal rights.",
                   "Third parties with your consent.",
                 ].map((item, index) => (
                   <li key={index} className="flex items-start">
-                    <span className="flex-shrink-0 mr-3 mt-1">
+                    <span className="flex-shrink-0 me-3 mt-1">
                       <svg
                         className="w-5 h-5 sm:w-6 sm:h-6 text-green-600"
                         fill="currentColor"
@@ -162,7 +162,7 @@ const Privacy = () => {
             {/* Section 4 */}
             <div className="mb-8 sm:mb-10 md:mb-12">
               <div className="flex items-start mb-4 sm:mb-5">
-                <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-green-500 to-green-600 rounded-lg flex items-center justify-center mr-4 flex-shrink-0 shadow-lg">
+                <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-green-500 to-green-600 rounded-lg flex items-center justify-center me-4 flex-shrink-0 shadow-lg">
                   <span className="text-white font-bold text-lg sm:text-xl">
                     4
                   </span>
@@ -171,7 +171,7 @@ const Privacy = () => {
                   Data Security
                 </h2>
               </div>
-              <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed ml-14 sm:ml-16">
+              <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed ms-14 sm:ms-16">
                 We implement industry-standard security measures to protect your
                 data. However, no method of transmission over the Internet or
                 electronic storage is completely secure, and we cannot guarantee
@@ -182,7 +182,7 @@ const Privacy = () => {
             {/* Section 5 */}
             <div className="mb-8 sm:mb-10 md:mb-12">
               <div className="flex items-start mb-4 sm:mb-5">
-                <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-green-500 to-green-600 rounded-lg flex items-center justify-center mr-4 flex-shrink-0 shadow-lg">
+                <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-green-500 to-green-600 rounded-lg flex items-center justify-center me-4 flex-shrink-0 shadow-lg">
                   <span className="text-white font-bold text-lg sm:text-xl">
                     5
                   </span>
@@ -191,10 +191,10 @@ const Privacy = () => {
                   Your Rights
                 </h2>
               </div>
-              <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed mb-4 sm:mb-5 ml-14 sm:ml-16">
+              <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed mb-4 sm:mb-5 ms-14 sm:ms-16">
                 You have the right to:
               </p>
-              <ul className="space-y-3 sm:space-y-4 ml-14 sm:ml-16">
+              <ul className="space-y-3 sm:space-y-4 ms-14 sm:ms-16">
                 {[
                   "Access the personal information we hold about you.",
                   "Request corrections to your personal information.",
@@ -202,7 +202,7 @@ const Privacy = () => {
                   "Opt-out of marketing communications.",
                 ].map((item, index) => (
                   <li key={index} className="flex items-start">
-                    <span className="flex-shrink-0 mr-3 mt-1">
+                    <span className="flex-shrink-0 me-3 mt-1">
                       <svg
                         className="w-5 h-5 sm:w-6 sm:h-6 text-green-600"
                         fill="currentColor"
@@ -217,7 +217,7 @@ const Privacy = () => {
                   </li>
                 ))}
               </ul>
-              <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed mt-4 sm:mt-5 ml-14 sm:ml-16">
+              <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed mt-4 sm:mt-5 ms-14 sm:ms-16">
                 To exercise these rights, please contact us at{" "}
                 <a
                   href="mailto:Amanalnukhba@gmail.com"
@@ -232,7 +232,7 @@ const Privacy = () => {
             {/* Section 6 */}
             <div className="mb-8 sm:mb-10 md:mb-12">
               <div className="flex items-start mb-4 sm:mb-5">
-                <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-green-500 to-green-600 rounded-lg flex items-center justify-center mr-4 flex-shrink-0 shadow-lg">
+                <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-green-500 to-green-600 rounded-lg flex items-center justify-center me-4 flex-shrink-0 shadow-lg">
                   <span className="text-white font-bold text-lg sm:text-xl">
                     6
                   </span>
@@ -241,7 +241,7 @@ const Privacy = () => {
                   Third-Party Links
                 </h2>
               </div>
-              <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed ml-14 sm:ml-16">
+              <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed ms-14 sm:ms-16">
                 Our website may contain links to third-party websites. We are
                 not responsible for the privacy practices or content of those
                 sites. Please review their privacy policies before providing any
@@ -252,7 +252,7 @@ const Privacy = () => {
             {/* Section 7 */}
             <div className="mb-8 sm:mb-10 md:mb-12">
               <div className="flex items-start mb-4 sm:mb-5">
-                <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-green-500 to-green-600 rounded-lg flex items-center justify-center mr-4 flex-shrink-0 shadow-lg">
+                <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-green-500 to-green-600 rounded-lg flex items-center justify-center me-4 flex-shrink-0 shadow-lg">
                   <span className="text-white font-bold text-lg sm:text-xl">
                     7
                   </span>
@@ -261,7 +261,7 @@ const Privacy = () => {
                   Changes to This Privacy Policy
                 </h2>
               </div>
-              <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed ml-14 sm:ml-16">
+              <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed ms-14 sm:ms-16">
                 We may update this Privacy Policy from time to time. Any changes
                 will be posted on this page with the updated effective date.
                 Your continued use of our services constitutes your acceptance
@@ -272,7 +272,7 @@ const Privacy = () => {
             {/* Section 8 */}
             <div className="mb-8 sm:mb-10 md:mb-12">
               <div className="flex items-start mb-4 sm:mb-5">
-                <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-green-500 to-green-600 rounded-lg flex items-center justify-center mr-4 flex-shrink-0 shadow-lg">
+                <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-green-500 to-green-600 rounded-lg flex items-center justify-center me-4 flex-shrink-0 shadow-lg">
                   <span className="text-white font-bold text-lg sm:text-xl">
                     8
                   </span>
@@ -281,14 +281,14 @@ const Privacy = () => {
                   Contact Us
                 </h2>
               </div>
-              <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed mb-4 sm:mb-5 ml-14 sm:ml-16">
+              <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed mb-4 sm:mb-5 ms-14 sm:ms-16">
                 If you have any questions about this Privacy Policy or how we
                 handle your information, please contact us:
               </p>
-              <ul className="space-y-3 sm:space-y-4 ml-14 sm:ml-16">
+              <ul className="space-y-3 sm:space-y-4 ms-14 sm:ms-16">
                 <li className="flex items-center">
                   <svg
-                    className="w-5 h-5 sm:w-6 sm:h-6 text-green-600 mr-3 flex-shrink-0"
+                    className="w-5 h-5 sm:w-6 sm:h-6 text-green-600 me-3 flex-shrink-0"
                     fill="none"
                     stroke="currentColor"
                     viewBox="0 0 24 24"
@@ -309,7 +309,7 @@ const Privacy = () => {
                 </li>
                 <li className="flex items-start">
                   <svg
-                    className="w-5 h-5 sm:w-6 sm:h-6 text-green-600 mr-3 mt-1 flex-shrink-0"
+                    className="w-5 h-5 sm:w-6 sm:h-6 text-green-600 me-3 mt-1 flex-shrink-0"
                     fill="none"
                     stroke="currentColor"
                     viewBox="0 0 24 24"

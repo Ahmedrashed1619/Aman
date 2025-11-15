@@ -369,7 +369,7 @@ const Services = () => {
               <ul className="space-y-2 mb-4 sm:mb-5">
                 {features.map((feature, index) => (
                   <li key={index} className="flex items-start">
-                    <span className="flex-shrink-0 mr-2 sm:mr-3 mt-0.5 sm:mt-1">
+                    <span className="flex-shrink-0 me-2 sm:me-3 mt-0.5 sm:mt-1">
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
                         className="w-5 h-5 sm:w-6 sm:h-6 text-green-600"
@@ -412,7 +412,7 @@ const Services = () => {
                   className="inline-flex items-center justify-center px-4 sm:px-5 md:px-6 py-3 sm:py-4 bg-gray-900 text-white text-xs sm:text-sm md:text-base font-semibold rounded-lg hover:bg-gray-800 transition-colors duration-300 shadow-lg hover:shadow-xl transform hover:scale-105 w-full sm:w-auto"
                 >
                   <svg
-                    className="w-4 h-4 sm:w-5 sm:h-5 mr-2 flex-shrink-0"
+                    className="w-4 h-4 sm:w-5 sm:h-5 me-2 flex-shrink-0"
                     fill="none"
                     stroke="currentColor"
                     viewBox="0 0 24 24"
@@ -625,7 +625,7 @@ const Services = () => {
             <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-lg hover:border-gray-300 transition-all duration-300">
               <div className="flex flex-col">
                 <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-900 mb-3 sm:mb-4 flex items-start">
-                  <span className="mr-2 flex-shrink-0 mt-1">
+                  <span className="me-2 flex-shrink-0 mt-1">
                     <svg
                       className="w-5 h-5 sm:w-6 sm:h-6 text-green-600"
                       fill="currentColor"
@@ -648,7 +648,7 @@ const Services = () => {
             <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-lg hover:border-gray-300 transition-all duration-300">
               <div className="flex flex-col">
                 <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-900 mb-3 sm:mb-4 flex items-start">
-                  <span className="mr-2 flex-shrink-0 mt-1">
+                  <span className="me-2 flex-shrink-0 mt-1">
                     <svg
                       className="w-5 h-5 sm:w-6 sm:h-6 text-green-600"
                       fill="currentColor"
@@ -671,7 +671,7 @@ const Services = () => {
             <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-lg hover:border-gray-300 transition-all duration-300">
               <div className="flex flex-col">
                 <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-900 mb-3 sm:mb-4 flex items-start">
-                  <span className="mr-2 flex-shrink-0 mt-1">
+                  <span className="me-2 flex-shrink-0 mt-1">
                     <svg
                       className="w-5 h-5 sm:w-6 sm:h-6 text-green-600"
                       fill="currentColor"
@@ -685,19 +685,19 @@ const Services = () => {
                 </h3>
                 <ul className="text-sm sm:text-base text-gray-700 leading-relaxed space-y-2 mt-2">
                   <li className="flex items-start">
-                    <span className="mr-2 text-green-600">•</span>
+                    <span className="me-2 text-green-600">•</span>
                     <span>Engine compression test</span>
                   </li>
                   <li className="flex items-start">
-                    <span className="mr-2 text-green-600">•</span>
+                    <span className="me-2 text-green-600">•</span>
                     <span>Leak inspection</span>
                   </li>
                   <li className="flex items-start">
-                    <span className="mr-2 text-green-600">•</span>
+                    <span className="me-2 text-green-600">•</span>
                     <span>Temperature evaluation</span>
                   </li>
                   <li className="flex items-start">
-                    <span className="mr-2 text-green-600">•</span>
+                    <span className="me-2 text-green-600">•</span>
                     <span>Abnormal noise diagnostics</span>
                   </li>
                 </ul>
@@ -708,7 +708,7 @@ const Services = () => {
             <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-lg hover:border-gray-300 transition-all duration-300">
               <div className="flex flex-col">
                 <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-900 mb-3 sm:mb-4 flex items-start">
-                  <span className="mr-2 flex-shrink-0 mt-1">
+                  <span className="me-2 flex-shrink-0 mt-1">
                     <svg
                       className="w-5 h-5 sm:w-6 sm:h-6 text-green-600"
                       fill="currentColor"
@@ -722,15 +722,15 @@ const Services = () => {
                 </h3>
                 <ul className="text-sm sm:text-base text-gray-700 leading-relaxed space-y-2 mt-2">
                   <li className="flex items-start">
-                    <span className="mr-2 text-green-600">•</span>
+                    <span className="me-2 text-green-600">•</span>
                     <span>Shift testing</span>
                   </li>
                   <li className="flex items-start">
-                    <span className="mr-2 text-green-600">•</span>
+                    <span className="me-2 text-green-600">•</span>
                     <span>Oil condition</span>
                   </li>
                   <li className="flex items-start">
-                    <span className="mr-2 text-green-600">•</span>
+                    <span className="me-2 text-green-600">•</span>
                     <span>Performance across all speeds</span>
                   </li>
                 </ul>
@@ -741,7 +741,7 @@ const Services = () => {
             <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-lg hover:border-gray-300 transition-all duration-300">
               <div className="flex flex-col">
                 <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-900 mb-3 sm:mb-4 flex items-start">
-                  <span className="mr-2 flex-shrink-0 mt-1">
+                  <span className="me-2 flex-shrink-0 mt-1">
                     <svg
                       className="w-5 h-5 sm:w-6 sm:h-6 text-green-600"
                       fill="currentColor"
@@ -755,15 +755,15 @@ const Services = () => {
                 </h3>
                 <ul className="text-sm sm:text-base text-gray-700 leading-relaxed space-y-2 mt-2">
                   <li className="flex items-start">
-                    <span className="mr-2 text-green-600">•</span>
+                    <span className="me-2 text-green-600">•</span>
                     <span>Reading hidden & active fault codes</span>
                   </li>
                   <li className="flex items-start">
-                    <span className="mr-2 text-green-600">•</span>
+                    <span className="me-2 text-green-600">•</span>
                     <span>Sensor evaluation</span>
                   </li>
                   <li className="flex items-start">
-                    <span className="mr-2 text-green-600">•</span>
+                    <span className="me-2 text-green-600">•</span>
                     <span>ABS, Airbag, ECU analysis</span>
                   </li>
                 </ul>
@@ -774,7 +774,7 @@ const Services = () => {
             <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-lg hover:border-gray-300 transition-all duration-300">
               <div className="flex flex-col">
                 <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-900 mb-3 sm:mb-4 flex items-start">
-                  <span className="mr-2 flex-shrink-0 mt-1">
+                  <span className="me-2 flex-shrink-0 mt-1">
                     <svg
                       className="w-5 h-5 sm:w-6 sm:h-6 text-green-600"
                       fill="currentColor"
@@ -788,19 +788,19 @@ const Services = () => {
                 </h3>
                 <ul className="text-sm sm:text-base text-gray-700 leading-relaxed space-y-2 mt-2">
                   <li className="flex items-start">
-                    <span className="mr-2 text-green-600">•</span>
+                    <span className="me-2 text-green-600">•</span>
                     <span>Lighting system</span>
                   </li>
                   <li className="flex items-start">
-                    <span className="mr-2 text-green-600">•</span>
+                    <span className="me-2 text-green-600">•</span>
                     <span>Battery & alternator</span>
                   </li>
                   <li className="flex items-start">
-                    <span className="mr-2 text-green-600">•</span>
+                    <span className="me-2 text-green-600">•</span>
                     <span>Starter motor</span>
                   </li>
                   <li className="flex items-start">
-                    <span className="mr-2 text-green-600">•</span>
+                    <span className="me-2 text-green-600">•</span>
                     <span>All sensors & wiring systems</span>
                   </li>
                 </ul>
@@ -811,7 +811,7 @@ const Services = () => {
             <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-lg hover:border-gray-300 transition-all duration-300">
               <div className="flex flex-col">
                 <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-900 mb-3 sm:mb-4 flex items-start">
-                  <span className="mr-2 flex-shrink-0 mt-1">
+                  <span className="me-2 flex-shrink-0 mt-1">
                     <svg
                       className="w-5 h-5 sm:w-6 sm:h-6 text-green-600"
                       fill="currentColor"
@@ -825,23 +825,23 @@ const Services = () => {
                 </h3>
                 <ul className="text-sm sm:text-base text-gray-700 leading-relaxed space-y-2 mt-2">
                   <li className="flex items-start">
-                    <span className="mr-2 text-green-600">•</span>
+                    <span className="me-2 text-green-600">•</span>
                     <span>Shocks</span>
                   </li>
                   <li className="flex items-start">
-                    <span className="mr-2 text-green-600">•</span>
+                    <span className="me-2 text-green-600">•</span>
                     <span>Struts</span>
                   </li>
                   <li className="flex items-start">
-                    <span className="mr-2 text-green-600">•</span>
+                    <span className="me-2 text-green-600">•</span>
                     <span>Bushings</span>
                   </li>
                   <li className="flex items-start">
-                    <span className="mr-2 text-green-600">•</span>
+                    <span className="me-2 text-green-600">•</span>
                     <span>Arms</span>
                   </li>
                   <li className="flex items-start">
-                    <span className="mr-2 text-green-600">•</span>
+                    <span className="me-2 text-green-600">•</span>
                     <span>Subframe condition</span>
                   </li>
                 </ul>
@@ -852,7 +852,7 @@ const Services = () => {
             <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-lg hover:border-gray-300 transition-all duration-300 md:col-span-2 lg:col-span-1">
               <div className="flex flex-col">
                 <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-900 mb-3 sm:mb-4 flex items-start">
-                  <span className="mr-2 flex-shrink-0 mt-1">
+                  <span className="me-2 flex-shrink-0 mt-1">
                     <svg
                       className="w-5 h-5 sm:w-6 sm:h-6 text-green-600"
                       fill="currentColor"
@@ -895,7 +895,7 @@ const Services = () => {
             <div className="bg-white p-6 sm:p-8 rounded-xl border-2 border-gray-200 shadow-sm hover:shadow-lg hover:border-gray-300 transition-all duration-300 flex flex-col">
               <div className="mb-6">
                 <div className="flex mb-4">
-                  <span className="mr-2 flex-shrink-0 mt-1">
+                  <span className="me-2 flex-shrink-0 mt-1">
                     <svg
                       className="w-5 h-5 sm:w-6 sm:h-6 text-green-600"
                       fill="currentColor"
@@ -929,7 +929,7 @@ const Services = () => {
                     "Summary report",
                   ].map((item, index) => (
                     <li key={index} className="flex items-start">
-                      <span className="mr-2 text-green-600 flex-shrink-0 mt-1">
+                      <span className="me-2 text-green-600 flex-shrink-0 mt-1">
                         •
                       </span>
                       <span className="text-sm sm:text-base text-gray-700 leading-relaxed">
@@ -949,7 +949,7 @@ const Services = () => {
                     "Initial condition assessment",
                   ].map((item, index) => (
                     <li key={index} className="flex items-start">
-                      <span className="mr-2 text-green-600 flex-shrink-0 mt-1">
+                      <span className="me-2 text-green-600 flex-shrink-0 mt-1">
                         ✔
                       </span>
                       <span className="text-sm sm:text-base text-gray-700 leading-relaxed">
@@ -965,7 +965,7 @@ const Services = () => {
             <div className="bg-white p-6 sm:p-8 rounded-xl border-2 border-green-300 shadow-lg hover:shadow-xl hover:border-green-400 transition-all duration-300 flex flex-col transform hover:-translate-y-1">
               <div className="mb-6">
                 <div className="flex mb-4">
-                  <span className="mr-2 flex-shrink-0 mt-1">
+                  <span className="me-2 flex-shrink-0 mt-1">
                     <svg
                       className="w-5 h-5 sm:w-6 sm:h-6 text-green-600"
                       fill="currentColor"
@@ -1000,7 +1000,7 @@ const Services = () => {
                     "Detailed report with photos",
                   ].map((item, index) => (
                     <li key={index} className="flex items-start">
-                      <span className="mr-2 text-green-600 flex-shrink-0 mt-1">
+                      <span className="me-2 text-green-600 flex-shrink-0 mt-1">
                         •
                       </span>
                       <span className="text-sm sm:text-base text-gray-700 leading-relaxed">
@@ -1020,7 +1020,7 @@ const Services = () => {
                     "Full condition evaluation",
                   ].map((item, index) => (
                     <li key={index} className="flex items-start">
-                      <span className="mr-2 text-green-600 flex-shrink-0 mt-1">
+                      <span className="me-2 text-green-600 flex-shrink-0 mt-1">
                         ✔
                       </span>
                       <span className="text-sm sm:text-base text-gray-700 leading-relaxed">
@@ -1039,7 +1039,7 @@ const Services = () => {
               </div>
               <div className="mb-6 mt-4">
                 <div className="flex mb-4">
-                  <span className="mr-2 flex-shrink-0 mt-1">
+                  <span className="me-2 flex-shrink-0 mt-1">
                     <svg
                       className="w-5 h-5 sm:w-6 sm:h-6 text-green-600"
                       fill="currentColor"
@@ -1077,7 +1077,7 @@ const Services = () => {
                     "Expert consultation session",
                   ].map((item, index) => (
                     <li key={index} className="flex items-start">
-                      <span className="mr-2 text-green-600 flex-shrink-0 mt-1">
+                      <span className="me-2 text-green-600 flex-shrink-0 mt-1">
                         •
                       </span>
                       <span className="text-sm sm:text-base text-gray-700 leading-relaxed">
@@ -1098,7 +1098,7 @@ const Services = () => {
                     "Maximum confidence before purchase",
                   ].map((item, index) => (
                     <li key={index} className="flex items-start">
-                      <span className="mr-2 text-green-600 flex-shrink-0 mt-1">
+                      <span className="me-2 text-green-600 flex-shrink-0 mt-1">
                         ✔
                       </span>
                       <span className="text-sm sm:text-base text-gray-700 leading-relaxed">
@@ -1135,7 +1135,7 @@ const Services = () => {
               <ul className="space-y-3 sm:space-y-4 mb-6 sm:mb-8">
                 {serviceAreas.map((area, index) => (
                   <li key={index} className="flex items-start">
-                    <span className="flex-shrink-0 mr-2 sm:mr-3 mt-0.5 sm:mt-1">
+                    <span className="flex-shrink-0 me-2 sm:me-3 mt-0.5 sm:mt-1">
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
                         className="w-5 h-5 sm:w-6 sm:h-6 text-green-600"
@@ -1165,7 +1165,7 @@ const Services = () => {
                   className="inline-flex items-center justify-center px-4 sm:px-5 md:px-6 py-3 sm:py-4 bg-gray-900 text-white text-xs sm:text-sm md:text-base font-semibold rounded-lg hover:bg-gray-800 transition-colors duration-300 shadow-lg hover:shadow-xl transform hover:scale-105 w-full sm:w-auto"
                 >
                   <svg
-                    className="w-4 h-4 sm:w-5 sm:h-5 mr-2 flex-shrink-0"
+                    className="w-4 h-4 sm:w-5 sm:h-5 me-2 flex-shrink-0"
                     fill="none"
                     stroke="currentColor"
                     viewBox="0 0 24 24"
@@ -1300,7 +1300,7 @@ const Services = () => {
             {serviceList.map((service, index) => (
               <div
                 key={index}
-                className="flex items-center space-x-2 sm:space-x-3 p-3 sm:p-4 bg-white rounded-lg border border-gray-200 shadow-sm hover:shadow-md transition-shadow duration-300"
+                className="flex items-center gap-2 sm:gap-3 p-3 sm:p-4 bg-white rounded-lg border border-gray-200 shadow-sm hover:shadow-md transition-shadow duration-300"
               >
                 <span className="w-5 h-5 sm:w-6 sm:h-6 text-green-600 flex-shrink-0 flex items-center justify-center">
                   {service.icon}
@@ -1349,7 +1349,7 @@ const Services = () => {
               <ul className="space-y-2 sm:space-y-3 mb-5 sm:mb-6">
                 {whyChooseUs.map((item, index) => (
                   <li key={index} className="flex items-start">
-                    <span className="flex-shrink-0 mr-2 sm:mr-3 mt-0.5 sm:mt-1">
+                    <span className="flex-shrink-0 me-2 sm:me-3 mt-0.5 sm:mt-1">
                       <svg
                         className="w-5 h-5 sm:w-6 sm:h-6 text-green-600"
                         fill="currentColor"
@@ -1409,7 +1409,7 @@ const Services = () => {
               <p className="text-sm sm:text-base text-gray-600 mb-2">
                 Starts From
               </p>
-              <div className="flex items-baseline justify-center space-x-2 mb-2">
+              <div className="flex items-baseline justify-center gap-2 mb-2">
                 <span className="text-lg sm:text-xl text-gray-500 line-through">
                   AED 299
                 </span>
@@ -1440,7 +1440,7 @@ const Services = () => {
 
             {/* Tabby Payment */}
             <div className="flex justify-center items-center mb-6 sm:mb-8">
-              <div className="flex items-center space-x-1 sm:space-x-2 text-sm sm:text-base">
+              <div className="flex items-center gap-1 sm:gap-2 text-sm sm:text-base">
                 <span className="bg-green-600 text-white font-bold p-2 sm:p-3 rounded-lg">
                   tabby
                 </span>
@@ -1509,7 +1509,7 @@ const CountdownTimer = () => {
       <p className="text-sm sm:text-base font-semibold text-gray-900 mb-3 sm:mb-4">
         Intro Limited Time Offer
       </p>
-      <div className="flex items-center justify-center space-x-2 sm:space-x-3">
+      <div className="flex items-center justify-center gap-2 sm:gap-3">
         <span className="bg-black text-white px-3 sm:px-4 py-2 rounded-lg text-sm sm:text-base font-bold">
           {timeLeft.days} Days
         </span>

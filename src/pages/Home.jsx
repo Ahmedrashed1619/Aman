@@ -36,7 +36,7 @@ const Home = () => {
               <ul className="space-y-3 sm:space-y-4 mb-6 sm:mb-7 md:mb-8">
                 {features.map((feature, index) => (
                   <li key={index} className="flex items-start">
-                    <span className="flex-shrink-0 mr-2 sm:mr-3 mt-0.5 sm:mt-1">
+                    <span className="flex-shrink-0 me-2 sm:me-3 mt-0.5 sm:mt-1">
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
                         className="w-5 h-5 sm:w-6 sm:h-6 text-green-600"
@@ -67,7 +67,7 @@ const Home = () => {
                   className="inline-flex items-center justify-center px-4 sm:px-5 md:px-6 py-3 sm:py-4 bg-gray-900 text-white text-xs sm:text-sm md:text-base font-semibold rounded-lg hover:bg-gray-800 transition-colors duration-300 shadow-lg hover:shadow-xl transform hover:scale-105 w-full sm:w-auto"
                 >
                   <svg
-                    className="w-4 h-4 sm:w-5 sm:h-5 mr-2 flex-shrink-0"
+                    className="w-4 h-4 sm:w-5 sm:h-5 me-2 flex-shrink-0"
                     fill="none"
                     stroke="currentColor"
                     viewBox="0 0 24 24"
@@ -291,7 +291,7 @@ const Home = () => {
                 className="inline-flex items-center justify-center px-6 sm:px-8 md:px-10 py-3 sm:py-4 bg-gray-900 text-white text-sm sm:text-base md:text-lg font-semibold rounded-lg hover:bg-gray-800 transition-colors duration-300 shadow-lg hover:shadow-xl transform hover:scale-105"
               >
                 <svg
-                  className="w-4 h-4 sm:w-5 sm:h-5 mr-2"
+                  className="w-4 h-4 sm:w-5 sm:h-5 me-2"
                   fill="none"
                   stroke="currentColor"
                   viewBox="0 0 24 24"
@@ -376,7 +376,7 @@ const Home = () => {
                   "Electrical system diagnostics",
                 ].map((item, index) => (
                   <li key={index} className="flex items-start">
-                    <span className="flex-shrink-0 mr-3 mt-1">
+                    <span className="flex-shrink-0 me-3 mt-1">
                       <svg
                         className="w-5 h-5 sm:w-6 sm:h-6 text-green-600"
                         fill="currentColor"
@@ -453,7 +453,7 @@ const Home = () => {
                   },
                 ].map((item, index) => (
                   <li key={index} className="flex items-start">
-                    <span className="flex-shrink-0 mr-3 mt-1">
+                    <span className="flex-shrink-0 me-3 mt-1">
                       <svg
                         className="w-5 h-5 sm:w-6 sm:h-6 text-green-600"
                         fill="currentColor"
@@ -537,7 +537,7 @@ const Home = () => {
               >
                 <div className="flex flex-col">
                   <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-900 mb-3 sm:mb-4 flex items-start">
-                    <span className="mr-2 flex-shrink-0 mt-1">
+                    <span className="me-2 flex-shrink-0 mt-1">
                       <svg
                         className="w-5 h-5 sm:w-6 sm:h-6 text-green-600"
                         fill="currentColor"
@@ -642,7 +642,7 @@ const Home = () => {
                 className="inline-flex items-center justify-center px-6 sm:px-8 md:px-10 py-3 sm:py-4 bg-gray-900 text-white text-sm sm:text-base md:text-lg font-semibold rounded-lg hover:bg-gray-800 transition-colors duration-300 shadow-lg hover:shadow-xl transform hover:scale-105"
               >
                 <svg
-                  className="w-4 h-4 sm:w-5 sm:h-5 mr-2"
+                  className="w-4 h-4 sm:w-5 sm:h-5 me-2"
                   fill="none"
                   stroke="currentColor"
                   viewBox="0 0 24 24"
@@ -698,7 +698,7 @@ const Home = () => {
                   "Our certified inspector conduct the assessment and provide a detailed report.",
                 ].map((item, index) => (
                   <li key={index} className="flex items-start">
-                    <span className="flex-shrink-0 mr-3 mt-1">
+                    <span className="flex-shrink-0 me-3 mt-1">
                       <svg
                         className="w-5 h-5 sm:w-6 sm:h-6 text-green-600"
                         fill="currentColor"
@@ -958,7 +958,7 @@ const Home = () => {
                   "Deira",
                 ].map((item, index) => (
                   <li key={index} className="flex items-start">
-                    <span className="flex-shrink-0 mr-3 mt-1">
+                    <span className="flex-shrink-0 me-3 mt-1">
                       <svg
                         className="w-5 h-5 sm:w-6 sm:h-6 text-green-600"
                         fill="currentColor"

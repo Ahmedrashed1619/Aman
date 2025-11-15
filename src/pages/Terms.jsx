@@ -37,7 +37,7 @@ const Terms = () => {
                 "Warranty does not include electrical systems, batteries, computers, ECUs, A/C systems, or hydraulic systems.",
               ].map((item, index) => (
                 <div key={index} className="flex items-start">
-                  <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-green-500 to-green-600 rounded-lg flex items-center justify-center mr-4 flex-shrink-0 shadow-lg">
+                  <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-green-500 to-green-600 rounded-lg flex items-center justify-center me-4 flex-shrink-0 shadow-lg">
                     <span className="text-white font-bold text-lg sm:text-xl">
                       {index + 1}
                     </span>
@@ -52,7 +52,7 @@ const Terms = () => {
             {/* Contact Us Section */}
             <div className="mt-12 sm:mt-16 md:mt-20 pt-8 sm:pt-10 md:pt-12 border-t border-gray-200">
               <div className="flex items-start mb-4 sm:mb-5">
-                <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-green-500 to-green-600 rounded-lg flex items-center justify-center mr-4 flex-shrink-0 shadow-lg">
+                <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-green-500 to-green-600 rounded-lg flex items-center justify-center me-4 flex-shrink-0 shadow-lg">
                   <svg
                     className="w-5 h-5 sm:w-6 sm:h-6 text-white"
                     fill="none"
@@ -71,14 +71,14 @@ const Terms = () => {
                   Contact Us
                 </h2>
               </div>
-              <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed mb-4 sm:mb-5 ml-14 sm:ml-16">
+              <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed mb-4 sm:mb-5 ms-14 sm:ms-16">
                 If you have any questions about these Terms and Conditions,
                 please contact us at:
               </p>
-              <ul className="space-y-3 sm:space-y-4 ml-14 sm:ml-16">
+              <ul className="space-y-3 sm:space-y-4 ms-14 sm:ms-16">
                 <li className="flex items-center">
                   <svg
-                    className="w-5 h-5 sm:w-6 sm:h-6 text-green-600 mr-3 flex-shrink-0"
+                    className="w-5 h-5 sm:w-6 sm:h-6 text-green-600 me-3 flex-shrink-0"
                     fill="none"
                     stroke="currentColor"
                     viewBox="0 0 24 24"
@@ -99,7 +99,7 @@ const Terms = () => {
                 </li>
                 <li className="flex items-center">
                   <svg
-                    className="w-5 h-5 sm:w-6 sm:h-6 text-green-600 mr-3 flex-shrink-0"
+                    className="w-5 h-5 sm:w-6 sm:h-6 text-green-600 me-3 flex-shrink-0"
                     fill="none"
                     stroke="currentColor"
                     viewBox="0 0 24 24"

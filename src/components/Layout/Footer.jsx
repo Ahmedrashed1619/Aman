@@ -22,7 +22,7 @@ const Footer = () => {
               Professional React project built with the latest technologies and
               modern design with advanced user interface.
             </p>
-            <div className="flex space-x-4">
+            <div className="flex gap-4">
               {/* X (Twitter) */}
               {/* <a
                 href="https://twitter.com"
@@ -169,7 +169,7 @@ const Footer = () => {
             <p className="text-gray-400 text-sm">
               © 2025 <strong className="text-green-600">Aman Al Nukhba</strong>. All rights reserved.
             </p>
-            <div className="flex space-x-6 mt-4 md:mt-0">
+            <div className="flex gap-6 mt-4 md:mt-0">
               <Link
                 to="/privacy"
                 className="text-gray-400 hover:text-white text-sm transition-colors duration-200"

@@ -21,7 +21,7 @@ const Contact = () => {
               <div className="bg-gradient-to-r from-green-600 to-green-700 p-4 sm:p-6">
                 <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-white flex items-center">
                   <svg
-                    className="w-6 h-6 sm:w-7 sm:h-7 md:w-8 md:h-8 mr-3"
+                    className="w-6 h-6 sm:w-7 sm:h-7 md:w-8 md:h-8 me-3"
                     fill="none"
                     stroke="currentColor"
                     viewBox="0 0 24 24"
@@ -62,14 +62,14 @@ const Contact = () => {
             <div className="space-y-6 sm:space-y-7 md:space-y-8">
               <div className="bg-white p-4 sm:p-6 md:p-8 rounded-xl shadow-xl border border-gray-100 hover:shadow-2xl transition-all duration-300">
                 <div className="flex items-center mb-4 sm:mb-5 md:mb-6">
-                  <div className="w-1 h-8 sm:h-10 bg-gradient-to-b from-green-600 to-green-700 rounded-full mr-3"></div>
+                  <div className="w-1 h-8 sm:h-10 bg-gradient-to-b from-green-600 to-green-700 rounded-full me-3"></div>
                   <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900">
                     Contact Information
                   </h2>
                 </div>
                 <div className="space-y-4 sm:space-y-5 md:space-y-6">
                   <div className="flex items-start group hover:bg-green-50 p-3 sm:p-4 rounded-lg transition-all duration-300 cursor-pointer">
-                    <div className="w-12 h-12 sm:w-14 sm:h-14 bg-gradient-to-br from-green-500 to-green-600 rounded-xl flex items-center justify-center mr-3 sm:mr-4 flex-shrink-0 shadow-lg group-hover:shadow-xl group-hover:scale-110 transition-all duration-300">
+                    <div className="w-12 h-12 sm:w-14 sm:h-14 bg-gradient-to-br from-green-500 to-green-600 rounded-xl flex items-center justify-center me-3 sm:me-4 flex-shrink-0 shadow-lg group-hover:shadow-xl group-hover:scale-110 transition-all duration-300">
                       <svg
                         className="w-6 h-6 sm:w-7 sm:h-7 text-white"
                         fill="none"
@@ -104,7 +104,7 @@ const Contact = () => {
                   </div>
 
                   <div className="flex items-start group hover:bg-green-50 p-3 sm:p-4 rounded-lg transition-all duration-300 cursor-pointer">
-                    <div className="w-12 h-12 sm:w-14 sm:h-14 bg-gradient-to-br from-green-500 to-green-600 rounded-xl flex items-center justify-center mr-3 sm:mr-4 flex-shrink-0 shadow-lg group-hover:shadow-xl group-hover:scale-110 transition-all duration-300">
+                    <div className="w-12 h-12 sm:w-14 sm:h-14 bg-gradient-to-br from-green-500 to-green-600 rounded-xl flex items-center justify-center me-3 sm:me-4 flex-shrink-0 shadow-lg group-hover:shadow-xl group-hover:scale-110 transition-all duration-300">
                       <svg
                         className="w-6 h-6 sm:w-7 sm:h-7 text-white"
                         fill="none"
@@ -139,7 +139,7 @@ const Contact = () => {
                   </div>
 
                   <div className="flex items-start group hover:bg-green-50 p-3 sm:p-4 rounded-lg transition-all duration-300 cursor-pointer">
-                    <div className="w-12 h-12 sm:w-14 sm:h-14 bg-gradient-to-br from-green-500 to-green-600 rounded-xl flex items-center justify-center mr-3 sm:mr-4 flex-shrink-0 shadow-lg group-hover:shadow-xl group-hover:scale-110 transition-all duration-300">
+                    <div className="w-12 h-12 sm:w-14 sm:h-14 bg-gradient-to-br from-green-500 to-green-600 rounded-xl flex items-center justify-center me-3 sm:me-4 flex-shrink-0 shadow-lg group-hover:shadow-xl group-hover:scale-110 transition-all duration-300">
                       <svg
                         className="w-6 h-6 sm:w-7 sm:h-7 text-white"
                         fill="none"
@@ -177,7 +177,7 @@ const Contact = () => {
 
               <div className="bg-gradient-to-br from-green-50 via-green-50/50 to-white p-4 sm:p-6 md:p-8 rounded-xl shadow-xl border border-green-100 hover:shadow-2xl transition-all duration-300">
                 <div className="flex items-center mb-3 sm:mb-4">
-                  <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-green-500 to-green-600 rounded-lg flex items-center justify-center mr-3 shadow-lg">
+                  <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-green-500 to-green-600 rounded-lg flex items-center justify-center me-3 shadow-lg">
                     <svg
                       className="w-5 h-5 sm:w-6 sm:h-6 text-white"
                       fill="none"
@@ -198,7 +198,7 @@ const Contact = () => {
                 </div>
                 <div className="space-y-3 sm:space-y-4">
                   <div className="flex items-center p-2 sm:p-3 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300">
-                    <div className="w-2 h-2 bg-green-500 rounded-full mr-3 flex-shrink-0"></div>
+                    <div className="w-2 h-2 bg-green-500 rounded-full me-3 flex-shrink-0"></div>
                     <p className="text-sm sm:text-base text-gray-700 font-medium">
                       Sunday - Thursday:{" "}
                       <span className="text-green-600 font-semibold">
@@ -207,7 +207,7 @@ const Contact = () => {
                     </p>
                   </div>
                   <div className="flex items-center p-2 sm:p-3 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300">
-                    <div className="w-2 h-2 bg-green-500 rounded-full mr-3 flex-shrink-0"></div>
+                    <div className="w-2 h-2 bg-green-500 rounded-full me-3 flex-shrink-0"></div>
                     <p className="text-sm sm:text-base text-gray-700 font-medium">
                       Friday:{" "}
                       <span className="text-green-600 font-semibold">
@@ -216,7 +216,7 @@ const Contact = () => {
                     </p>
                   </div>
                   {/* <div className="flex items-center p-2 sm:p-3 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300">
-                    <div className="w-2 h-2 bg-gray-400 rounded-full mr-3 flex-shrink-0"></div>
+                    <div className="w-2 h-2 bg-gray-400 rounded-full me-3 flex-shrink-0"></div>
                     <p className="text-sm sm:text-base text-gray-700 font-medium">
                       Saturday: <span className="text-gray-500">Closed</span>
                     </p>

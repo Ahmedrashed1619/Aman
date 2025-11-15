@@ -1,15 +1,17 @@
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
+import { useLanguage } from "../../context/LanguageContext";
 
 const Navbar = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const location = useLocation();
+  const { language, toggleLanguage, t } = useLanguage();
 
   const navigation = [
-    { name: "Home", href: "/" },
-    { name: "About Us", href: "/about" },
-    { name: "Services", href: "/services" },
-    { name: "Contact Us", href: "/contact" },
+    { name: t("nav.home"), href: "/", key: "home" },
+    { name: t("nav.about"), href: "/about", key: "about" },
+    { name: t("nav.services"), href: "/services", key: "services" },
+    { name: t("nav.contact"), href: "/contact", key: "contact" },
   ];
 
   const isActive = (path) => location.pathname === path;
@@ -39,10 +41,14 @@ const Navbar = () => {
 
           {/* Desktop Navigation */}
           <div className="nav-desktop">
-            <nav className="flex items-center space-x-8">
+            <nav
+              className={`flex items-center ${
+                language === "ar" ? "space-x-reverse" : ""
+              } gap-8`}
+            >
               {navigation.map((item) => (
                 <Link
-                  key={item.name}
+                  key={item.key}
                   to={item.href}
                   className={`relative px-4 py-2 text-sm font-semibold transition-all duration-300 group ${
                     isActive(item.href)
@@ -63,15 +69,16 @@ const Navbar = () => {
             </nav>
           </div>
 
-          {/* Contact & Social */}
-          <div className="nav-desktop-flex items-center space-x-4">
-            {/* Phone */}
-            <a
-              href="tel:+97165356383"
+          {/* Language Toggle & Social */}
+          <div className="nav-desktop-flex items-center gap-4">
+            {/* Language Toggle */}
+            <button
+              onClick={toggleLanguage}
               className="flex items-center px-4 py-2 bg-green-600 text-white rounded-lg hover:bg-green-700 transition-colors duration-300 shadow-lg hover:shadow-xl"
+              aria-label="Toggle Language"
             >
               <svg
-                className="w-4 h-4 mr-2"
+                className={`w-4 h-4`}
                 fill="none"
                 stroke="currentColor"
                 viewBox="0 0 24 24"
@@ -80,14 +87,16 @@ const Navbar = () => {
                   strokeLinecap="round"
                   strokeLinejoin="round"
                   strokeWidth={2}
-                  d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
+                  d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129"
                 />
               </svg>
-              <span className="font-semibold">(06) 535 6383</span>
-            </a>
+              <span className="font-semibold">
+                {language === "en" ? "AR" : "EN"}
+              </span>
+            </button>
 
             {/* Social Icons */}
-            <div className="flex items-center space-x-2">
+            <div className="flex items-center gap-2">
               {/* X (Twitter) */}
               {/* <a
                 href="https://twitter.com"
@@ -242,15 +251,19 @@ const Navbar = () => {
                   ))}
                 </div>
 
-                {/* Mobile Contact */}
+                {/* Mobile Language Toggle */}
                 <div className="px-4 pt-4 pb-4 border-t border-gray-100">
-                  <a
-                    href="tel:+97165356383"
+                  <button
+                    onClick={() => {
+                      toggleLanguage();
+                      setIsMenuOpen(false);
+                    }}
                     className="flex items-center justify-center w-full px-4 py-3 bg-gradient-to-r from-green-600 to-green-700 text-white rounded-xl hover:from-green-700 hover:to-green-800 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:scale-105"
-                    onClick={() => setIsMenuOpen(false)}
                   >
                     <svg
-                      className="w-5 h-5 mr-2"
+                      className={`w-5 h-5 ${
+                        language === "ar" ? "ml-2" : "mr-2"
+                      }`}
                       fill="none"
                       stroke="currentColor"
                       viewBox="0 0 24 24"
@@ -259,11 +272,13 @@ const Navbar = () => {
                         strokeLinecap="round"
                         strokeLinejoin="round"
                         strokeWidth={2}
-                        d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
+                        d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129"
                       />
                     </svg>
-                    <span className="font-semibold">(06) 535 6383</span>
-                  </a>
+                    <span className="font-semibold">
+                      {language === "en" ? "العربية" : "English"}
+                    </span>
+                  </button>
                 </div>
               </div>
             </div>
