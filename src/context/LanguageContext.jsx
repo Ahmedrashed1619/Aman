@@ -15,13 +15,13 @@ export const LanguageProvider = ({ children }) => {
   const [language, setLanguage] = useState(() => {
     // Get language from localStorage or default to 'en'
     const savedLanguage = localStorage.getItem("language") || "en";
-    
+
     // Set document direction and language immediately (before React renders)
     if (typeof document !== "undefined") {
       document.documentElement.dir = savedLanguage === "ar" ? "rtl" : "ltr";
       document.documentElement.lang = savedLanguage;
     }
-    
+
     return savedLanguage;
   });
 
@@ -44,7 +44,7 @@ export const LanguageProvider = ({ children }) => {
         }
       } finally {
         // Mark as loaded in HTML to show content
-        document.documentElement.setAttribute('data-loaded', 'true');
+        document.documentElement.setAttribute("data-loaded", "true");
         // Small delay to ensure smooth transition
         setTimeout(() => {
           setIsLoading(false);
@@ -93,11 +93,14 @@ export const LanguageProvider = ({ children }) => {
   return (
     <LanguageContext.Provider value={value}>
       {isLoading ? (
-        <div 
+        <div
           className="fixed inset-0 bg-white z-[9999] flex items-center justify-center"
-          style={{ 
-            fontFamily: language === "ar" ? "'Montserrat Arabic', sans-serif" : "'Poppins', sans-serif",
-            direction: language === "ar" ? "rtl" : "ltr"
+          style={{
+            fontFamily:
+              language === "ar"
+                ? "'Montserrat Arabic', sans-serif"
+                : "'Poppins', sans-serif",
+            direction: language === "ar" ? "rtl" : "ltr",
           }}
         >
           <div className="text-center">
@@ -113,4 +116,3 @@ export const LanguageProvider = ({ children }) => {
     </LanguageContext.Provider>
   );
 };
-
