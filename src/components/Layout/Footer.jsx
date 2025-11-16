@@ -177,8 +177,7 @@ const Footer = () => {
                   📍
                 </span>
                 <p className="text-sm sm:text-base text-gray-300 leading-relaxed">
-                  Sharjah - Al Ruqa Al Hamra - Al Weam Center - Opposite Souq Al
-                  Haraj - Showroom No. 8
+                  {t("footer.location")}
                 </p>
               </div>
             </div>
@@ -187,9 +186,10 @@ const Footer = () => {
 
         <div className="border-t border-gray-800 mt-8 sm:mt-10 pt-6 sm:pt-8">
           <div className="flex flex-col sm:flex-row justify-between items-center gap-4">
-            <p className="text-xs sm:text-sm text-gray-400 text-center sm:text-left">
+            <p className="text-xs sm:text-sm text-gray-400 text-center sm:text-start">
               {t("footer.copyright")}{" "}
-              <strong className="text-green-600">Aman Al Nukhba</strong>.{" "}
+              {new Date().getFullYear()}{" "}
+              <strong className="text-green-600">{t("services.professionalService.amanalnukhba")}</strong>.{" "}
               {t("footer.rightsReserved")}
             </p>
             <div className="flex gap-4 sm:gap-6">

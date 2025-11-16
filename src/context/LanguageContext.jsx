@@ -1,4 +1,4 @@
-import { createContext, useContext, useState, useEffect } from "react";
+import { createContext, useContext, useState, useEffect, useRef } from "react";
 
 const LanguageContext = createContext();
 
@@ -26,12 +26,29 @@ export const LanguageProvider = ({ children }) => {
   });
 
   const [translations, setTranslations] = useState({});
-  const [isLoading, setIsLoading] = useState(true);
+  const [isInitialLoad, setIsInitialLoad] = useState(true);
+  const [isChangingLanguage, setIsChangingLanguage] = useState(false);
+  const isFirstRender = useRef(true);
 
   useEffect(() => {
     // Load translations based on current language
     const loadTranslations = async () => {
-      setIsLoading(true);
+      const isFirstTime = isFirstRender.current;
+      isFirstRender.current = false;
+
+      // Get saved scroll position from sessionStorage (if language was changed)
+      const savedScrollPosition = sessionStorage.getItem("scrollPosition");
+      const scrollPosition = savedScrollPosition
+        ? parseInt(savedScrollPosition, 10)
+        : 0;
+
+      // Only show loading screen on initial load
+      if (isFirstTime) {
+        setIsChangingLanguage(false);
+      } else {
+        setIsChangingLanguage(true);
+      }
+
       try {
         const translationModule = await import(`../locales/${language}.json`);
         setTranslations(translationModule.default);
@@ -45,10 +62,28 @@ export const LanguageProvider = ({ children }) => {
       } finally {
         // Mark as loaded in HTML to show content
         document.documentElement.setAttribute("data-loaded", "true");
+
+        // Restore scroll position after language change (not on initial load)
+        if (!isFirstTime && scrollPosition > 0) {
+          // Use multiple requestAnimationFrame calls to ensure DOM is fully updated
+          requestAnimationFrame(() => {
+            requestAnimationFrame(() => {
+              window.scrollTo({
+                top: scrollPosition,
+                left: 0,
+                behavior: "instant",
+              });
+              // Clear saved scroll position
+              sessionStorage.removeItem("scrollPosition");
+            });
+          });
+        }
+
         // Small delay to ensure smooth transition
         setTimeout(() => {
-          setIsLoading(false);
-        }, 100);
+          setIsInitialLoad(false);
+          setIsChangingLanguage(false);
+        }, 50);
       }
     };
 
@@ -62,6 +97,10 @@ export const LanguageProvider = ({ children }) => {
   }, [language]);
 
   const toggleLanguage = () => {
+    // Save scroll position before changing language
+    const scrollPosition = window.scrollY;
+    sessionStorage.setItem("scrollPosition", scrollPosition.toString());
+
     const newLanguage = language === "en" ? "ar" : "en";
     setLanguage(newLanguage);
     localStorage.setItem("language", newLanguage);
@@ -87,12 +126,13 @@ export const LanguageProvider = ({ children }) => {
     toggleLanguage,
     t,
     translations,
-    isLoading,
+    isInitialLoad,
+    isChangingLanguage,
   };
 
   return (
     <LanguageContext.Provider value={value}>
-      {isLoading ? (
+      {isInitialLoad ? (
         <div
           className="fixed inset-0 bg-white z-[9999] flex items-center justify-center"
           style={{
@@ -111,7 +151,13 @@ export const LanguageProvider = ({ children }) => {
           </div>
         </div>
       ) : (
-        children
+        <div
+          className={`transition-opacity duration-300 ${
+            isChangingLanguage ? "opacity-70" : "opacity-100"
+          }`}
+        >
+          {children}
+        </div>
       )}
     </LanguageContext.Provider>
   );

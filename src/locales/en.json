@@ -719,10 +719,11 @@
     "description": "Professional React project built with the latest technologies and modern design with advanced user interface.",
     "quickLinks": "Quick Links",
     "contactInfo": "Contact Info",
-    "copyright": "© 2025",
+    "copyright": "Copyright ©",
     "rightsReserved": "All rights reserved.",
     "privacyPolicy": "Privacy Policy",
-    "termsOfService": "Terms of Service"
+    "termsOfService": "Terms of Service",
+    "location": "Sharjah - Al Ruqa Al Hamra - Al Weam Center - Opposite Souq Al Haraj - Showroom No. 8"
   },
   "notFound": {
     "title": "Page Not Found",
