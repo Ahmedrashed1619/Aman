@@ -723,5 +723,12 @@
     "rightsReserved": "All rights reserved.",
     "privacyPolicy": "Privacy Policy",
     "termsOfService": "Terms of Service"
+  },
+  "notFound": {
+    "title": "Page Not Found",
+    "description": "Oops! The page you're looking for doesn't exist. It might have been moved, deleted, or the URL might be incorrect.",
+    "goHome": "Go to Homepage",
+    "contactUs": "Contact Us",
+    "quickLinks": "Or visit one of these pages:"
   }
 }
