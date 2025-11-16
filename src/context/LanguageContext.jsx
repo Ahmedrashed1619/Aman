@@ -11,16 +11,27 @@ export const useLanguage = () => {
 };
 
 export const LanguageProvider = ({ children }) => {
+  // Initialize language and set document attributes immediately (synchronously)
   const [language, setLanguage] = useState(() => {
     // Get language from localStorage or default to 'en'
-    return localStorage.getItem("language") || "en";
+    const savedLanguage = localStorage.getItem("language") || "en";
+    
+    // Set document direction and language immediately (before React renders)
+    if (typeof document !== "undefined") {
+      document.documentElement.dir = savedLanguage === "ar" ? "rtl" : "ltr";
+      document.documentElement.lang = savedLanguage;
+    }
+    
+    return savedLanguage;
   });
 
   const [translations, setTranslations] = useState({});
+  const [isLoading, setIsLoading] = useState(true);
 
   useEffect(() => {
     // Load translations based on current language
     const loadTranslations = async () => {
+      setIsLoading(true);
       try {
         const translationModule = await import(`../locales/${language}.json`);
         setTranslations(translationModule.default);
@@ -31,6 +42,13 @@ export const LanguageProvider = ({ children }) => {
           const enModule = await import(`../locales/en.json`);
           setTranslations(enModule.default);
         }
+      } finally {
+        // Mark as loaded in HTML to show content
+        document.documentElement.setAttribute('data-loaded', 'true');
+        // Small delay to ensure smooth transition
+        setTimeout(() => {
+          setIsLoading(false);
+        }, 100);
       }
     };
 
@@ -69,10 +87,30 @@ export const LanguageProvider = ({ children }) => {
     toggleLanguage,
     t,
     translations,
+    isLoading,
   };
 
   return (
-    <LanguageContext.Provider value={value}>{children}</LanguageContext.Provider>
+    <LanguageContext.Provider value={value}>
+      {isLoading ? (
+        <div 
+          className="fixed inset-0 bg-white z-[9999] flex items-center justify-center"
+          style={{ 
+            fontFamily: language === "ar" ? "'Montserrat Arabic', sans-serif" : "'Poppins', sans-serif",
+            direction: language === "ar" ? "rtl" : "ltr"
+          }}
+        >
+          <div className="text-center">
+            <div className="inline-block animate-spin rounded-full h-12 w-12 border-4 border-gray-200 border-t-green-600 mb-4"></div>
+            <p className="text-gray-600 text-sm sm:text-base">
+              {language === "ar" ? "جاري التحميل..." : "Loading..."}
+            </p>
+          </div>
+        </div>
+      ) : (
+        children
+      )}
+    </LanguageContext.Provider>
   );
 };
 

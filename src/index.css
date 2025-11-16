@@ -76,6 +76,18 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Prevent FOUC - Hide content until translations are loaded */
+html:not([data-loaded="true"]) body {
+  visibility: hidden;
+  opacity: 0;
+}
+
+html[data-loaded="true"] body {
+  visibility: visible;
+  opacity: 1;
+  transition: opacity 0.2s ease-in;
+}
+
 @layer base {
   * {
     @apply border-gray-200;
