@@ -1,6 +1,9 @@
 import { Link } from "react-router-dom";
+import { useLanguage } from "../../context/LanguageContext";
 
 const Footer = () => {
+  const { t } = useLanguage();
+
   return (
     <footer className="bg-gray-900 text-white">
       <div className="w-[95%] mx-auto px-4 sm:px-6 lg:px-8 py-12">
@@ -19,8 +22,8 @@ const Footer = () => {
               />
             </div>
             <p className="text-gray-300 mb-4 max-w-md">
-              Professional React project built with the latest technologies and
-              modern design with advanced user interface.
+              {/* {t("footer.description")} */}
+              {t("services.professionalService.at")} <strong className="text-green-600">{t("services.professionalService.amanalnukhba")}</strong> {t("about.whoWeAre.description2")}
             </p>
             <div className="flex gap-4">
               {/* X (Twitter) */}
@@ -113,14 +116,16 @@ const Footer = () => {
 
           {/* Quick Links */}
           <div>
-            <h3 className="text-lg font-semibold mb-4">Quick Links</h3>
+            <h3 className="text-lg font-semibold mb-4">
+              {t("footer.quickLinks")}
+            </h3>
             <ul className="space-y-2">
               <li>
                 <Link
                   to="/"
                   className="text-gray-300 hover:text-white transition-colors duration-200"
                 >
-                  Home
+                  {t("nav.home")}
                 </Link>
               </li>
               <li>
@@ -128,7 +133,7 @@ const Footer = () => {
                   to="/about"
                   className="text-gray-300 hover:text-white transition-colors duration-200"
                 >
-                  About
+                  {t("nav.about")}
                 </Link>
               </li>
               <li>
@@ -136,7 +141,7 @@ const Footer = () => {
                   to="/services"
                   className="text-gray-300 hover:text-white transition-colors duration-200"
                 >
-                  Services
+                  {t("nav.services")}
                 </Link>
               </li>
               <li>
@@ -144,7 +149,7 @@ const Footer = () => {
                   to="/contact"
                   className="text-gray-300 hover:text-white transition-colors duration-200"
                 >
-                  Contact
+                  {t("nav.contact")}
                 </Link>
               </li>
             </ul>
@@ -152,7 +157,9 @@ const Footer = () => {
 
           {/* Contact Info */}
           <div className="col-span-1 md:col-span-2">
-            <h3 className="text-lg font-semibold mb-4">Contact Info</h3>
+            <h3 className="text-lg font-semibold mb-4">
+              {t("footer.contactInfo")}
+            </h3>
             <div className="space-y-2 text-gray-300">
               <p>📧 Amanalnukhba@gmail.com</p>
               <p>📞 (06) 535 6383</p>
@@ -167,20 +174,22 @@ const Footer = () => {
         <div className="border-t border-gray-800 mt-8 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <p className="text-gray-400 text-sm">
-              © 2025 <strong className="text-green-600">Aman Al Nukhba</strong>. All rights reserved.
+              {t("footer.copyright")}{" "}
+              <strong className="text-green-600">Aman Al Nukhba</strong>.{" "}
+              {t("footer.rightsReserved")}
             </p>
             <div className="flex gap-6 mt-4 md:mt-0">
               <Link
                 to="/privacy"
                 className="text-gray-400 hover:text-white text-sm transition-colors duration-200"
               >
-                Privacy Policy
+                {t("footer.privacyPolicy")}
               </Link>
               <Link
                 to="/terms"
                 className="text-gray-400 hover:text-white text-sm transition-colors duration-200"
               >
-                Terms of Service
+                {t("footer.termsOfService")}
               </Link>
             </div>
           </div>

@@ -1,4 +1,8 @@
+import { useLanguage } from "../context/LanguageContext";
+
 const Privacy = () => {
+  const { t } = useLanguage();
+
   return (
     <div className="min-h-screen">
       <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
@@ -6,12 +10,13 @@ const Privacy = () => {
           {/* Header */}
           <div className="text-center mb-10 sm:mb-12 md:mb-16">
             <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-4 sm:mb-5 leading-tight">
-              <span className="text-green-600">Privacy </span>
-              <span className="text-gray-900">Policy</span>
+              <span className="text-green-600">{t("privacy.title")} </span>
+              <span className="text-gray-900">
+                {t("privacy.titleHighlight")}
+              </span>
             </h1>
             <p className="text-sm sm:text-base md:text-lg text-gray-700 max-w-3xl mx-auto leading-relaxed">
-              Your privacy is important to us. Please read this policy
-              carefully.
+              {t("privacy.subtitle")}
             </p>
           </div>
 
@@ -20,10 +25,7 @@ const Privacy = () => {
             {/* Introduction */}
             <div className="mb-8 sm:mb-10 md:mb-12">
               <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed">
-                Welcome to <strong>Aman Al Nukhba</strong>! Your privacy is
-                important to us. This Privacy Policy explains how we collect,
-                use, and protect your personal information when you use our
-                website and services.
+                {t("privacy.welcomeTo")} <strong>{t("services.professionalService.amanalnukhba")}</strong>{t("privacy.introduction")}
               </p>
             </div>
 
@@ -36,25 +38,25 @@ const Privacy = () => {
                   </span>
                 </div>
                 <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 pt-2">
-                  Information We Collect
+                  {t("privacy.section1.title")}
                 </h2>
               </div>
               <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed mb-4 sm:mb-5 ms-14 sm:ms-16">
-                We may collect the following types of information:
+                {t("privacy.section1.description")}
               </p>
               <ul className="space-y-3 sm:space-y-4 ms-14 sm:ms-16">
                 {[
                   {
-                    title: "Personal Information:",
-                    text: "Name, email address, phone number, billing information, and other details you provide when using our services.",
+                    title: t("privacy.section1.item1.title"),
+                    text: t("privacy.section1.item1.text"),
                   },
                   {
-                    title: "Usage Data:",
-                    text: "Information about how you interact with our website, including IP address, browser type, pages visited, and time spent on the site.",
+                    title: t("privacy.section1.item2.title"),
+                    text: t("privacy.section1.item2.text"),
                   },
                   {
-                    title: "Cookies:",
-                    text: "Small data files stored on your device to enhance your browsing experience. You can manage cookies in your browser settings.",
+                    title: t("privacy.section1.item3.title"),
+                    text: t("privacy.section1.item3.text"),
                   },
                 ].map((item, index) => (
                   <li key={index} className="flex items-start">
@@ -87,19 +89,19 @@ const Privacy = () => {
                   </span>
                 </div>
                 <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 pt-2">
-                  How We Use Your Information
+                  {t("privacy.section2.title")}
                 </h2>
               </div>
               <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed mb-4 sm:mb-5 ms-14 sm:ms-16">
-                Your information is used for the following purposes:
+                {t("privacy.section2.description")}
               </p>
               <ul className="space-y-3 sm:space-y-4 ms-14 sm:ms-16">
                 {[
-                  "To provide and improve our services.",
-                  "To process payments and manage subscriptions.",
-                  "To send notifications, updates, and promotional materials.",
-                  "To respond to inquiries and provide customer support.",
-                  "To comply with legal obligations.",
+                  t("privacy.section2.item1"),
+                  t("privacy.section2.item2"),
+                  t("privacy.section2.item3"),
+                  t("privacy.section2.item4"),
+                  t("privacy.section2.item5"),
                 ].map((item, index) => (
                   <li key={index} className="flex items-start">
                     <span className="flex-shrink-0 me-3 mt-1">
@@ -128,18 +130,17 @@ const Privacy = () => {
                   </span>
                 </div>
                 <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 pt-2">
-                  Sharing Your Information
+                  {t("privacy.section3.title")}
                 </h2>
               </div>
               <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed mb-4 sm:mb-5 ms-14 sm:ms-16">
-                We do not sell your personal information. However, we may share
-                your information with:
+                {t("privacy.section3.description")}
               </p>
               <ul className="space-y-3 sm:space-y-4 ms-14 sm:ms-16">
                 {[
-                  "Service providers who assist in operating our business, such as payment processors or hosting providers.",
-                  "Legal authorities if required by law or to protect our legal rights.",
-                  "Third parties with your consent.",
+                  t("privacy.section3.item1"),
+                  t("privacy.section3.item2"),
+                  t("privacy.section3.item3"),
                 ].map((item, index) => (
                   <li key={index} className="flex items-start">
                     <span className="flex-shrink-0 me-3 mt-1">
@@ -168,14 +169,11 @@ const Privacy = () => {
                   </span>
                 </div>
                 <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 pt-2">
-                  Data Security
+                  {t("privacy.section4.title")}
                 </h2>
               </div>
               <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed ms-14 sm:ms-16">
-                We implement industry-standard security measures to protect your
-                data. However, no method of transmission over the Internet or
-                electronic storage is completely secure, and we cannot guarantee
-                absolute security.
+                {t("privacy.section4.description")}
               </p>
             </div>
 
@@ -188,18 +186,18 @@ const Privacy = () => {
                   </span>
                 </div>
                 <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 pt-2">
-                  Your Rights
+                  {t("privacy.section5.title")}
                 </h2>
               </div>
               <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed mb-4 sm:mb-5 ms-14 sm:ms-16">
-                You have the right to:
+                {t("privacy.section5.description")}
               </p>
               <ul className="space-y-3 sm:space-y-4 ms-14 sm:ms-16">
                 {[
-                  "Access the personal information we hold about you.",
-                  "Request corrections to your personal information.",
-                  "Request deletion of your personal information.",
-                  "Opt-out of marketing communications.",
+                  t("privacy.section5.item1"),
+                  t("privacy.section5.item2"),
+                  t("privacy.section5.item3"),
+                  t("privacy.section5.item4"),
                 ].map((item, index) => (
                   <li key={index} className="flex items-start">
                     <span className="flex-shrink-0 me-3 mt-1">
@@ -218,7 +216,7 @@ const Privacy = () => {
                 ))}
               </ul>
               <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed mt-4 sm:mt-5 ms-14 sm:ms-16">
-                To exercise these rights, please contact us at{" "}
+                {t("privacy.section5.contact")}{" "}
                 <a
                   href="mailto:Amanalnukhba@gmail.com"
                   className="text-gray-700 hover:text-gray-900 font-semibold hover:underline transition-colors duration-300"
@@ -238,14 +236,11 @@ const Privacy = () => {
                   </span>
                 </div>
                 <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 pt-2">
-                  Third-Party Links
+                  {t("privacy.section6.title")}
                 </h2>
               </div>
               <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed ms-14 sm:ms-16">
-                Our website may contain links to third-party websites. We are
-                not responsible for the privacy practices or content of those
-                sites. Please review their privacy policies before providing any
-                information.
+                {t("privacy.section6.description")}
               </p>
             </div>
 
@@ -258,14 +253,11 @@ const Privacy = () => {
                   </span>
                 </div>
                 <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 pt-2">
-                  Changes to This Privacy Policy
+                  {t("privacy.section7.title")}
                 </h2>
               </div>
               <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed ms-14 sm:ms-16">
-                We may update this Privacy Policy from time to time. Any changes
-                will be posted on this page with the updated effective date.
-                Your continued use of our services constitutes your acceptance
-                of the revised policy.
+                {t("privacy.section7.description")}
               </p>
             </div>
 
@@ -278,12 +270,11 @@ const Privacy = () => {
                   </span>
                 </div>
                 <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 pt-2">
-                  Contact Us
+                  {t("privacy.section8.title")}
                 </h2>
               </div>
               <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed mb-4 sm:mb-5 ms-14 sm:ms-16">
-                If you have any questions about this Privacy Policy or how we
-                handle your information, please contact us:
+                {t("privacy.section8.description")}
               </p>
               <ul className="space-y-3 sm:space-y-4 ms-14 sm:ms-16">
                 <li className="flex items-center">
@@ -328,8 +319,7 @@ const Privacy = () => {
                     />
                   </svg>
                   <span className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed">
-                    Address: Sharjah - Al Ruqa Al Hamra - Al Weam Center -
-                    Opposite Souq Al Haraj - Shop No. 8
+                    {t("privacy.section8.address")}
                   </span>
                 </li>
               </ul>
@@ -338,9 +328,7 @@ const Privacy = () => {
             {/* Thank You Message */}
             <div className="mt-8 sm:mt-10 md:mt-12 pt-6 sm:pt-8 border-t border-gray-200">
               <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed text-center font-semibold">
-                Thank you for trusting{" "}
-                <span className="text-green-600 font-bold">Aman Al Nukhba</span>{" "}
-                !
+                {t("privacy.thankYou")} <strong className="text-green-600">{t("services.professionalService.amanalnukhba")}</strong>!
               </p>
             </div>
           </div>

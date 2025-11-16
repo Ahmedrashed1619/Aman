@@ -1,4 +1,8 @@
+import { useLanguage } from "../context/LanguageContext";
+
 const Terms = () => {
+  const { t } = useLanguage();
+
   return (
     <div className="min-h-screen">
       <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
@@ -6,11 +10,11 @@ const Terms = () => {
           {/* Header */}
           <div className="text-center mb-10 sm:mb-12 md:mb-16">
             <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-4 sm:mb-5 leading-tight">
-              <span className="text-green-600">Terms and </span>
-              <span className="text-gray-900">Conditions</span>
+              <span className="text-green-600">{t("terms.title")} </span>
+              <span className="text-gray-900">{t("terms.titleHighlight")}</span>
             </h1>
             <p className="text-sm sm:text-base md:text-lg text-gray-700 max-w-3xl mx-auto leading-relaxed">
-              Please read these terms carefully before using our services
+              {t("terms.subtitle")}
             </p>
           </div>
 
@@ -19,22 +23,22 @@ const Terms = () => {
             {/* Terms and Conditions List */}
             <div className="space-y-5 sm:space-y-6 md:space-y-7 xl:space-y-8">
               {[
-                "The company is responsible only within the scope of the inspection and is not liable for any damages caused by misuse, poor vehicle condition, or vehicle height during inspection.",
-                "The vehicle must be delivered in a proper technical condition suitable for inspection, with all underbody components securely installed.",
-                "The client must not perform any action that may distract or endanger inspection staff.",
-                "The company is not responsible for any damage occurring due to vehicle movement inside or outside the inspection zone.",
-                "No additives, chemicals, or maintenance fluids may be used before or during inspection.",
-                "Warranty does not cover issues caused by low oil levels, overheating, or misuse.",
-                "Engine evaluation is based on the judgment of the inspection engineers using both human expertise and diagnostic systems.",
-                "The company is not responsible for any damages caused by vehicle height or contact with electronic measuring systems.",
-                "The client must review and approve the inspection terms before service begins.",
-                "Warranty does not cover damages caused by misuse, negligence, or abnormal operating conditions.",
-                "Rust, corrosion, and accident-related damages are not covered under responsibility.",
-                "Additional systems such as air suspension, hydraulics, turbo, exhaust, or modified automatic gearboxes are not included unless specifically requested.",
-                "Warranty does not include painting or external body repairs.",
-                "The center reserves the right to stop the inspection if the client interferes or creates unsafe conditions.",
-                "The company is not responsible for issues caused by previous accidents, structural repairs, rust, or hidden defects.",
-                "Warranty does not include electrical systems, batteries, computers, ECUs, A/C systems, or hydraulic systems.",
+                t("terms.terms.term1"),
+                t("terms.terms.term2"),
+                t("terms.terms.term3"),
+                t("terms.terms.term4"),
+                t("terms.terms.term5"),
+                t("terms.terms.term6"),
+                t("terms.terms.term7"),
+                t("terms.terms.term8"),
+                t("terms.terms.term9"),
+                t("terms.terms.term10"),
+                t("terms.terms.term11"),
+                t("terms.terms.term12"),
+                t("terms.terms.term13"),
+                t("terms.terms.term14"),
+                t("terms.terms.term15"),
+                t("terms.terms.term16"),
               ].map((item, index) => (
                 <div key={index} className="flex items-start">
                   <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-green-500 to-green-600 rounded-lg flex items-center justify-center me-4 flex-shrink-0 shadow-lg">
@@ -68,12 +72,11 @@ const Terms = () => {
                   </svg>
                 </div>
                 <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 pt-2">
-                  Contact Us
+                  {t("terms.contactUs.title")}
                 </h2>
               </div>
               <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed mb-4 sm:mb-5 ms-14 sm:ms-16">
-                If you have any questions about these Terms and Conditions,
-                please contact us at:
+                {t("terms.contactUs.description")}
               </p>
               <ul className="space-y-3 sm:space-y-4 ms-14 sm:ms-16">
                 <li className="flex items-center">

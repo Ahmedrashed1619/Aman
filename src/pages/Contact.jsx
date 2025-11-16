@@ -1,4 +1,8 @@
+import { useLanguage } from "../context/LanguageContext";
+
 const Contact = () => {
+  const { t } = useLanguage();
+
   return (
     <div className="min-h-screen">
       <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
@@ -6,12 +10,13 @@ const Contact = () => {
           {/* Header */}
           <div className="text-center mb-10 sm:mb-12 md:mb-16">
             <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-4 sm:mb-5 leading-tight">
-              <span className="text-green-600">Contact </span>
-              <span className="text-gray-900">Us</span>
+              <span className="text-green-600">{t("contact.title")} </span>
+              <span className="text-gray-900">
+                {t("contact.titleHighlight")}
+              </span>
             </h1>
             <p className="text-sm sm:text-base md:text-lg text-gray-700 max-w-3xl mx-auto leading-relaxed">
-              We're here to help. Contact us and we'll get back to you as soon
-              as possible
+              {t("contact.subtitle")}
             </p>
           </div>
 
@@ -39,7 +44,7 @@ const Contact = () => {
                       d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
                     />
                   </svg>
-                  Our Location
+                  {t("contact.location")}
                 </h2>
               </div>
               <div className="w-full h-[300px] sm:h-[400px] md:h-[500px] relative">
@@ -52,7 +57,7 @@ const Contact = () => {
                   allowFullScreen=""
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
-                  title="Our Location - Sharjah, Al Ruqa Al Hamra, Al Weam Center, Opposite Souq Al Haraj, Shop No. 8"
+                  title={t("contact.location")}
                   className="w-full h-full"
                 ></iframe>
               </div>
@@ -64,7 +69,7 @@ const Contact = () => {
                 <div className="flex items-center mb-4 sm:mb-5 md:mb-6">
                   <div className="w-1 h-8 sm:h-10 bg-gradient-to-b from-green-600 to-green-700 rounded-full me-3"></div>
                   <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900">
-                    Contact Information
+                    {t("contact.contactInfo")}
                   </h2>
                 </div>
                 <div className="space-y-4 sm:space-y-5 md:space-y-6">
@@ -86,13 +91,13 @@ const Contact = () => {
                     </div>
                     <div className="flex-1">
                       <h3 className="text-base sm:text-lg md:text-xl font-semibold text-gray-900 mb-1 sm:mb-2 group-hover:text-green-600 transition-colors duration-300">
-                        Email Address
+                        {t("contact.email")}
                       </h3>
                       <a
                         href="mailto:Amanalnukhba@gmail.com"
                         className="block text-sm sm:text-base text-gray-600 hover:text-green-600 transition-colors duration-300"
                       >
-                        Amanalnukhba@gmail.com
+                        {t("common.email")}
                       </a>
                       {/* <a
                       href="mailto:support@aman.com"
@@ -121,13 +126,13 @@ const Contact = () => {
                     </div>
                     <div className="flex-1">
                       <h3 className="text-base sm:text-lg md:text-xl font-semibold text-gray-900 mb-1 sm:mb-2 group-hover:text-green-600 transition-colors duration-300">
-                        Phone
+                        {t("contact.phone")}
                       </h3>
                       <a
                         href="tel:+97165356383"
                         className="mb-2 block text-sm sm:text-base text-gray-600 hover:text-green-600 transition-colors duration-300"
                       >
-                        (06) 535 6383
+                        {t("common.phone")}
                       </a>
                       <a
                         href="tel:+971555000315"
@@ -162,13 +167,10 @@ const Contact = () => {
                     </div>
                     <div className="flex-1">
                       <h3 className="text-base sm:text-lg md:text-xl font-semibold text-gray-900 mb-1 sm:mb-2 group-hover:text-green-600 transition-colors duration-300">
-                        Address
+                        {t("contact.address")}
                       </h3>
                       <p className="text-sm sm:text-base text-gray-600">
-                        Sharjah - Al Ruqa Al Hamra - Al Weam Center
-                      </p>
-                      <p className="text-sm sm:text-base text-gray-600">
-                        Opposite Souq Al Haraj - Showroom No. 8
+                        {t("common.address")}
                       </p>
                     </div>
                   </div>
@@ -193,25 +195,25 @@ const Contact = () => {
                     </svg>
                   </div>
                   <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-900">
-                    Working Hours
+                    {t("contact.workingHours.title")}
                   </h3>
                 </div>
                 <div className="space-y-3 sm:space-y-4">
                   <div className="flex items-center p-2 sm:p-3 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300">
                     <div className="w-2 h-2 bg-green-500 rounded-full me-3 flex-shrink-0"></div>
                     <p className="text-sm sm:text-base text-gray-700 font-medium">
-                      Sunday - Thursday:{" "}
+                      {t("contact.workingHours.weekdays")}{" "}
                       <span className="text-green-600 font-semibold">
-                        9:00 AM - 9:00 PM
+                        {t("contact.workingHours.weekdaysTime")}
                       </span>
                     </p>
                   </div>
                   <div className="flex items-center p-2 sm:p-3 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300">
                     <div className="w-2 h-2 bg-green-500 rounded-full me-3 flex-shrink-0"></div>
                     <p className="text-sm sm:text-base text-gray-700 font-medium">
-                      Friday:{" "}
+                      {t("contact.workingHours.friday")}{" "}
                       <span className="text-green-600 font-semibold">
-                        4:00 PM - 9:00 PM
+                        {t("contact.workingHours.fridayTime")}
                       </span>
                     </p>
                   </div>

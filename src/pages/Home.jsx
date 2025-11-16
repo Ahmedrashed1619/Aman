@@ -1,11 +1,14 @@
 import { Link } from "react-router-dom";
+import { useLanguage } from "../context/LanguageContext";
 
 const Home = () => {
+  const { t } = useLanguage();
+
   const features = [
-    "200-Point Pre-Purchase Inspection",
-    "Doorstep Inspection at Seller's Location",
-    "Dedicated Manager for Every Inspection",
-    "AI-powered report conversation feature",
+    t("home.hero.features.feature1"),
+    t("home.hero.features.feature2"),
+    t("home.hero.features.feature3"),
+    t("home.hero.features.feature4"),
   ];
 
   return (
@@ -18,18 +21,17 @@ const Home = () => {
             <div className="order-2 lg:order-1 flex flex-col justify-center">
               {/* Main Headline */}
               <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold text-gray-900 mb-4 sm:mb-5 md:mb-6 leading-tight">
-                Get Any Car{" "}
-                <span className="text-green-600">Inspected Without</span>{" "}
-                Leaving Home
+                {t("home.hero.title")}{" "}
+                <span className="text-green-600">
+                  {t("home.hero.titleHighlight")}
+                </span>{" "}
+                {t("home.hero.titleEnd")}
               </h1>
 
               {/* Sub-headline */}
               <p className="text-[12px] sm:text-sm md:text-base text-gray-700 mb-6 sm:mb-7 md:mb-8 leading-relaxed">
-                <span className="font-semibold">
-                  Buying a Used/New Car in the UAE?
-                </span>{" "}
-                Buy it risk-free with our expert Pre-Purchase Inspection (PPI)
-                service at your Doorstep.
+                <span className="font-semibold">{t("home.hero.subtitle")}</span>{" "}
+                {t("home.hero.description")}
               </p>
 
               {/* Features List */}
@@ -80,7 +82,7 @@ const Home = () => {
                     />
                   </svg>
                   <span className="uppercase tracking-wide text-center">
-                    Check Our Inspection Plans
+                    {t("home.hero.cta")}
                   </span>
                 </Link>
               </div>
@@ -109,23 +111,20 @@ const Home = () => {
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="text-center mb-8 sm:mb-10 md:mb-12">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-5 leading-tight">
-              Welcome to <span className="text-green-600">Aman Al Nukhba</span>{" "}
-              – Comprehensive Vehicle Inspection Center
+              {t("home.welcome.title")}{" "}
+              <span className="text-green-600">
+                {t("home.welcome.titleHighlight")}
+              </span>{" "}
+              {t("home.welcome.subtitle")}
             </h2>
           </div>
 
           <div className="mx-auto">
             <p className="text-[12px] sm:text-sm md:text-base text-gray-700 leading-relaxed mb-6 sm:mb-8 text-center">
-              At <strong className="text-gray-700">Aman Al Nukhba</strong>, we
-              provide a professional, AI-powered vehicle inspection experience
-              built on the latest diagnostic technologies and the highest
-              standards of accuracy and transparency.
+              {t("services.professionalService.at")} <strong>{t("services.professionalService.amanalnukhba")}</strong>, {t("home.welcome.description1")}
             </p>
             <p className="text-[12px] sm:text-sm md:text-base text-gray-700 leading-relaxed text-center">
-              All inspections are performed inside our advanced testing center
-              in Sharjah, where we provide every client with a detailed
-              explanation of each inspection point—ensuring full understanding
-              of the vehicle's true condition before buying or selling.
+              {t("home.welcome.description2")}
             </p>
           </div>
         </div>
@@ -136,8 +135,11 @@ const Home = () => {
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="text-center mb-10 sm:mb-12 md:mb-16">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-3 sm:mb-4 leading-tight">
-              Why is a <span className="text-gray-900">Pre-Purchase</span>{" "}
-              Inspection Important?
+              {t("home.whyImportant.title")}{" "}
+              <span className="text-gray-900">
+                {t("home.whyImportant.titleHighlight")}
+              </span>{" "}
+              {t("home.whyImportant.titleEnd")}
             </h2>
           </div>
 
@@ -148,18 +150,16 @@ const Home = () => {
                 <div className="w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 mb-4 flex items-center justify-center">
                   <img
                     src="/avoid.webp"
-                    alt="Avoid Costly Repairs Later"
+                    alt={t("home.whyImportant.card1.title")}
                     className="w-full h-full object-contain"
                     loading="lazy"
                   />
                 </div>
                 <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-900 mb-3">
-                  Avoid Costly Repairs Later
+                  {t("home.whyImportant.card1.title")}
                 </h3>
                 <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                  Our inspection uncovers hidden issues like engine problems,
-                  structural damage, or wear and tear, saving you from expensive
-                  repairs after purchase.
+                  {t("home.whyImportant.card1.description")}
                 </p>
               </div>
             </div>
@@ -170,18 +170,16 @@ const Home = () => {
                 <div className="w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 mb-4 flex items-center justify-center">
                   <img
                     src="/negotiate.webp"
-                    alt="Negotiate a Better Deal"
+                    alt={t("home.whyImportant.card2.title")}
                     className="w-full h-full object-contain"
                     loading="lazy"
                   />
                 </div>
                 <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-900 mb-3">
-                  Negotiate a Better Deal
+                  {t("home.whyImportant.card2.title")}
                 </h3>
                 <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                  Save money by knowing the car's actual condition, giving you
-                  leverage to negotiate the price or request necessary repairs
-                  before buying.
+                  {t("home.whyImportant.card2.description")}
                 </p>
               </div>
             </div>
@@ -192,18 +190,16 @@ const Home = () => {
                 <div className="w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 mb-4 flex items-center justify-center">
                   <img
                     src="/confidence.webp"
-                    alt="Buy with Confidence"
+                    alt={t("home.whyImportant.card3.title")}
                     className="w-full h-full object-contain"
                     loading="lazy"
                   />
                 </div>
                 <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-900 mb-3">
-                  Buy with Confidence
+                  {t("home.whyImportant.card3.title")}
                 </h3>
                 <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                  Our thorough inspection ensures the car is safe, reliable, and
-                  worth the investment, giving you peace of mind before making a
-                  decision.
+                  {t("home.whyImportant.card3.description")}
                 </p>
               </div>
             </div>
@@ -216,11 +212,11 @@ const Home = () => {
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="mb-8 sm:mb-10 md:mb-12 text-center">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-5 leading-tight">
-              Get Your{" "}
+              {t("home.threeSteps.title")}{" "}
               <span className="text-green-600">
-                Comprehensive Car Inspection
+                {t("home.threeSteps.titleHighlight")}
               </span>{" "}
-              in 3 simple Steps
+              {t("home.threeSteps.titleEnd")}
             </h2>
           </div>
 
@@ -231,17 +227,16 @@ const Home = () => {
                 <div className="w-24 h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 mb-4 sm:mb-6 flex items-center justify-center">
                   <img
                     src="/step1.webp"
-                    alt="Booking"
+                    alt={t("home.threeSteps.step1.title")}
                     className="w-full h-full object-contain"
                     loading="lazy"
                   />
                 </div>
                 <h3 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 mb-3 sm:mb-4">
-                  Booking
+                  {t("home.threeSteps.step1.title")}
                 </h3>
                 <p className="text-sm sm:text-base text-gray-600 leading-relaxed max-w-sm mx-auto">
-                  Choose your inspection date and pay online. Our manager will
-                  contact you shortly for coordination.
+                  {t("home.threeSteps.step1.description")}
                 </p>
               </div>
 
@@ -250,17 +245,16 @@ const Home = () => {
                 <div className="w-24 h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 mb-4 sm:mb-6 flex items-center justify-center">
                   <img
                     src="/step2.webp"
-                    alt="Inspection"
+                    alt={t("home.threeSteps.step2.title")}
                     className="w-full h-full object-contain"
                     loading="lazy"
                   />
                 </div>
                 <h3 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 mb-3 sm:mb-4">
-                  Inspection
+                  {t("home.threeSteps.step2.title")}
                 </h3>
                 <p className="text-sm sm:text-base text-gray-600 leading-relaxed max-w-sm mx-auto">
-                  Your account manager will coordinate directly with the seller
-                  to arrange and perform the inspection.
+                  {t("home.threeSteps.step2.description")}
                 </p>
               </div>
 
@@ -269,17 +263,16 @@ const Home = () => {
                 <div className="w-24 h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 mb-4 sm:mb-6 flex items-center justify-center">
                   <img
                     src="/step3.webp"
-                    alt="Report"
+                    alt={t("home.threeSteps.step3.title")}
                     className="w-full h-full object-contain"
                     loading="lazy"
                   />
                 </div>
                 <h3 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 mb-3 sm:mb-4">
-                  Report
+                  {t("home.threeSteps.step3.title")}
                 </h3>
                 <p className="text-sm sm:text-base text-gray-600 leading-relaxed max-w-sm mx-auto">
-                  Our inspector will provide a detailed report to help you
-                  decide whether to purchase the car or not.
+                  {t("home.threeSteps.step3.description")}
                 </p>
               </div>
             </div>
@@ -303,7 +296,9 @@ const Home = () => {
                     d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"
                   />
                 </svg>
-                <span className="uppercase tracking-wide">BOOK NOW</span>
+                <span className="uppercase tracking-wide">
+                  {t("home.threeSteps.cta")}
+                </span>
               </Link>
             </div>
           </div>
@@ -315,21 +310,14 @@ const Home = () => {
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="text-center">
             <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-8 sm:mb-10 leading-tight">
-              Your Trusted Partner for Used Car{" "}
-              <span className="text-green-600">Inspections and Mobile</span> PPI
-              Services
+              {t("home.trustedPartner.title")}{" "}
+              <span className="text-green-600">
+                {t("home.trustedPartner.titleHighlight")}
+              </span>{" "}
+              {t("home.trustedPartner.titleEnd")}
             </h2>
             <p className="text-[12px] sm:text-sm md:text-base text-gray-700 leading-relaxed text-left sm:text-center">
-              Purchasing a used car in Dubai can be an excellent investment but
-              comes with risks. Hidden mechanical issues, past accidents, or
-              concealed defects can turn your dream car into a costly nightmare.
-              At <strong>Aman Al Nukhba</strong>, we provide comprehensive
-              Pre-Purchase Car Inspection (PPI) services to ensure you make an
-              informed decision. Our AI Powered Inspection technology offers
-              detailed, accurate reports, while our expert vehicle inspection
-              services in Dubai provide on-the-spot assessments. We also offer
-              the convenience of inspection at doorstep, allowing you to have
-              your car thoroughly inspected wherever you are.
+              {t("home.trustedPartner.description")} {t("services.professionalService.at")} <strong>{t("services.professionalService.amanalnukhba")}</strong>, {t("home.trustedPartner.description2")}
             </p>
           </div>
         </div>
@@ -340,14 +328,13 @@ const Home = () => {
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="mb-8 sm:mb-10 md:mb-12 text-center">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-5 leading-tight">
-              What is a Pre-Purchase{" "}
-              <span className="text-green-600">Car Inspection in Dubai?</span>
+              {t("home.whatIsPPI.title")}{" "}
+              <span className="text-green-600">
+                {t("home.whatIsPPI.titleHighlight")}
+              </span>
             </h2>
             <p className="text-[12px] sm:text-sm md:text-base text-gray-700 leading-relaxed">
-              A <strong>Pre Purchase Car Inspection in Dubai</strong> is a
-              thorough assessment of a used car's condition before finalizing
-              the purchase. Our certified inspectors examine various aspects of
-              the vehicle, including:
+              {t("home.whatIsPPI.description")}
             </p>
           </div>
 
@@ -368,12 +355,12 @@ const Home = () => {
             <div className="order-1 lg:order-2">
               <ul className="space-y-4 sm:space-y-5 mb-6 sm:mb-8">
                 {[
-                  "Engine performance and transmission",
-                  "Brakes and suspension",
-                  "Exterior and interior condition",
-                  "Tire health and alignment",
-                  "Accident history and previous repairs",
-                  "Electrical system diagnostics",
+                  t("home.whatIsPPI.items.item1"),
+                  t("home.whatIsPPI.items.item2"),
+                  t("home.whatIsPPI.items.item3"),
+                  t("home.whatIsPPI.items.item4"),
+                  t("home.whatIsPPI.items.item5"),
+                  t("home.whatIsPPI.items.item6"),
                 ].map((item, index) => (
                   <li key={index} className="flex items-start">
                     <span className="flex-shrink-0 me-3 mt-1">
@@ -392,9 +379,7 @@ const Home = () => {
                 ))}
               </ul>
               <p className="text-[12px] sm:text-sm md:text-base text-gray-700 leading-relaxed">
-                With our <strong>detailed PPI reports</strong>, you can
-                confidently negotiate the right price and avoid unexpected
-                repairs.
+                {t("home.whatIsPPI.conclusion")}
               </p>
             </div>
           </div>
@@ -406,7 +391,10 @@ const Home = () => {
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="mb-8 sm:mb-10 md:mb-12 text-center">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-5 leading-tight">
-              Why Choose <span className="text-green-600">Aman?</span>
+              {t("home.whyChoose.title")}{" "}
+              <span className="text-green-600">
+                {t("home.whyChoose.titleHighlight")}
+              </span>
             </h2>
           </div>
 
@@ -428,28 +416,28 @@ const Home = () => {
               <ul className="space-y-3 sm:space-y-4">
                 {[
                   {
-                    title: "Certified in-center inspection",
-                    text: "No mobile inspection services",
+                    title: t("home.whyChoose.item1.title"),
+                    text: t("home.whyChoose.item1.text"),
                   },
                   {
-                    title: "Full inspection of all systems",
-                    text: "Body – Chassis – Engine – Gearbox – Electrical – Computer",
+                    title: t("home.whyChoose.item2.title"),
+                    text: t("home.whyChoose.item2.text"),
                   },
                   {
-                    title: "AI-supported detailed reports",
-                    text: "Comprehensive reports with advanced AI technology",
+                    title: t("home.whyChoose.item3.title"),
+                    text: t("home.whyChoose.item3.text"),
                   },
                   {
-                    title: "Highly experienced and specialized technicians",
-                    text: "Expert team with extensive knowledge",
+                    title: t("home.whyChoose.item4.title"),
+                    text: t("home.whyChoose.item4.text"),
                   },
                   {
-                    title: "Clear, direct explanation of all findings",
-                    text: "Full understanding of every inspection point",
+                    title: t("home.whyChoose.item5.title"),
+                    text: t("home.whyChoose.item5.text"),
                   },
                   {
-                    title: "Fast processing time + full report with photos",
-                    text: "Quick turnaround with detailed visual documentation",
+                    title: t("home.whyChoose.item6.title"),
+                    text: t("home.whyChoose.item6.text"),
                   },
                 ].map((item, index) => (
                   <li key={index} className="flex items-start">
@@ -484,51 +472,46 @@ const Home = () => {
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="mb-8 sm:mb-10 md:mb-12 text-center">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-5 leading-tight">
-              Our <span className="text-green-600">Main Services</span>
+              {t("home.mainServices.title")}{" "}
+              <span className="text-green-600">
+                {t("home.mainServices.titleHighlight")}
+              </span>
             </h2>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
             {[
               {
-                title: "Pre-Purchase Inspection (PPI)",
-                description:
-                  "A complete inspection before buying any vehicle—ensuring it is free from major faults, hidden repairs, or accident damage.",
+                title: t("home.mainServices.service1.title"),
+                description: t("home.mainServices.service1.description"),
               },
               {
-                title: "Pre-Sale Inspection",
-                description:
-                  "Prepare your car for sale with a trusted technical report that increases buyer confidence and improves sales opportunities.",
+                title: t("home.mainServices.service2.title"),
+                description: t("home.mainServices.service2.description"),
               },
               {
-                title: "Chassis & Body Inspection",
-                description:
-                  "Instant and precise detection of bends, cuts, welding, or previous accident repairs using advanced measuring equipment.",
+                title: t("home.mainServices.service3.title"),
+                description: t("home.mainServices.service3.description"),
               },
               {
-                title: "Engine & Gearbox Inspection",
-                description:
-                  "Detailed evaluation of engine performance, cylinder compression, abnormal noises, temperature, leaks, and transmission shift quality.",
+                title: t("home.mainServices.service4.title"),
+                description: t("home.mainServices.service4.description"),
               },
               {
-                title: "Computer Diagnostic (OBD)",
-                description:
-                  "Scanning all current and hidden fault codes with technical interpretation of their impact on the vehicle.",
+                title: t("home.mainServices.service5.title"),
+                description: t("home.mainServices.service5.description"),
               },
               {
-                title: "Electrical System Inspection",
-                description:
-                  "Full check of lights, sensors, wiring harnesses, battery, alternator, starter, and all electrical circuits.",
+                title: t("home.mainServices.service6.title"),
+                description: t("home.mainServices.service6.description"),
               },
               {
-                title: "Suspension & Brake Inspection",
-                description:
-                  "Shock absorbers, bushings, arms, brake discs & pads, ABS, and more.",
+                title: t("home.mainServices.service7.title"),
+                description: t("home.mainServices.service7.description"),
               },
               {
-                title: "Full Comprehensive Inspection",
-                description:
-                  "Our most complete package — the gold standard for accurate inspection before purchase or long-distance travel.",
+                title: t("home.mainServices.service8.title"),
+                description: t("home.mainServices.service8.description"),
               },
             ].map((service, index) => (
               <div
@@ -564,15 +547,14 @@ const Home = () => {
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="mb-8 sm:mb-10 md:mb-12 text-center">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-5 leading-tight">
-              Mobile Car Inspection Service{" "}
-              <span className="text-green-600">in Dubai</span> We Come to You
+              {t("home.mobileInspection.title")}{" "}
+              <span className="text-green-600">
+                {t("home.mobileInspection.titleHighlight")}
+              </span>{" "}
+              {t("home.mobileInspection.titleEnd")}
             </h2>
             <p className="text-[12px] sm:text-sm md:text-base text-gray-700 leading-relaxed">
-              Busy schedule? No problem! Our{" "}
-              <strong>mobile car inspection service</strong> brings the
-              expertise to your doorstep. Whether you're at home, work, or a
-              dealership, our inspectors will assess the car's condition
-              on-site, saving you time and effort.
+              {t("home.mobileInspection.description")}
             </p>
           </div>
 
@@ -583,16 +565,16 @@ const Home = () => {
                 <div className="w-24 h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 mb-4 sm:mb-6 flex items-center justify-center">
                   <img
                     src="/convenience.webp"
-                    alt="Convenient"
+                    alt={t("home.mobileInspection.features.feature1.title")}
                     className="w-full h-full object-contain"
                     loading="lazy"
                   />
                 </div>
                 <h3 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 mb-3 sm:mb-4">
-                  Convenient
+                  {t("home.mobileInspection.features.feature1.title")}
                 </h3>
                 <p className="text-sm sm:text-base text-gray-600 leading-relaxed max-w-sm mx-auto">
-                  No need to drive to a workshop; we come to your location.
+                  {t("home.mobileInspection.features.feature1.description")}
                 </p>
               </div>
 
@@ -601,17 +583,16 @@ const Home = () => {
                 <div className="w-24 h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 mb-4 sm:mb-6 flex items-center justify-center">
                   <img
                     src="/execution.webp"
-                    alt="Comprehensive Check"
+                    alt={t("home.mobileInspection.features.feature2.title")}
                     className="w-full h-full object-contain"
                     loading="lazy"
                   />
                 </div>
                 <h3 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 mb-3 sm:mb-4">
-                  Comprehensive Check
+                  {t("home.mobileInspection.features.feature2.title")}
                 </h3>
                 <p className="text-sm sm:text-base text-gray-600 leading-relaxed max-w-sm mx-auto">
-                  Our team inspects all crucial components and provides a
-                  detailed report.
+                  {t("home.mobileInspection.features.feature2.description")}
                 </p>
               </div>
 
@@ -620,17 +601,16 @@ const Home = () => {
                 <div className="w-24 h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 mb-4 sm:mb-6 flex items-center justify-center">
                   <img
                     src="/service-delivery.webp"
-                    alt="Fast Service"
+                    alt={t("home.mobileInspection.features.feature3.title")}
                     className="w-full h-full object-contain"
                     loading="lazy"
                   />
                 </div>
                 <h3 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 mb-3 sm:mb-4">
-                  Fast Service
+                  {t("home.mobileInspection.features.feature3.title")}
                 </h3>
                 <p className="text-sm sm:text-base text-gray-600 leading-relaxed max-w-sm mx-auto">
-                  Get real-time updates and immediate feedback on the car's
-                  condition.
+                  {t("home.mobileInspection.features.feature3.description")}
                 </p>
               </div>
             </div>
@@ -654,7 +634,9 @@ const Home = () => {
                     d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"
                   />
                 </svg>
-                <span className="uppercase tracking-wide">BOOK NOW</span>
+                <span className="uppercase tracking-wide">
+                  {t("home.mobileInspection.cta")}
+                </span>
               </Link>
             </div>
           </div>
@@ -666,12 +648,13 @@ const Home = () => {
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="mb-8 sm:mb-10 md:mb-12 text-center">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-5 leading-tight">
-              Book Car PPI{" "}
-              <span className="text-green-600">Service in Dubai Online</span>
+              {t("home.bookPPI.title")}{" "}
+              <span className="text-green-600">
+                {t("home.bookPPI.titleHighlight")}
+              </span>
             </h2>
             <p className="text-[12px] sm:text-sm md:text-base text-gray-700 leading-relaxed">
-              Booking your <strong>car inspection service in Dubai</strong> is
-              simple and hassle-free. Follow these steps:
+              {t("home.bookPPI.description")}
             </p>
           </div>
 
@@ -692,10 +675,10 @@ const Home = () => {
             <div className="order-1 lg:order-2">
               <ul className="space-y-4 sm:space-y-5 mb-6 sm:mb-8">
                 {[
-                  "Visit our website and choose your preferred inspection package.",
-                  "Enter the vehicle details and inspection location.",
-                  "Select a convenient time slot for the inspection.",
-                  "Our certified inspector conduct the assessment and provide a detailed report.",
+                  t("home.bookPPI.steps.step1"),
+                  t("home.bookPPI.steps.step2"),
+                  t("home.bookPPI.steps.step3"),
+                  t("home.bookPPI.steps.step4"),
                 ].map((item, index) => (
                   <li key={index} className="flex items-start">
                     <span className="flex-shrink-0 me-3 mt-1">
@@ -714,8 +697,7 @@ const Home = () => {
                 ))}
               </ul>
               <p className="text-[12px] sm:text-sm md:text-base text-gray-700 leading-relaxed">
-                With <strong>Aman Al Nukhba</strong>, you can book your PPI
-                service online in just a few clicks!
+                {t("services.comprehensiveService.with")} <strong>{t("services.professionalService.amanalnukhba")}</strong>, {t("home.bookPPI.conclusion")}
               </p>
             </div>
           </div>
@@ -727,8 +709,11 @@ const Home = () => {
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="text-center mb-10 sm:mb-12 md:mb-16">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-3 sm:mb-4 leading-tight">
-              Benefits of Mobile{" "}
-              <span className="text-gray-900">Car Inspections</span> in Dubai
+              {t("home.benefits.title")}{" "}
+              <span className="text-gray-900">
+                {t("home.benefits.titleHighlight")}
+              </span>{" "}
+              {t("home.benefits.titleEnd")}
             </h2>
           </div>
 
@@ -739,17 +724,16 @@ const Home = () => {
                 <div className="w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 mb-4 flex items-center justify-center">
                   <img
                     src="/save-time.webp"
-                    alt="Saves Time & Effort"
+                    alt={t("home.benefits.card1.title")}
                     className="w-full h-full object-contain"
                     loading="lazy"
                   />
                 </div>
                 <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-900 mb-3">
-                  Saves Time & Effort
+                  {t("home.benefits.card1.title")}
                 </h3>
                 <p className="text-sm sm:text-base text-gray-600 leading-relaxed">
-                  There is no need to visit a workshop; we inspect the vehicle
-                  at your location.
+                  {t("home.benefits.card1.description")}
                 </p>
               </div>
             </div>
@@ -760,16 +744,16 @@ const Home = () => {
                 <div className="w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 mb-4 flex items-center justify-center">
                   <img
                     src="/auditor.webp"
-                    alt="Expert Analysis"
+                    alt={t("home.benefits.card2.title")}
                     className="w-full h-full object-contain"
                     loading="lazy"
                   />
                 </div>
                 <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-900 mb-3">
-                  Expert Analysis
+                  {t("home.benefits.card2.title")}
                 </h3>
                 <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                  Our professionals assess the vehicle's condition in detail.
+                  {t("home.benefits.card2.description")}
                 </p>
               </div>
             </div>
@@ -780,16 +764,16 @@ const Home = () => {
                 <div className="w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 mb-4 flex items-center justify-center">
                   <img
                     src="/decision-making.webp"
-                    alt="Better Decision Making"
+                    alt={t("home.benefits.card3.title")}
                     className="w-full h-full object-contain"
                     loading="lazy"
                   />
                 </div>
                 <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-900 mb-3">
-                  Better Decision Making
+                  {t("home.benefits.card3.title")}
                 </h3>
                 <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                  Receive a full report before making a purchase.
+                  {t("home.benefits.card3.description")}
                 </p>
               </div>
             </div>
@@ -800,16 +784,16 @@ const Home = () => {
                 <div className="w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 mb-4 flex items-center justify-center">
                   <img
                     src="/save-money.webp"
-                    alt="Avoid Costly Repairs"
+                    alt={t("home.benefits.card4.title")}
                     className="w-full h-full object-contain"
                     loading="lazy"
                   />
                 </div>
                 <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-900 mb-3">
-                  Avoid Costly Repairs
+                  {t("home.benefits.card4.title")}
                 </h3>
                 <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                  Detect potential mechanical issues before buying.
+                  {t("home.benefits.card4.description")}
                 </p>
               </div>
             </div>
@@ -820,18 +804,16 @@ const Home = () => {
                 <div className="w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 mb-4 flex items-center justify-center">
                   <img
                     src="/Untitled-design1.webp"
-                    alt="Inspection at Doorstep"
+                    alt={t("home.benefits.card5.title")}
                     className="w-full h-full object-contain"
                     loading="lazy"
                   />
                 </div>
                 <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-900 mb-3">
-                  Inspection at Doorstep
+                  {t("home.benefits.card5.title")}
                 </h3>
                 <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                  Enjoy the convenience of a professional car inspection at your
-                  doorstep. Save time and effort while ensuring a reliable,
-                  hassle-free inspection experience.
+                  {t("home.benefits.card5.description")}
                 </p>
               </div>
             </div>
@@ -842,18 +824,16 @@ const Home = () => {
                 <div className="w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 mb-4 flex items-center justify-center">
                   <img
                     src="/Untitled-design2.webp"
-                    alt="AI Powered Inspection"
+                    alt={t("home.benefits.card6.title")}
                     className="w-full h-full object-contain"
                     loading="lazy"
                   />
                 </div>
                 <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-900 mb-3">
-                  AI Powered Inspection
+                  {t("home.benefits.card6.title")}
                 </h3>
                 <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                  Leverage cutting-edge AI technology for accurate and efficient
-                  mobile car inspections. Get detailed reports instantly,
-                  ensuring your car's condition is thoroughly assessed.
+                  {t("home.benefits.card6.description")}
                 </p>
               </div>
             </div>
@@ -866,8 +846,10 @@ const Home = () => {
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="mb-8 sm:mb-10 md:mb-12 text-center">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-5 leading-tight">
-              How Does a Pre-Purchase{" "}
-              <span className="text-green-600">Car Inspection Work?</span>
+              {t("home.howItWorks.title")}{" "}
+              <span className="text-green-600">
+                {t("home.howItWorks.titleHighlight")}
+              </span>
             </h2>
           </div>
 
@@ -877,20 +859,20 @@ const Home = () => {
               <div className="space-y-4 sm:space-y-5">
                 {[
                   {
-                    title: "Schedule an Appointment",
-                    text: "Book online or call us to schedule an inspection.",
+                    title: t("home.howItWorks.step1.title"),
+                    text: t("home.howItWorks.step1.text"),
                   },
                   {
-                    title: "On-Site Inspection",
-                    text: "Our experts assess the vehicle at the specified location.",
+                    title: t("home.howItWorks.step2.title"),
+                    text: t("home.howItWorks.step2.text"),
                   },
                   {
-                    title: "Detailed Report",
-                    text: "We provide a full report, including images and diagnostics.",
+                    title: t("home.howItWorks.step3.title"),
+                    text: t("home.howItWorks.step3.text"),
                   },
                   {
-                    title: "Expert Advice",
-                    text: "Our team guides you on potential concerns and next steps.",
+                    title: t("home.howItWorks.step4.title"),
+                    text: t("home.howItWorks.step4.text"),
                   },
                 ].map((item, index) => (
                   <div key={index}>
@@ -925,11 +907,13 @@ const Home = () => {
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="mb-8 sm:mb-10 md:mb-12 text-center">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-5 leading-tight">
-              Areas We Serve <span className="text-green-600">in Dubai</span>
+              {t("home.areasWeServe.title")}{" "}
+              <span className="text-green-600">
+                {t("home.areasWeServe.titleHighlight")}
+              </span>
             </h2>
             <p className="text-[12px] sm:text-sm md:text-base text-gray-700 leading-relaxed">
-              We offer <strong>vehicle inspection services across Dubai</strong>
-              , including
+              {t("home.areasWeServe.description")}
             </p>
           </div>
 
@@ -950,12 +934,12 @@ const Home = () => {
             <div className="order-1 lg:order-2">
               <ul className="space-y-4 sm:space-y-5 mb-6 sm:mb-8">
                 {[
-                  "Dubai Marina",
-                  "Downtown Dubai",
-                  "Jumeirah",
-                  "Business Bay",
-                  "Al Barsha",
-                  "Deira",
+                  t("home.areasWeServe.areas.area1"),
+                  t("home.areasWeServe.areas.area2"),
+                  t("home.areasWeServe.areas.area3"),
+                  t("home.areasWeServe.areas.area4"),
+                  t("home.areasWeServe.areas.area5"),
+                  t("home.areasWeServe.areas.area6"),
                 ].map((item, index) => (
                   <li key={index} className="flex items-start">
                     <span className="flex-shrink-0 me-3 mt-1">
@@ -974,8 +958,7 @@ const Home = () => {
                 ))}
               </ul>
               <p className="text-[12px] sm:text-sm md:text-base text-gray-700 leading-relaxed">
-                No matter where you are, <strong>Aman Al Nukhba</strong> ensures
-                a seamless inspection experience.
+                {t("home.areasWeServe.conclusion")} <strong>{t("services.professionalService.amanalnukhba")}</strong> {t("home.areasWeServe.conclusion2")}
               </p>
             </div>
           </div>
@@ -987,21 +970,22 @@ const Home = () => {
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto text-center">
             <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-6 sm:mb-8 leading-tight">
-              Book Your Pre-Purchase{" "}
-              <span className="text-green-600">Car Inspection</span> Today!
+              {t("home.bookToday.title")}{" "}
+              <span className="text-green-600">
+                {t("home.bookToday.titleHighlight")}
+              </span>{" "}
+              {t("home.bookToday.titleEnd")}
             </h2>
             <p className="text-[12px] sm:text-sm md:text-base text-gray-700 leading-relaxed mb-8 sm:mb-10">
-              Don't take risks when buying a used car in Dubai. Let{" "}
-              <strong>Aman Al Nukhba</strong> provide a{" "}
-              <strong>comprehensive vehicle inspection</strong> to ensure you
-              make a wise investment.{" "}
-              <strong>Book your inspection today!</strong>
+              {t("home.bookToday.description")} <strong>{t("services.professionalService.amanalnukhba")}</strong> {t("home.bookToday.description2")}
             </p>
             <Link
               to="/contact"
               className="inline-flex items-center justify-center px-6 sm:px-8 md:px-10 py-3 sm:py-4 bg-gray-900 text-white text-sm sm:text-base md:text-lg font-semibold rounded-lg hover:bg-gray-800 transition-colors duration-300 shadow-lg hover:shadow-xl transform hover:scale-105"
             >
-              <span className="uppercase tracking-wide">Book now</span>
+              <span className="uppercase tracking-wide">
+                {t("home.bookToday.cta")}
+              </span>
             </Link>
           </div>
         </div>

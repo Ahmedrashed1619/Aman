@@ -8,7 +8,720 @@
   "common": {
     "phone": "(06) 535 6383",
     "email": "Amanalnukhba@gmail.com",
-    "address": "Sharjah - Al Ruqa Al Hamra - Al Weam Center - Opposite Souq Al Haraj - Showroom No. 8"
+    "address": "Sharjah - Al Ruqa Al Hamra - Al Weam Center - Opposite Souq Al Haraj - Showroom No. 8",
+    "bookNow": "Book Now",
+    "checkPlans": "Check Our Inspection Plans",
+    "contactUs": "Contact Us",
+    "learnMore": "Learn More"
+  },
+  "home": {
+    "hero": {
+      "title": "Get Any Car",
+      "titleHighlight": "Inspected Without",
+      "titleEnd": "Leaving Home",
+      "subtitle": "Buying a Used/New Car in the UAE?",
+      "description": "Buy it risk-free with our expert Pre-Purchase Inspection (PPI) service at your Doorstep.",
+      "features": {
+        "feature1": "200-Point Pre-Purchase Inspection",
+        "feature2": "Doorstep Inspection at Seller's Location",
+        "feature3": "Dedicated Manager for Every Inspection",
+        "feature4": "AI-powered report conversation feature"
+      },
+      "cta": "Check Our Inspection Plans"
+    },
+    "welcome": {
+      "title": "Welcome to",
+      "titleHighlight": "Aman Al Nukhba",
+      "subtitle": "– Comprehensive Vehicle Inspection Center",
+      "description1": "we provide a professional, AI-powered vehicle inspection experience built on the latest diagnostic technologies and the highest standards of accuracy and transparency.",
+      "description2": "All inspections are performed inside our advanced testing center in Sharjah, where we provide every client with a detailed explanation of each inspection point—ensuring full understanding of the vehicle's true condition before buying or selling."
+    },
+    "whyImportant": {
+      "title": "Why is a",
+      "titleHighlight": "Pre-Purchase",
+      "titleEnd": "Inspection Important?",
+      "card1": {
+        "title": "Avoid Costly Repairs Later",
+        "description": "Our inspection uncovers hidden issues like engine problems, structural damage, or wear and tear, saving you from expensive repairs after purchase."
+      },
+      "card2": {
+        "title": "Negotiate a Better Deal",
+        "description": "Save money by knowing the car's actual condition, giving you leverage to negotiate the price or request necessary repairs before buying."
+      },
+      "card3": {
+        "title": "Buy with Confidence",
+        "description": "Our thorough inspection ensures the car is safe, reliable, and worth the investment, giving you peace of mind before making a decision."
+      }
+    },
+    "threeSteps": {
+      "title": "Get Your",
+      "titleHighlight": "Comprehensive Car Inspection",
+      "titleEnd": "in 3 simple Steps",
+      "step1": {
+        "title": "Booking",
+        "description": "Choose your inspection date and pay online. Our manager will contact you shortly for coordination."
+      },
+      "step2": {
+        "title": "Inspection",
+        "description": "Your account manager will coordinate directly with the seller to arrange and perform the inspection."
+      },
+      "step3": {
+        "title": "Report",
+        "description": "Our inspector will provide a detailed report to help you decide whether to purchase the car or not."
+      },
+      "cta": "BOOK NOW"
+    },
+    "whyChoose": {
+      "title": "Why Choose",
+      "titleHighlight": "Aman?",
+      "item1": {
+        "title": "Certified in-center inspection",
+        "text": "No mobile inspection services"
+      },
+      "item2": {
+        "title": "Full inspection of all systems",
+        "text": "Body – Chassis – Engine – Gearbox – Electrical – Computer"
+      },
+      "item3": {
+        "title": "AI-supported detailed reports",
+        "text": "Comprehensive reports with advanced AI technology"
+      },
+      "item4": {
+        "title": "Highly experienced and specialized technicians",
+        "text": "Expert team with extensive knowledge"
+      },
+      "item5": {
+        "title": "Clear, direct explanation of all findings",
+        "text": "Full understanding of every inspection point"
+      },
+      "item6": {
+        "title": "Fast processing time + full report with photos",
+        "text": "Quick turnaround with detailed visual documentation"
+      }
+    },
+    "mainServices": {
+      "title": "Our",
+      "titleHighlight": "Main Services",
+      "service1": {
+        "title": "Pre-Purchase Inspection (PPI)",
+        "description": "A complete inspection before buying any vehicle—ensuring it is free from major faults, hidden repairs, or accident damage."
+      },
+      "service2": {
+        "title": "Pre-Sale Inspection",
+        "description": "Prepare your car for sale with a trusted technical report that increases buyer confidence and improves sales opportunities."
+      },
+      "service3": {
+        "title": "Chassis & Body Inspection",
+        "description": "Instant and precise detection of bends, cuts, welding, or previous accident repairs using advanced measuring equipment."
+      },
+      "service4": {
+        "title": "Engine & Gearbox Inspection",
+        "description": "Detailed evaluation of engine performance, cylinder compression, abnormal noises, temperature, leaks, and transmission shift quality."
+      },
+      "service5": {
+        "title": "Computer Diagnostic (OBD)",
+        "description": "Scanning all current and hidden fault codes with technical interpretation of their impact on the vehicle."
+      },
+      "service6": {
+        "title": "Electrical System Inspection",
+        "description": "Full check of lights, sensors, wiring harnesses, battery, alternator, starter, and all electrical circuits."
+      },
+      "service7": {
+        "title": "Suspension & Brake Inspection",
+        "description": "Shock absorbers, bushings, arms, brake discs & pads, ABS, and more."
+      },
+      "service8": {
+        "title": "Full Comprehensive Inspection",
+        "description": "Our most complete package — the gold standard for accurate inspection before purchase or long-distance travel."
+      }
+    },
+    "trustedPartner": {
+      "title": "Your Trusted Partner for Used Car",
+      "titleHighlight": "Inspections and Mobile",
+      "titleEnd": "PPI Services",
+      "description": "Purchasing a used car in Dubai can be an excellent investment but comes with risks. Hidden mechanical issues, past accidents, or concealed defects can turn your dream car into a costly nightmare.",
+      "description2": "we provide comprehensive Pre-Purchase Car Inspection (PPI) services to ensure you make an informed decision. Our AI Powered Inspection technology offers detailed, accurate reports, while our expert vehicle inspection services in Dubai provide on-the-spot assessments. We also offer the convenience of inspection at doorstep, allowing you to have your car thoroughly inspected wherever you are."
+    },
+    "whatIsPPI": {
+      "title": "What is a Pre-Purchase",
+      "titleHighlight": "Car Inspection in Dubai?",
+      "description": "A Pre Purchase Car Inspection in Dubai is a thorough assessment of a used car's condition before finalizing the purchase. Our certified inspectors examine various aspects of the vehicle, including:",
+      "items": {
+        "item1": "Engine performance and transmission",
+        "item2": "Brakes and suspension",
+        "item3": "Exterior and interior condition",
+        "item4": "Tire health and alignment",
+        "item5": "Accident history and previous repairs",
+        "item6": "Electrical system diagnostics"
+      },
+      "conclusion": "With our detailed PPI reports, you can confidently negotiate the right price and avoid unexpected repairs."
+    },
+    "mobileInspection": {
+      "title": "Mobile Car",
+      "titleHighlight": "Inspection Service",
+      "titleEnd": "in Dubai",
+      "description": "Our mobile car inspection service brings professional vehicle assessment directly to your location in Dubai. Whether you're at home, work, or the seller's location, our certified inspectors will arrive fully equipped to conduct a comprehensive inspection.",
+      "features": {
+        "feature1": {
+          "title": "Convenient",
+          "description": "No need to drive to a workshop; we come to your location."
+        },
+        "feature2": {
+          "title": "Comprehensive Check",
+          "description": "Our team inspects all crucial components and provides a detailed report."
+        },
+        "feature3": {
+          "title": "Fast Service",
+          "description": "Get real-time updates and immediate feedback on the car's condition."
+        }
+      },
+      "cta": "BOOK NOW"
+    },
+    "bookPPI": {
+      "title": "Book Car PPI",
+      "titleHighlight": "Service in Dubai Online",
+      "description": "Booking your car inspection service in Dubai is simple and hassle-free. Follow these steps:",
+      "steps": {
+        "step1": "Visit our website and choose your preferred inspection package.",
+        "step2": "Enter the vehicle details and inspection location.",
+        "step3": "Select a convenient time slot for the inspection.",
+        "step4": "Our certified inspector conduct the assessment and provide a detailed report."
+      },
+      "conclusion": "you can book your PPI service online in just a few clicks!"
+    },
+    "benefits": {
+      "title": "Benefits of Mobile",
+      "titleHighlight": "Car Inspections",
+      "titleEnd": "in Dubai",
+      "card1": {
+        "title": "Saves Time & Effort",
+        "description": "There is no need to visit a workshop; we inspect the vehicle at your location."
+      },
+      "card2": {
+        "title": "Expert Analysis",
+        "description": "Our professionals assess the vehicle's condition in detail."
+      },
+      "card3": {
+        "title": "Better Decision Making",
+        "description": "Receive a full report before making a purchase."
+      },
+      "card4": {
+        "title": "Avoid Costly Repairs",
+        "description": "Detect potential mechanical issues before buying."
+      },
+      "card5": {
+        "title": "Inspection at Doorstep",
+        "description": "Enjoy the convenience of a professional car inspection at your doorstep. Save time and effort while ensuring a reliable, hassle-free inspection experience."
+      },
+      "card6": {
+        "title": "AI Powered Inspection",
+        "description": "Leverage cutting-edge AI technology for accurate and efficient mobile car inspections. Get detailed reports instantly, ensuring your car's condition is thoroughly assessed."
+      }
+    },
+    "howItWorks": {
+      "title": "How Does a Pre-Purchase",
+      "titleHighlight": "Car Inspection Work?",
+      "step1": {
+        "title": "Schedule an Appointment",
+        "text": "Book online or call us to schedule an inspection."
+      },
+      "step2": {
+        "title": "On-Site Inspection",
+        "text": "Our experts assess the vehicle at the specified location."
+      },
+      "step3": {
+        "title": "Detailed Report",
+        "text": "We provide a full report, including images and diagnostics."
+      },
+      "step4": {
+        "title": "Expert Advice",
+        "text": "Our team guides you on potential concerns and next steps."
+      }
+    },
+    "areasWeServe": {
+      "title": "Areas We Serve",
+      "titleHighlight": "in Dubai",
+      "description": "We offer vehicle inspection services across Dubai, including",
+      "areas": {
+        "area1": "Dubai Marina",
+        "area2": "Downtown Dubai",
+        "area3": "Jumeirah",
+        "area4": "Business Bay",
+        "area5": "Al Barsha",
+        "area6": "Deira"
+      },
+      "conclusion": "No matter where you are,",
+      "conclusion2": "ensures a seamless inspection experience."
+    },
+    "bookToday": {
+      "title": "Book Your Pre-Purchase",
+      "titleHighlight": "Car Inspection",
+      "titleEnd": "Today!",
+      "description": "Don't take risks when buying a used car in Dubai. Let",
+      "description2": "provide a comprehensive vehicle inspection to ensure you make a wise investment. Book your inspection today!",
+      "cta": "Book now"
+    }
+  },
+  "about": {
+    "title": "About",
+    "titleHighlight": "Us",
+    "whoWeAre": {
+      "title": "Who We Are",
+      "description1": "is an advanced vehicle inspection center located in Sharjah, specializing in high-accuracy automotive diagnostics using the latest technologies and AI-powered systems.",
+      "description2": "We provide transparent, precise reports that help individuals, traders, and companies make confident decisions before buying or selling any vehicle."
+    },
+    "vision": {
+      "title": "Our Vision",
+      "description": "To be the most trusted and technologically advanced vehicle inspection center in the UAE."
+    },
+    "mission": {
+      "title": "Our Mission",
+      "description": "To deliver accurate, comprehensive inspection services for all types of vehicles, with clear explanations that help every client understand their car's condition thoroughly."
+    },
+    "values": {
+      "title": "Our Values",
+      "value1": "Integrity",
+      "value2": "Transparency",
+      "value3": "Accuracy",
+      "value4": "Speed & Efficiency",
+      "value5": "High Quality"
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "titleHighlight": "Us",
+    "subtitle": "We're here to help. Contact us and we'll get back to you as soon as possible",
+    "location": "Our Location",
+    "contactInfo": "Contact Information",
+    "email": "Email Address",
+    "phone": "Phone",
+    "address": "Address",
+    "workingHours": {
+      "title": "Working Hours",
+      "weekdays": "Sunday - Thursday:",
+      "weekdaysTime": "9:00 AM - 9:00 PM",
+      "friday": "Friday:",
+      "fridayTime": "4:00 PM - 9:00 PM"
+    }
+  },
+  "services": {
+    "hero": {
+      "title": "Get Your",
+      "titleHighlight": "Mobile Car Serviced",
+      "titleEnd": "Without Leaving Home",
+      "description": "Enjoy hassle-free, expert mobile car service at home right at your doorstep—whether you are at home, the office, or anywhere in UAE.",
+      "features": {
+        "feature1": "Fully Equipped Mobile Technicians",
+        "feature2": "On-Site Car Servicing Anywhere in UAE",
+        "feature3": "Hassle-Free, Garage-Quality Service at Your Doorstep",
+        "feature4": "Dedicated Service Manager & Free Advisory Call",
+        "feature5": "Just Pay as low as AED 149 per month*"
+      },
+      "cta": "Book Our Service Now",
+      "phone": "Call us on",
+      "caption": "🛠️💨 Car Service Wherever & Whenever You Need",
+      "altImage": "Mobile Car Service"
+    },
+    "professionalService": {
+      "title": "Professional Mobile Car Service At Home in Dubai |",
+      "titleHighlight": "Doorstep Car Servicing",
+      "at": "At",
+      "amanalnukhba": "Aman Al Nukhba",
+      "description": "we believe car servicing should be simple, transparent, & stress-free. That is why we bring our expertise straight to your doorstep. Whether you're at home, in the office, or managing a busy schedule, our mobile car service Dubai ensures your vehicle gets the attention it deserves—without the hassle of visiting a workshop. Our goal is to make doorstep car service UAE as reliable and professional as a traditional service center, but with added convenience."
+    },
+    "whyCustomersLove": {
+      "title": "Why",
+      "titleHighlight": "Customers ❤️",
+      "titleEnd": "Our Doorstep Mobile Car Service",
+      "subtitle": "We help keep your Car Healthy and Clean",
+      "card1": {
+        "title": "Doorstep Car Service",
+        "description": "We bring the garage to you, whether you're at home, the office, or anywhere in the UAE. Get your car serviced without stepping out."
+      },
+      "card2": {
+        "title": "Regular Oil Change",
+        "description": "We don't just change your oil and filter — we remind you when it's due and perform a engine check-up to detect any major issues, keeping your car healthy."
+      },
+      "card3": {
+        "title": "Clean, Inspect & Detect",
+        "description": "We wash and vacuum your car, perform a full computer diagnosis, check tyres, and identify any hidden issues before they become big problems."
+      }
+    },
+    "comprehensiveService": {
+      "title": "Comprehensive Home",
+      "titleHighlight": "Car Service",
+      "titleEnd": "in Dubai",
+      "description": "we know that convenience matters just as much as quality when it comes to car care. That's why our home car service Dubai is designed to give you the best of both worlds. Instead of taking time out of your schedule to drive across the city, wait in queues, & deal with the uncertainty of traditional garages, we bring the workshop directly to you. Our team handles a wide range of services. Every service is carried out by certified professionals using advanced equipment and genuine parts, so you can trust that your car is in safe hands. We've built our service model around one simple idea: you shouldn't have to choose between convenience and quality",
+      "with": "with",
+      "description2": "your car gets expert attention at your doorstep, and you get to carry on with your day uninterrupted.",
+      "cta": "CONTACT US"
+    },
+    "minorPackages": {
+      "title": "Our Minor Mobile",
+      "titleHighlight": "Car Service",
+      "titleEnd": "Packages in UAE",
+      "subtitle": "Every car has unique needs, and so do our customers.",
+      "subtitle2": "we've designed minor car service package in UAE to fit different requirements.",
+      "package1": {
+        "title": "Basic Minor Car Service Package in UAE",
+        "description": "Our minor car service package UAE covers the essentials. This includes oil change, filter replacements, brake checks, and fluid top-ups. These are the services that keep your car running reliably day to day. Think of it as preventive care—small steps that help avoid costly breakdowns later."
+      },
+      "package2": {
+        "title": "Premium Car Servicing at Home Dubai",
+        "description": "When you want a more detailed service, our premium car servicing at home in Dubai offers extended checks, system diagnostics, and parts replacements where needed. We inspect your car thoroughly and provide a transparent report so you always know the condition of your vehicle."
+      },
+      "package3": {
+        "title": "Specialized Services",
+        "description": "Not all cars are the same, and some require extra care. From hybrid systems to advanced diagnostics, our specialized services cover vehicles that need attention beyond standard packages. We bring expertise in handling both modern cars & older models, giving you peace of mind no matter what you drive."
+      }
+    },
+    "technicalInspection": {
+      "title": "Technical Vehicle",
+      "titleHighlight": "Inspection Services",
+      "service1": {
+        "title": "Full Inspection (200 Points)",
+        "description": "A complete inspection covering every part of the vehicle — ideal for buying or selling."
+      },
+      "service2": {
+        "title": "Body & Chassis Inspection",
+        "description": "Detection of accident damage, repairs, chassis bends, cuts, welding, or structural issues."
+      },
+      "service3": {
+        "title": "Engine Inspection",
+        "items": {
+          "item1": "Engine compression test",
+          "item2": "Leak inspection",
+          "item3": "Temperature evaluation",
+          "item4": "Abnormal noise diagnostics"
+        }
+      },
+      "service4": {
+        "title": "Gearbox Inspection",
+        "items": {
+          "item1": "Shift testing",
+          "item2": "Oil condition",
+          "item3": "Performance across all speeds"
+        }
+      },
+      "service5": {
+        "title": "Computer Diagnostic",
+        "items": {
+          "item1": "Reading hidden & active fault codes",
+          "item2": "Sensor evaluation",
+          "item3": "ABS, Airbag, ECU analysis"
+        }
+      },
+      "service6": {
+        "title": "Electrical & Electronic Systems Inspection",
+        "items": {
+          "item1": "Lighting system",
+          "item2": "Battery & alternator",
+          "item3": "Starter motor",
+          "item4": "All sensors & wiring systems"
+        }
+      },
+      "service7": {
+        "title": "Suspension System Inspection",
+        "items": {
+          "item1": "Shocks",
+          "item2": "Struts",
+          "item3": "Bushings",
+          "item4": "Arms",
+          "item5": "Subframe condition"
+        }
+      },
+      "service8": {
+        "title": "Pre-Travel Inspection",
+        "description": "Ensuring the vehicle is ready for long-distance travel safely."
+      }
+    },
+    "inspectionPackages": {
+      "title": "Aman Vehicle",
+      "titleHighlight": "Inspection Packages",
+      "description": "We offer a range of carefully designed inspection packages to suit all needs—whether for buying, selling, or checking your car's condition. All inspections are performed inside our advanced AI-supported facility, with a detailed report and direct explanation from our experts.",
+      "basic": {
+        "title": "Basic Inspection",
+        "bestFor": "Best for: Quick evaluation before selling or checking vehicle condition.",
+        "includes": "Includes:",
+        "includesList": {
+          "item1": "Full computer diagnostic (visible + hidden faults)",
+          "item2": "Electrical system check (lights, sensors, battery, alternator)",
+          "item3": "External body inspection (no lift)",
+          "item4": "Initial engine evaluation",
+          "item5": "Initial gearbox evaluation",
+          "item6": "Summary report"
+        },
+        "deliverables": "Deliverables:",
+        "deliverablesList": {
+          "item1": "Summary report",
+          "item2": "Key notes",
+          "item3": "Initial condition assessment"
+        }
+      },
+      "advanced": {
+        "title": "Advanced Inspection",
+        "bestFor": "Best for: Detailed inspection before buying or selling.",
+        "includes": "Includes:",
+        "includesList": {
+          "item1": "Everything in the Basic Package",
+          "item2": "Full exterior body inspection",
+          "item3": "Chassis check (cuts, welding, repairs)",
+          "item4": "Full engine inspection (compression, temperature, performance)",
+          "item5": "Full gearbox inspection (programming, shift response, leaks)",
+          "item6": "Suspension & brake inspection",
+          "item7": "Tire and underbody check",
+          "item8": "Detailed report with photos"
+        },
+        "deliverables": "Deliverables:",
+        "deliverablesList": {
+          "item1": "Detailed report",
+          "item2": "Repair recommendations",
+          "item3": "Full condition evaluation"
+        }
+      },
+      "platinum": {
+        "title": "Platinum Inspection",
+        "badge": "⚡ PREMIUM",
+        "bestFor": "⚡ The most complete and accurate package — ideal for serious buyers.",
+        "includes": "Includes:",
+        "includesList": {
+          "item1": "Everything in the Advanced Package",
+          "item2": "AI-powered inspection for all systems",
+          "item3": "Computerized chassis & body measurement",
+          "item4": "Advanced engine diagnostics (performance tests, live data)",
+          "item5": "Advanced gearbox diagnostics",
+          "item6": "Full electrical & electronic system inspection",
+          "item7": "Precision suspension & brake analysis",
+          "item8": "Deep interior & underbody inspection",
+          "item9": "Full report with photos + optional video",
+          "item10": "Expert consultation session"
+        },
+        "deliverables": "Deliverables:",
+        "deliverablesList": {
+          "item1": "Complete comprehensive report",
+          "item2": "Accurate market value assessment",
+          "item3": "Clear buyer recommendations",
+          "item4": "Maximum confidence before purchase"
+        }
+      }
+    },
+    "serviceAreas": {
+      "title": "Service Areas",
+      "titleHighlight": "Mobile Car",
+      "titleEnd": "Service Coverage",
+      "description": "is proud to serve customers across Dubai with our mobile car service. Our team covers key locations, ensuring timely support wherever you are:",
+      "areas": {
+        "area1": "Dubai Marina",
+        "area2": "Downtown Dubai",
+        "area3": "Jumeirah",
+        "area4": "Business Bay",
+        "area5": "Al Barsha",
+        "area6": "Deira"
+      },
+      "cta": "Book Inspection Now",
+      "conclusion": "If you're in one of these areas, you can count on us to arrive on time & deliver professional service right at your location."
+    },
+    "howItWorks": {
+      "title": "How Our Home Car Service in Dubai Process Works",
+      "subtitle": "We keep our process straightforward because we respect your time. Here's how it works:",
+      "step1": {
+        "title": "Book your service",
+        "description": "Choose a convenient slot through our website or by contacting us directly."
+      },
+      "step2": {
+        "title": "We arrive at your location",
+        "description": "Our mobile unit comes equipped with the tools and parts required."
+      },
+      "step3": {
+        "title": "Service carried out",
+        "description": "From the minor car service package in UAE to premium checks, we perform the tasks with full transparency."
+      },
+      "step4": {
+        "title": "Inspection report shared",
+        "description": "We explain what's been done and give recommendations for future care."
+      },
+      "step5": {
+        "title": "Drive worry-free",
+        "description": "Your car is ready to go, without you ever needing to step out."
+      }
+    },
+    "expertTips": {
+      "title": "Expert Tips & Car Care",
+      "titleHighlight": "Resources For Mobile Car",
+      "titleEnd": "Service In Dubai",
+      "description": "we don't just service your car—we guide you on how to maintain it between visits. Regular oil changes, monitoring tire pressure, and keeping an eye on warning lights can extend the life of your vehicle. We also publish resources to help car owners in Dubai understand seasonal challenges, such as protecting engines during extreme heat or maintaining battery health in humid conditions. Our goal is to empower you with knowledge so that your car stays dependable all year.",
+      "altImage": "Expert Tips & Car Care Resources"
+    },
+    "zeroStress": {
+      "title": "Get",
+      "titleHighlight": "Zero-Stress",
+      "titleEnd": "Services at Doorstep",
+      "subtitle": "Our minor mobile car service packages are designed to fit your budget and your schedule",
+      "serviceList": {
+        "item1": "AC Filter Check & Cleaning",
+        "item2": "Battery Health Test",
+        "item3": "Computer Diagnostic Check",
+        "item4": "Light function Check",
+        "item5": "Oil Filter Replacement",
+        "item6": "Brake Health Check",
+        "item7": "Visual Suspension Check",
+        "item8": "Tire Condition Check",
+        "item9": "Air Filter Check & Cleaning",
+        "item10": "Coolant Check & Top-Up",
+        "item11": "Basic Car Inspection",
+        "item12": "Monthly Advisory Call",
+        "item13": "Electrical System Check",
+        "item14": "Underbody Leak Inspection",
+        "item15": "Car Wash & Vacuum"
+      }
+    },
+    "whyChoose": {
+      "title": "Why Choose Our Doorstep",
+      "titleHighlight": "Car Servicing in UAE",
+      "description": "isn't just another car service provider—we are your trusted partner in vehicle care. Here is why customers rely on us:",
+      "item1": {
+        "title": "Convenience you can count on",
+        "description": "Servicing happens at your home or office."
+      },
+      "item2": {
+        "title": "Qualified professionals",
+        "description": "Our technicians bring experience & accuracy to every service."
+      },
+      "item3": {
+        "title": "Transparent process",
+        "description": "Clear cost, honest recommendations, & detailed reports."
+      },
+      "item4": {
+        "title": "Coverage across Dubai",
+        "description": "We reach you in multiple locations without delay."
+      },
+      "item5": {
+        "title": "Customer-first approach",
+        "description": "We listen, we advise, & we ensure you feel confident about your car's condition."
+      },
+      "conclusion": "When you select",
+      "conclusion2": "you're not just booking a service—you're investing in a smoother, safer driving experience.",
+      "altImage": "Why Choose Our Doorstep Car Servicing"
+    },
+    "bookNow": {
+      "title": "Book Your Mobile Car Service Now",
+      "titleHighlight": "& Pay Later",
+      "subtitle": "Service Your Car, Wherever You Are",
+      "description": "Your car deserves professional care, and you deserve peace of mind.",
+      "description2": "you get both—delivered straight to your doorstep. We make sure every vehicle receives expert attention. Book your home car service in Dubai today and let",
+      "description3": "keep you moving with confidence. We also provide pre-delivery inspection in dubai.",
+      "startsFrom": "Starts From",
+      "perMonth": "per month • per year *Conditions apply",
+      "limitedOffer": "Intro Limited Time Offer",
+      "days": "Days",
+      "hrs": "Hrs",
+      "min": "Min",
+      "sec": "Sec",
+      "callUs": "CALL US ON (06) 535 6383",
+      "tabby": "Split your yearly contract in",
+      "tabbyBold": "12 interest-free EMI payments"
+    }
+  },
+  "terms": {
+    "title": "Terms and",
+    "titleHighlight": "Conditions",
+    "subtitle": "Please read these terms carefully before using our services",
+    "terms": {
+      "term1": "The company is responsible only within the scope of the inspection and is not liable for any damages caused by misuse, poor vehicle condition, or vehicle height during inspection.",
+      "term2": "The vehicle must be delivered in a proper technical condition suitable for inspection, with all underbody components securely installed.",
+      "term3": "The client must not perform any action that may distract or endanger inspection staff.",
+      "term4": "The company is not responsible for any damage occurring due to vehicle movement inside or outside the inspection zone.",
+      "term5": "No additives, chemicals, or maintenance fluids may be used before or during inspection.",
+      "term6": "Warranty does not cover issues caused by low oil levels, overheating, or misuse.",
+      "term7": "Engine evaluation is based on the judgment of the inspection engineers using both human expertise and diagnostic systems.",
+      "term8": "The company is not responsible for any damages caused by vehicle height or contact with electronic measuring systems.",
+      "term9": "The client must review and approve the inspection terms before service begins.",
+      "term10": "Warranty does not cover damages caused by misuse, negligence, or abnormal operating conditions.",
+      "term11": "Rust, corrosion, and accident-related damages are not covered under responsibility.",
+      "term12": "Additional systems such as air suspension, hydraulics, turbo, exhaust, or modified automatic gearboxes are not included unless specifically requested.",
+      "term13": "Warranty does not include painting or external body repairs.",
+      "term14": "The center reserves the right to stop the inspection if the client interferes or creates unsafe conditions.",
+      "term15": "The company is not responsible for issues caused by previous accidents, structural repairs, rust, or hidden defects.",
+      "term16": "Warranty does not include electrical systems, batteries, computers, ECUs, A/C systems, or hydraulic systems."
+    },
+    "contactUs": {
+      "title": "Contact Us",
+      "description": "If you have any questions about these Terms and Conditions, please contact us at:"
+    }
+  },
+  "privacy": {
+    "title": "Privacy",
+    "titleHighlight": "Policy",
+    "subtitle": "Your privacy is important to us. Please read this policy carefully.",
+    "welcomeTo": "Welcome to",
+    "introduction": "! Your privacy is important to us. This Privacy Policy explains how we collect, use, and protect your personal information when you use our website and services.",
+    "section1": {
+      "title": "Information We Collect",
+      "description": "We may collect the following types of information:",
+      "item1": {
+        "title": "Personal Information:",
+        "text": "Name, email address, phone number, billing information, and other details you provide when using our services."
+      },
+      "item2": {
+        "title": "Usage Data:",
+        "text": "Information about how you interact with our website, including IP address, browser type, pages visited, and time spent on the site."
+      },
+      "item3": {
+        "title": "Cookies:",
+        "text": "Small data files stored on your device to enhance your browsing experience. You can manage cookies in your browser settings."
+      }
+    },
+    "section2": {
+      "title": "How We Use Your Information",
+      "description": "Your information is used for the following purposes:",
+      "item1": "To provide and improve our services.",
+      "item2": "To process payments and manage subscriptions.",
+      "item3": "To send notifications, updates, and promotional materials.",
+      "item4": "To respond to inquiries and provide customer support.",
+      "item5": "To comply with legal obligations."
+    },
+    "section3": {
+      "title": "Sharing Your Information",
+      "description": "We do not sell your personal information. However, we may share your information with:",
+      "item1": "Service providers who assist in operating our business, such as payment processors or hosting providers.",
+      "item2": "Legal authorities if required by law or to protect our legal rights.",
+      "item3": "Third parties with your consent."
+    },
+    "section4": {
+      "title": "Data Security",
+      "description": "We implement industry-standard security measures to protect your data. However, no method of transmission over the Internet or electronic storage is completely secure, and we cannot guarantee absolute security."
+    },
+    "section5": {
+      "title": "Your Rights",
+      "description": "You have the right to:",
+      "item1": "Access the personal information we hold about you.",
+      "item2": "Request corrections to your personal information.",
+      "item3": "Request deletion of your personal information.",
+      "item4": "Opt-out of marketing communications.",
+      "contact": "To exercise these rights, please contact us at"
+    },
+    "section6": {
+      "title": "Third-Party Links",
+      "description": "Our website may contain links to third-party websites. We are not responsible for the privacy practices or content of those sites. Please review their privacy policies before providing any information."
+    },
+    "section7": {
+      "title": "Changes to This Privacy Policy",
+      "description": "We may update this Privacy Policy from time to time. Any changes will be posted on this page with the updated effective date. Your continued use of our services constitutes your acceptance of the revised policy."
+    },
+    "section8": {
+      "title": "Contact Us",
+      "description": "If you have any questions about this Privacy Policy or how we handle your information, please contact us:",
+      "address": "Address: Sharjah - Al Ruqa Al Hamra - Al Weam Center - Opposite Souq Al Haraj - Shop No. 8"
+    },
+    "thankYou": "Thank you for trusting"
+  },
+  "footer": {
+    "description": "Professional React project built with the latest technologies and modern design with advanced user interface.",
+    "quickLinks": "Quick Links",
+    "contactInfo": "Contact Info",
+    "copyright": "© 2025",
+    "rightsReserved": "All rights reserved.",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service"
   }
 }
-

@@ -1,102 +1,94 @@
 import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
+import { useLanguage } from "../context/LanguageContext";
 
 const Services = () => {
+  const { t } = useLanguage();
+
   const features = [
-    "Fully Equipped Mobile Technicians",
-    "On-Site Car Servicing Anywhere in UAE",
-    "Hassle-Free, Garage-Quality Service at Your Doorstep",
-    "Dedicated Service Manager & Free Advisory Call",
-    "Just Pay as low as AED 149 per month*",
+    t("services.hero.features.feature1"),
+    t("services.hero.features.feature2"),
+    t("services.hero.features.feature3"),
+    t("services.hero.features.feature4"),
+    t("services.hero.features.feature5"),
   ];
 
   const serviceCards = [
     {
-      title: "Doorstep Car Service",
-      description:
-        "We bring the garage to you, whether you're at home, the office, or anywhere in the UAE. Get your car serviced without stepping out.",
+      title: t("services.whyCustomersLove.card1.title"),
+      description: t("services.whyCustomersLove.card1.description"),
       image: "/doorstep-service.webp",
     },
     {
-      title: "Regular Oil Change",
-      description:
-        "We don't just change your oil and filter — we remind you when it's due and perform a engine check-up to detect any major issues, keeping your car healthy.",
+      title: t("services.whyCustomersLove.card2.title"),
+      description: t("services.whyCustomersLove.card2.description"),
       image: "/oil-change.webp",
     },
     {
-      title: "Clean, Inspect & Detect",
-      description:
-        "We wash and vacuum your car, perform a full computer diagnosis, check tyres, and identify any hidden issues before they become big problems.",
+      title: t("services.whyCustomersLove.card3.title"),
+      description: t("services.whyCustomersLove.card3.description"),
       image: "/clean-and-repair.webp",
     },
   ];
 
   const servicePackages = [
     {
-      title: "Basic Minor Car Service Package in UAE",
-      description:
-        "Our minor car service package UAE covers the essentials. This includes oil change, filter replacements, brake checks, and fluid top-ups. These are the services that keep your car running reliably day to day. Think of it as preventive care—small steps that help avoid costly breakdowns later.",
+      title: t("services.minorPackages.package1.title"),
+      description: t("services.minorPackages.package1.description"),
       image: "/loading.webp",
     },
     {
-      title: "Premium Car Servicing at Home Dubai",
-      description:
-        "When you want a more detailed service, our premium car servicing at home in Dubai offers extended checks, system diagnostics, and parts replacements where needed. We inspect your car thoroughly and provide a transparent report so you always know the condition of your vehicle.",
+      title: t("services.minorPackages.package2.title"),
+      description: t("services.minorPackages.package2.description"),
       image: "/fast-shipping.webp",
     },
     {
-      title: "Specialized Services",
-      description:
-        "Not all cars are the same, and some require extra care. From hybrid systems to advanced diagnostics, our specialized services cover vehicles that need attention beyond standard packages. We bring expertise in handling both modern cars & older models, giving you peace of mind no matter what you drive.",
+      title: t("services.minorPackages.package3.title"),
+      description: t("services.minorPackages.package3.description"),
       image: "/clean-and-repair.webp",
     },
   ];
 
   const serviceAreas = [
-    "Dubai Marina",
-    "Downtown Dubai",
-    "Jumeirah",
-    "Business Bay",
-    "Al Barsha",
-    "Deira",
+    t("services.serviceAreas.areas.area1"),
+    t("services.serviceAreas.areas.area2"),
+    t("services.serviceAreas.areas.area3"),
+    t("services.serviceAreas.areas.area4"),
+    t("services.serviceAreas.areas.area5"),
+    t("services.serviceAreas.areas.area6"),
   ];
 
   const processSteps = [
     {
-      title: "Book your service",
-      description:
-        "Choose a convenient slot through our website or by contacting us directly.",
+      title: t("services.howItWorks.step1.title"),
+      description: t("services.howItWorks.step1.description"),
       image: "/booking.webp",
     },
     {
-      title: "We arrive at your location",
-      description:
-        "Our mobile unit comes equipped with the tools and parts required.",
+      title: t("services.howItWorks.step2.title"),
+      description: t("services.howItWorks.step2.description"),
       image: "/search.webp",
     },
     {
-      title: "Service carried out",
-      description:
-        "From the minor car service package in UAE to premium checks, we perform the tasks with full transparency.",
+      title: t("services.howItWorks.step3.title"),
+      description: t("services.howItWorks.step3.description"),
       image: "/online-taxi-booking.webp",
     },
     {
-      title: "Inspection report shared",
-      description:
-        "We explain what's been done and give recommendations for future care.",
+      title: t("services.howItWorks.step4.title"),
+      description: t("services.howItWorks.step4.description"),
       image: "/market-share.webp",
     },
     {
-      title: "Drive worry-free",
-      description:
-        "Your car is ready to go, without you ever needing to step out.",
+      title: t("services.howItWorks.step5.title"),
+      description: t("services.howItWorks.step5.description"),
       image: "/negotiate1.webp",
     },
   ];
 
   const serviceList = [
     {
-      name: "AC Filter Check & Cleaning",
+      name: t("services.zeroStress.serviceList.item1"),
       icon: (
         <svg
           aria-hidden="true"
@@ -109,7 +101,7 @@ const Services = () => {
       ),
     },
     {
-      name: "Battery Health Test",
+      name: t("services.zeroStress.serviceList.item2"),
       icon: (
         <svg
           aria-hidden="true"
@@ -122,7 +114,7 @@ const Services = () => {
       ),
     },
     {
-      name: "Computer Diagnostic Check",
+      name: t("services.zeroStress.serviceList.item3"),
       icon: (
         <svg
           aria-hidden="true"
@@ -135,7 +127,7 @@ const Services = () => {
       ),
     },
     {
-      name: "Light function Check",
+      name: t("services.zeroStress.serviceList.item4"),
       icon: (
         <svg
           aria-hidden="true"
@@ -148,7 +140,7 @@ const Services = () => {
       ),
     },
     {
-      name: "Oil Filter Replacement",
+      name: t("services.zeroStress.serviceList.item5"),
       icon: (
         <svg
           aria-hidden="true"
@@ -161,7 +153,7 @@ const Services = () => {
       ),
     },
     {
-      name: "Brake Health Check",
+      name: t("services.zeroStress.serviceList.item6"),
       icon: (
         <svg
           viewBox="0 0 24 24"
@@ -173,7 +165,7 @@ const Services = () => {
       ),
     },
     {
-      name: "Visual Suspension Check",
+      name: t("services.zeroStress.serviceList.item7"),
       icon: (
         <svg
           aria-hidden="true"
@@ -186,7 +178,7 @@ const Services = () => {
       ),
     },
     {
-      name: "Tire Condition Check",
+      name: t("services.zeroStress.serviceList.item8"),
       icon: (
         <svg
           viewBox="0 0 24 24"
@@ -198,7 +190,7 @@ const Services = () => {
       ),
     },
     {
-      name: "Air Filter Check & Cleaning",
+      name: t("services.zeroStress.serviceList.item9"),
       icon: (
         <svg
           aria-hidden="true"
@@ -211,7 +203,7 @@ const Services = () => {
       ),
     },
     {
-      name: "Coolant Check & Top-Up",
+      name: t("services.zeroStress.serviceList.item10"),
       icon: (
         <svg
           aria-hidden="true"
@@ -224,7 +216,7 @@ const Services = () => {
       ),
     },
     {
-      name: "Basic Car Inspection",
+      name: t("services.zeroStress.serviceList.item11"),
       icon: (
         <svg
           viewBox="0 0 26 26"
@@ -236,7 +228,7 @@ const Services = () => {
       ),
     },
     {
-      name: "Monthly Advisory Call",
+      name: t("services.zeroStress.serviceList.item12"),
       icon: (
         <svg
           aria-hidden="true"
@@ -249,7 +241,7 @@ const Services = () => {
       ),
     },
     {
-      name: "Electrical System Check",
+      name: t("services.zeroStress.serviceList.item13"),
       icon: (
         <svg
           aria-hidden="true"
@@ -262,7 +254,7 @@ const Services = () => {
       ),
     },
     {
-      name: "Underbody Leak Inspection",
+      name: t("services.zeroStress.serviceList.item14"),
       icon: (
         <svg
           xmlns="http://www.w3.org/2000/svg"
@@ -276,7 +268,7 @@ const Services = () => {
       ),
     },
     {
-      name: "Car Wash & Vacuum",
+      name: t("services.zeroStress.serviceList.item15"),
       icon: (
         <svg
           xmlns="http://www.w3.org/2000/svg"
@@ -293,26 +285,24 @@ const Services = () => {
 
   const whyChooseUs = [
     {
-      title: "Convenience you can count on",
-      description: "Servicing happens at your home or office.",
+      title: t("services.whyChoose.item1.title"),
+      description: t("services.whyChoose.item1.description"),
     },
     {
-      title: "Qualified professionals",
-      description:
-        "Our technicians bring experience & accuracy to every service.",
+      title: t("services.whyChoose.item2.title"),
+      description: t("services.whyChoose.item2.description"),
     },
     {
-      title: "Transparent process",
-      description: "Clear cost, honest recommendations, & detailed reports.",
+      title: t("services.whyChoose.item3.title"),
+      description: t("services.whyChoose.item3.description"),
     },
     {
-      title: "Coverage across Dubai",
-      description: "We reach you in multiple locations without delay.",
+      title: t("services.whyChoose.item4.title"),
+      description: t("services.whyChoose.item4.description"),
     },
     {
-      title: "Customer-first approach",
-      description:
-        "We listen, we advise, & we ensure you feel confident about your car's condition.",
+      title: t("services.whyChoose.item5.title"),
+      description: t("services.whyChoose.item5.description"),
     },
   ];
 
@@ -355,14 +345,14 @@ const Services = () => {
             {/* Left Section - Text Content */}
             <div className="order-2 lg:order-1">
               <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold text-gray-900 mb-4 sm:mb-5 leading-tight">
-                Get Your{" "}
-                <span className="text-green-600">Mobile Car Serviced</span>{" "}
-                Without Leaving Home
+                {t("services.hero.title")}{" "}
+                <span className="text-green-600">
+                  {t("services.hero.titleHighlight")}
+                </span>{" "}
+                {t("services.hero.titleEnd")}
               </h1>
               <p className="text-[12px] sm:text-sm md:text-base text-gray-700 mb-4 sm:mb-6 leading-relaxed">
-                Enjoy hassle-free, expert mobile car service at home right at
-                your doorstep—whether you are at home, the office, or anywhere
-                in UAE.
+                {t("services.hero.description")}
               </p>
 
               {/* Features List */}
@@ -425,13 +415,13 @@ const Services = () => {
                     />
                   </svg>
                   <span className="uppercase tracking-wide text-center">
-                    Book Our Service Now
+                    {t("services.hero.cta")}
                   </span>
                 </Link>
               </div>
 
               <p className="text-sm sm:text-base text-gray-700">
-                Call us on <strong>(06) 535 6383</strong>
+                {t("services.hero.phone")} <strong dir="ltr">{t("common.phone")}</strong>
               </p>
             </div>
 
@@ -441,13 +431,13 @@ const Services = () => {
                 <div className="relative w-full h-full min-h-[250px] sm:min-h-[300px] md:min-h-[400px] xl:min-h-[450px] rounded-lg overflow-hidden">
                   <img
                     src="/aman.webp"
-                    alt="Mobile Car Service"
+                    alt={t("services.hero.altImage")}
                     className="w-full h-full object-cover rounded-lg"
                     loading="lazy"
                   />
                 </div>
                 <figcaption className="text-center mt-2 sm:mt-3 text-sm sm:text-base md:text-lg text-gray-600 font-semibold">
-                  🛠️💨 Car Service Wherever & Whenever You Need
+                  {t("services.hero.caption")}
                 </figcaption>
               </figure>
             </div>
@@ -460,20 +450,13 @@ const Services = () => {
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="text-center">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-6 sm:mb-8 leading-tight">
-              Professional Mobile Car Service At Home in Dubai |{" "}
-              <span className="text-green-600">Doorstep Car Servicing</span>
+              {t("services.professionalService.title")}{" "}
+              <span className="text-green-600">
+                {t("services.professionalService.titleHighlight")}
+              </span>
             </h2>
             <p className="text-[12px] sm:text-sm md:text-base text-gray-700 leading-relaxed">
-              At <strong>Aman Al Nukhba</strong>, we believe car servicing
-              should be simple, transparent, & stress-free. That is why we bring
-              our expertise straight to your doorstep. Whether you're at home,
-              in the office, or managing a busy schedule, our{" "}
-              <strong>mobile car service Dubai</strong> ensures your vehicle
-              gets the attention it deserves—without the hassle of visiting a
-              workshop. Our goal is to make{" "}
-              <strong>doorstep car service UAE</strong> as reliable and
-              professional as a traditional service center, but with added
-              convenience.
+              {t("services.professionalService.at")} <strong>{t("services.professionalService.amanalnukhba")}</strong> {t("services.professionalService.description")}
             </p>
           </div>
         </div>
@@ -484,11 +467,14 @@ const Services = () => {
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="text-center mb-10 sm:mb-12">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-5 leading-tight">
-              Why <span className="text-green-600">Customers ❤️</span> Our
-              Doorstep Mobile Car Service
+              {t("services.whyCustomersLove.title")}{" "}
+              <span className="text-green-600">
+                {t("services.whyCustomersLove.titleHighlight")}
+              </span>{" "}
+              {t("services.whyCustomersLove.titleEnd")}
             </h2>
             <p className="text-[12px] sm:text-sm md:text-base text-gray-600">
-              We help keep your Car Healthy and Clean
+              {t("services.whyCustomersLove.subtitle")}
             </p>
           </div>
 
@@ -525,31 +511,22 @@ const Services = () => {
             {/* Text Content */}
             <div className="order-2 lg:order-1">
               <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-6 leading-tight">
-                Comprehensive Home{" "}
-                <span className="text-green-600">Car Service</span> in Dubai
+                {t("services.comprehensiveService.title")}{" "}
+                <span className="text-green-600">
+                  {t("services.comprehensiveService.titleHighlight")}
+                </span>{" "}
+                {t("services.comprehensiveService.titleEnd")}
               </h1>
               <p className="text-[12px] sm:text-sm md:text-base text-gray-700 leading-relaxed mb-6 sm:mb-8">
-                At <strong>Aman Al Nukhba</strong>, we know that convenience
-                matters just as much as quality when it comes to car care.
-                That's why our <strong>home car service Dubai</strong> is
-                designed to give you the best of both worlds. Instead of taking
-                time out of your schedule to drive across the city, wait in
-                queues, & deal with the uncertainty of traditional garages, we
-                bring the workshop directly to you. Our team handles a wide
-                range of services. Every service is carried out by certified
-                professionals using advanced equipment and genuine parts, so you
-                can trust that your car is in safe hands. We've built our
-                service model around one simple idea: you shouldn't have to
-                choose between convenience and quality. With{" "}
-                <strong>Aman Al Nukhba</strong>, your car gets expert attention
-                at your doorstep, and you get to carry on with your day
-                uninterrupted.
+                {t("services.professionalService.at")} <strong>{t("services.professionalService.amanalnukhba")}</strong>, {t("services.comprehensiveService.description")}, {t("services.comprehensiveService.with")} <strong>{t("services.professionalService.amanalnukhba")}</strong> {t("services.comprehensiveService.description2")}
               </p>
               <Link
                 to="/contact"
                 className="inline-flex items-center justify-center px-6 sm:px-8 md:px-10 py-3 sm:py-4 bg-gray-900 text-white text-sm sm:text-base md:text-lg font-semibold rounded-lg hover:bg-gray-800 transition-colors duration-300 shadow-lg hover:shadow-xl transform hover:scale-105"
               >
-                <span className="uppercase tracking-wide">CONTACT US</span>
+                <span className="uppercase tracking-wide">
+                  {t("services.comprehensiveService.cta")}
+                </span>
               </Link>
             </div>
 
@@ -573,14 +550,14 @@ const Services = () => {
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="text-center mb-10 sm:mb-12">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-5 leading-tight">
-              Our Minor Mobile{" "}
-              <span className="text-green-600">Car Service</span> Packages in
-              UAE
+              {t("services.minorPackages.title")}{" "}
+              <span className="text-green-600">
+                {t("services.minorPackages.titleHighlight")}
+              </span>{" "}
+              {t("services.minorPackages.titleEnd")}
             </h2>
             <p className="text-[12px] sm:text-sm md:text-base text-gray-600">
-              Every car has unique needs, and so do our customers. At{" "}
-              <strong>Aman Al Nukhba</strong>, we've designed minor car service
-              package in UAE to fit different requirements.
+              {t("services.minorPackages.subtitle")} {t("services.professionalService.at")} <strong>{t("services.professionalService.amanalnukhba")}</strong>, {t("services.minorPackages.subtitle2")}
             </p>
           </div>
 
@@ -615,8 +592,10 @@ const Services = () => {
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="text-center mb-10 sm:mb-12 md:mb-16">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-5 leading-tight">
-              Technical Vehicle{" "}
-              <span className="text-green-600">Inspection Services</span>
+              {t("services.technicalInspection.title")}{" "}
+              <span className="text-green-600">
+                {t("services.technicalInspection.titleHighlight")}
+              </span>
             </h2>
           </div>
 
@@ -635,11 +614,12 @@ const Services = () => {
                       <path d="M12 2L6 12L12 22L18 12L12 2Z" />
                     </svg>
                   </span>
-                  <span>Full Inspection (200 Points)</span>
+                  <span>
+                    {t("services.technicalInspection.service1.title")}
+                  </span>
                 </h3>
                 <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                  A complete inspection covering every part of the vehicle —
-                  ideal for buying or selling.
+                  {t("services.technicalInspection.service1.description")}
                 </p>
               </div>
             </div>
@@ -658,11 +638,12 @@ const Services = () => {
                       <path d="M12 2L6 12L12 22L18 12L12 2Z" />
                     </svg>
                   </span>
-                  <span>Body & Chassis Inspection</span>
+                  <span>
+                    {t("services.technicalInspection.service2.title")}
+                  </span>
                 </h3>
                 <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                  Detection of accident damage, repairs, chassis bends, cuts,
-                  welding, or structural issues.
+                  {t("services.technicalInspection.service2.description")}
                 </p>
               </div>
             </div>
@@ -681,24 +662,34 @@ const Services = () => {
                       <path d="M12 2L6 12L12 22L18 12L12 2Z" />
                     </svg>
                   </span>
-                  <span>Engine Inspection</span>
+                  <span>
+                    {t("services.technicalInspection.service3.title")}
+                  </span>
                 </h3>
                 <ul className="text-sm sm:text-base text-gray-700 leading-relaxed space-y-2 mt-2">
                   <li className="flex items-start">
                     <span className="me-2 text-green-600">•</span>
-                    <span>Engine compression test</span>
+                    <span>
+                      {t("services.technicalInspection.service3.items.item1")}
+                    </span>
                   </li>
                   <li className="flex items-start">
                     <span className="me-2 text-green-600">•</span>
-                    <span>Leak inspection</span>
+                    <span>
+                      {t("services.technicalInspection.service3.items.item2")}
+                    </span>
                   </li>
                   <li className="flex items-start">
                     <span className="me-2 text-green-600">•</span>
-                    <span>Temperature evaluation</span>
+                    <span>
+                      {t("services.technicalInspection.service3.items.item3")}
+                    </span>
                   </li>
                   <li className="flex items-start">
                     <span className="me-2 text-green-600">•</span>
-                    <span>Abnormal noise diagnostics</span>
+                    <span>
+                      {t("services.technicalInspection.service3.items.item4")}
+                    </span>
                   </li>
                 </ul>
               </div>
@@ -718,20 +709,28 @@ const Services = () => {
                       <path d="M12 2L6 12L12 22L18 12L12 2Z" />
                     </svg>
                   </span>
-                  <span>Gearbox Inspection</span>
+                  <span>
+                    {t("services.technicalInspection.service4.title")}
+                  </span>
                 </h3>
                 <ul className="text-sm sm:text-base text-gray-700 leading-relaxed space-y-2 mt-2">
                   <li className="flex items-start">
                     <span className="me-2 text-green-600">•</span>
-                    <span>Shift testing</span>
+                    <span>
+                      {t("services.technicalInspection.service4.items.item1")}
+                    </span>
                   </li>
                   <li className="flex items-start">
                     <span className="me-2 text-green-600">•</span>
-                    <span>Oil condition</span>
+                    <span>
+                      {t("services.technicalInspection.service4.items.item2")}
+                    </span>
                   </li>
                   <li className="flex items-start">
                     <span className="me-2 text-green-600">•</span>
-                    <span>Performance across all speeds</span>
+                    <span>
+                      {t("services.technicalInspection.service4.items.item3")}
+                    </span>
                   </li>
                 </ul>
               </div>
@@ -751,20 +750,28 @@ const Services = () => {
                       <path d="M12 2L6 12L12 22L18 12L12 2Z" />
                     </svg>
                   </span>
-                  <span>Computer Diagnostic</span>
+                  <span>
+                    {t("services.technicalInspection.service5.title")}
+                  </span>
                 </h3>
                 <ul className="text-sm sm:text-base text-gray-700 leading-relaxed space-y-2 mt-2">
                   <li className="flex items-start">
                     <span className="me-2 text-green-600">•</span>
-                    <span>Reading hidden & active fault codes</span>
+                    <span>
+                      {t("services.technicalInspection.service5.items.item1")}
+                    </span>
                   </li>
                   <li className="flex items-start">
                     <span className="me-2 text-green-600">•</span>
-                    <span>Sensor evaluation</span>
+                    <span>
+                      {t("services.technicalInspection.service5.items.item2")}
+                    </span>
                   </li>
                   <li className="flex items-start">
                     <span className="me-2 text-green-600">•</span>
-                    <span>ABS, Airbag, ECU analysis</span>
+                    <span>
+                      {t("services.technicalInspection.service5.items.item3")}
+                    </span>
                   </li>
                 </ul>
               </div>
@@ -784,24 +791,34 @@ const Services = () => {
                       <path d="M12 2L6 12L12 22L18 12L12 2Z" />
                     </svg>
                   </span>
-                  <span>Electrical & Electronic Systems Inspection</span>
+                  <span>
+                    {t("services.technicalInspection.service6.title")}
+                  </span>
                 </h3>
                 <ul className="text-sm sm:text-base text-gray-700 leading-relaxed space-y-2 mt-2">
                   <li className="flex items-start">
                     <span className="me-2 text-green-600">•</span>
-                    <span>Lighting system</span>
+                    <span>
+                      {t("services.technicalInspection.service6.items.item1")}
+                    </span>
                   </li>
                   <li className="flex items-start">
                     <span className="me-2 text-green-600">•</span>
-                    <span>Battery & alternator</span>
+                    <span>
+                      {t("services.technicalInspection.service6.items.item2")}
+                    </span>
                   </li>
                   <li className="flex items-start">
                     <span className="me-2 text-green-600">•</span>
-                    <span>Starter motor</span>
+                    <span>
+                      {t("services.technicalInspection.service6.items.item3")}
+                    </span>
                   </li>
                   <li className="flex items-start">
                     <span className="me-2 text-green-600">•</span>
-                    <span>All sensors & wiring systems</span>
+                    <span>
+                      {t("services.technicalInspection.service6.items.item4")}
+                    </span>
                   </li>
                 </ul>
               </div>
@@ -821,28 +838,40 @@ const Services = () => {
                       <path d="M12 2L6 12L12 22L18 12L12 2Z" />
                     </svg>
                   </span>
-                  <span>Suspension System Inspection</span>
+                  <span>
+                    {t("services.technicalInspection.service7.title")}
+                  </span>
                 </h3>
                 <ul className="text-sm sm:text-base text-gray-700 leading-relaxed space-y-2 mt-2">
                   <li className="flex items-start">
                     <span className="me-2 text-green-600">•</span>
-                    <span>Shocks</span>
+                    <span>
+                      {t("services.technicalInspection.service7.items.item1")}
+                    </span>
                   </li>
                   <li className="flex items-start">
                     <span className="me-2 text-green-600">•</span>
-                    <span>Struts</span>
+                    <span>
+                      {t("services.technicalInspection.service7.items.item2")}
+                    </span>
                   </li>
                   <li className="flex items-start">
                     <span className="me-2 text-green-600">•</span>
-                    <span>Bushings</span>
+                    <span>
+                      {t("services.technicalInspection.service7.items.item3")}
+                    </span>
                   </li>
                   <li className="flex items-start">
                     <span className="me-2 text-green-600">•</span>
-                    <span>Arms</span>
+                    <span>
+                      {t("services.technicalInspection.service7.items.item4")}
+                    </span>
                   </li>
                   <li className="flex items-start">
                     <span className="me-2 text-green-600">•</span>
-                    <span>Subframe condition</span>
+                    <span>
+                      {t("services.technicalInspection.service7.items.item5")}
+                    </span>
                   </li>
                 </ul>
               </div>
@@ -862,10 +891,12 @@ const Services = () => {
                       <path d="M12 2L6 12L12 22L18 12L12 2Z" />
                     </svg>
                   </span>
-                  <span>Pre-Travel Inspection</span>
+                  <span>
+                    {t("services.technicalInspection.service8.title")}
+                  </span>
                 </h3>
                 <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                  Ensuring the vehicle is ready for long-distance travel safely.
+                  {t("services.technicalInspection.service8.description")}
                 </p>
               </div>
             </div>
@@ -878,15 +909,13 @@ const Services = () => {
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="text-center mb-10 sm:mb-12 md:mb-16">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-5 leading-tight">
-              Aman Vehicle{" "}
-              <span className="text-green-600">Inspection Packages</span>
+              {t("services.inspectionPackages.title")}{" "}
+              <span className="text-green-600">
+                {t("services.inspectionPackages.titleHighlight")}
+              </span>
             </h2>
-            <p className="text-[12px] sm:text-sm md:text-base text-gray-700 leading-relaxed max-w-4xl mx-auto">
-              We offer a range of carefully designed inspection packages to suit
-              all needs—whether for buying, selling, or checking your car's
-              condition. All inspections are performed inside our advanced
-              AI-supported facility, with a detailed report and direct
-              explanation from our experts.
+            <p className="text-[12px] sm:text-sm md:text-base text-gray-700 leading-relaxed mx-auto">
+              {t("services.inspectionPackages.description")}
             </p>
           </div>
 
@@ -906,27 +935,26 @@ const Services = () => {
                     </svg>
                   </span>
                   <h3 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900">
-                    Basic Inspection
+                    {t("services.inspectionPackages.basic.title")}
                   </h3>
                 </div>
                 <p className="text-sm sm:text-base text-gray-600 italic mb-4">
-                  Best for: Quick evaluation before selling or checking vehicle
-                  condition.
+                  {t("services.inspectionPackages.basic.bestFor")}
                 </p>
               </div>
 
               <div className="flex-1">
                 <h4 className="text-base sm:text-lg font-semibold text-gray-900 mb-3">
-                  Includes:
+                  {t("services.inspectionPackages.basic.includes")}
                 </h4>
                 <ul className="space-y-2 mb-6">
                   {[
-                    "Full computer diagnostic (visible + hidden faults)",
-                    "Electrical system check (lights, sensors, battery, alternator)",
-                    "External body inspection (no lift)",
-                    "Initial engine evaluation",
-                    "Initial gearbox evaluation",
-                    "Summary report",
+                    t("services.inspectionPackages.basic.includesList.item1"),
+                    t("services.inspectionPackages.basic.includesList.item2"),
+                    t("services.inspectionPackages.basic.includesList.item3"),
+                    t("services.inspectionPackages.basic.includesList.item4"),
+                    t("services.inspectionPackages.basic.includesList.item5"),
+                    t("services.inspectionPackages.basic.includesList.item6"),
                   ].map((item, index) => (
                     <li key={index} className="flex items-start">
                       <span className="me-2 text-green-600 flex-shrink-0 mt-1">
@@ -940,13 +968,19 @@ const Services = () => {
                 </ul>
 
                 <h4 className="text-base sm:text-lg font-semibold text-gray-900 mb-3">
-                  Deliverables:
+                  {t("services.inspectionPackages.basic.deliverables")}
                 </h4>
                 <ul className="space-y-2">
                   {[
-                    "Summary report",
-                    "Key notes",
-                    "Initial condition assessment",
+                    t(
+                      "services.inspectionPackages.basic.deliverablesList.item1"
+                    ),
+                    t(
+                      "services.inspectionPackages.basic.deliverablesList.item2"
+                    ),
+                    t(
+                      "services.inspectionPackages.basic.deliverablesList.item3"
+                    ),
                   ].map((item, index) => (
                     <li key={index} className="flex items-start">
                       <span className="me-2 text-green-600 flex-shrink-0 mt-1">
@@ -976,28 +1010,44 @@ const Services = () => {
                     </svg>
                   </span>
                   <h3 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900">
-                    Advanced Inspection
+                    {t("services.inspectionPackages.advanced.title")}
                   </h3>
                 </div>
                 <p className="text-sm sm:text-base text-gray-600 italic mb-4">
-                  Best for: Detailed inspection before buying or selling.
+                  {t("services.inspectionPackages.advanced.bestFor")}
                 </p>
               </div>
 
               <div className="flex-1">
                 <h4 className="text-base sm:text-lg font-semibold text-gray-900 mb-3">
-                  Includes:
+                  {t("services.inspectionPackages.advanced.includes")}
                 </h4>
                 <ul className="space-y-2 mb-6">
                   {[
-                    "Everything in the Basic Package",
-                    "Full exterior body inspection",
-                    "Chassis check (cuts, welding, repairs)",
-                    "Full engine inspection (compression, temperature, performance)",
-                    "Full gearbox inspection (programming, shift response, leaks)",
-                    "Suspension & brake inspection",
-                    "Tire and underbody check",
-                    "Detailed report with photos",
+                    t(
+                      "services.inspectionPackages.advanced.includesList.item1"
+                    ),
+                    t(
+                      "services.inspectionPackages.advanced.includesList.item2"
+                    ),
+                    t(
+                      "services.inspectionPackages.advanced.includesList.item3"
+                    ),
+                    t(
+                      "services.inspectionPackages.advanced.includesList.item4"
+                    ),
+                    t(
+                      "services.inspectionPackages.advanced.includesList.item5"
+                    ),
+                    t(
+                      "services.inspectionPackages.advanced.includesList.item6"
+                    ),
+                    t(
+                      "services.inspectionPackages.advanced.includesList.item7"
+                    ),
+                    t(
+                      "services.inspectionPackages.advanced.includesList.item8"
+                    ),
                   ].map((item, index) => (
                     <li key={index} className="flex items-start">
                       <span className="me-2 text-green-600 flex-shrink-0 mt-1">
@@ -1011,13 +1061,19 @@ const Services = () => {
                 </ul>
 
                 <h4 className="text-base sm:text-lg font-semibold text-gray-900 mb-3">
-                  Deliverables:
+                  {t("services.inspectionPackages.advanced.deliverables")}
                 </h4>
                 <ul className="space-y-2">
                   {[
-                    "Detailed report",
-                    "Repair recommendations",
-                    "Full condition evaluation",
+                    t(
+                      "services.inspectionPackages.advanced.deliverablesList.item1"
+                    ),
+                    t(
+                      "services.inspectionPackages.advanced.deliverablesList.item2"
+                    ),
+                    t(
+                      "services.inspectionPackages.advanced.deliverablesList.item3"
+                    ),
                   ].map((item, index) => (
                     <li key={index} className="flex items-start">
                       <span className="me-2 text-green-600 flex-shrink-0 mt-1">
@@ -1035,7 +1091,7 @@ const Services = () => {
             {/* Platinum Inspection */}
             <div className="bg-gradient-to-br from-green-50 to-white p-6 sm:p-8 rounded-xl border-2 border-green-500 shadow-xl hover:shadow-2xl hover:border-green-600 transition-all duration-300 flex flex-col transform hover:-translate-y-2 relative overflow-hidden">
               <div className="absolute top-0 right-0 bg-green-600 text-white px-4 py-1 text-xs sm:text-sm font-bold rounded-bl-lg">
-                ⚡ PREMIUM
+                {t("services.inspectionPackages.platinum.badge")}
               </div>
               <div className="mb-6 mt-4">
                 <div className="flex mb-4">
@@ -1050,31 +1106,50 @@ const Services = () => {
                     </svg>
                   </span>
                   <h3 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900">
-                    Platinum Inspection
+                    {t("services.inspectionPackages.platinum.title")}
                   </h3>
                 </div>
                 <p className="text-sm sm:text-base text-gray-600 italic mb-4">
-                  ⚡ The most complete and accurate package — ideal for serious
-                  buyers.
+                  {t("services.inspectionPackages.platinum.bestFor")}
                 </p>
               </div>
 
               <div className="flex-1">
                 <h4 className="text-base sm:text-lg font-semibold text-gray-900 mb-3">
-                  Includes:
+                  {t("services.inspectionPackages.platinum.includes")}
                 </h4>
                 <ul className="space-y-2 mb-6">
                   {[
-                    "Everything in the Advanced Package",
-                    "AI-powered inspection for all systems",
-                    "Computerized chassis & body measurement",
-                    "Advanced engine diagnostics (performance tests, live data)",
-                    "Advanced gearbox diagnostics",
-                    "Full electrical & electronic system inspection",
-                    "Precision suspension & brake analysis",
-                    "Deep interior & underbody inspection",
-                    "Full report with photos + optional video",
-                    "Expert consultation session",
+                    t(
+                      "services.inspectionPackages.platinum.includesList.item1"
+                    ),
+                    t(
+                      "services.inspectionPackages.platinum.includesList.item2"
+                    ),
+                    t(
+                      "services.inspectionPackages.platinum.includesList.item3"
+                    ),
+                    t(
+                      "services.inspectionPackages.platinum.includesList.item4"
+                    ),
+                    t(
+                      "services.inspectionPackages.platinum.includesList.item5"
+                    ),
+                    t(
+                      "services.inspectionPackages.platinum.includesList.item6"
+                    ),
+                    t(
+                      "services.inspectionPackages.platinum.includesList.item7"
+                    ),
+                    t(
+                      "services.inspectionPackages.platinum.includesList.item8"
+                    ),
+                    t(
+                      "services.inspectionPackages.platinum.includesList.item9"
+                    ),
+                    t(
+                      "services.inspectionPackages.platinum.includesList.item10"
+                    ),
                   ].map((item, index) => (
                     <li key={index} className="flex items-start">
                       <span className="me-2 text-green-600 flex-shrink-0 mt-1">
@@ -1088,14 +1163,22 @@ const Services = () => {
                 </ul>
 
                 <h4 className="text-base sm:text-lg font-semibold text-gray-900 mb-3">
-                  Deliverables:
+                  {t("services.inspectionPackages.platinum.deliverables")}
                 </h4>
                 <ul className="space-y-2">
                   {[
-                    "Complete comprehensive report",
-                    "Accurate market value assessment",
-                    "Clear buyer recommendations",
-                    "Maximum confidence before purchase",
+                    t(
+                      "services.inspectionPackages.platinum.deliverablesList.item1"
+                    ),
+                    t(
+                      "services.inspectionPackages.platinum.deliverablesList.item2"
+                    ),
+                    t(
+                      "services.inspectionPackages.platinum.deliverablesList.item3"
+                    ),
+                    t(
+                      "services.inspectionPackages.platinum.deliverablesList.item4"
+                    ),
                   ].map((item, index) => (
                     <li key={index} className="flex items-start">
                       <span className="me-2 text-green-600 flex-shrink-0 mt-1">
@@ -1118,8 +1201,11 @@ const Services = () => {
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="text-center mb-10 sm:mb-12">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 leading-tight">
-              Service Areas <span className="text-green-600">Mobile Car</span>{" "}
-              Service Coverage
+              {t("services.serviceAreas.title")}{" "}
+              <span className="text-green-600">
+                {t("services.serviceAreas.titleHighlight")}
+              </span>{" "}
+              {t("services.serviceAreas.titleEnd")}
             </h2>
           </div>
 
@@ -1127,9 +1213,7 @@ const Services = () => {
             {/* Left Section - Text */}
             <div className="order-2 lg:order-1">
               <p className="text-[12px] sm:text-sm md:text-base text-gray-700 mb-6 sm:mb-8 leading-relaxed">
-                <strong>Aman Al Nukhba</strong> is proud to serve customers
-                across Dubai with our mobile car service. Our team covers key
-                locations, ensuring timely support wherever you are:
+                <strong>{t("services.professionalService.amanalnukhba")}</strong> {t("services.serviceAreas.description")}
               </p>
 
               <ul className="space-y-3 sm:space-y-4 mb-6 sm:mb-8">
@@ -1178,14 +1262,13 @@ const Services = () => {
                     />
                   </svg>
                   <span className="uppercase tracking-wide text-center">
-                    Book Inspection Now
+                    {t("services.serviceAreas.cta")}
                   </span>
                 </Link>
               </div>
 
               <p className="text-sm sm:text-base text-gray-700">
-                If you're in one of these areas, you can count on us to arrive
-                on time & deliver professional service right at your location.
+                {t("services.serviceAreas.conclusion")}
               </p>
             </div>
 
@@ -1209,11 +1292,10 @@ const Services = () => {
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="text-center mb-10 sm:mb-12">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-5 leading-tight">
-              How Our Home Car Service in Dubai Process Works
+              {t("services.howItWorks.title")}
             </h2>
             <p className="text-[12px] sm:text-sm md:text-base text-gray-700">
-              We keep our process straightforward because we respect your time.
-              Here's how it works:
+              {t("services.howItWorks.subtitle")}
             </p>
           </div>
 
@@ -1250,20 +1332,14 @@ const Services = () => {
             {/* Text Content */}
             <div className="order-2 lg:order-1">
               <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-6 leading-tight">
-                Expert Tips & Car Care{" "}
-                <span className="text-green-600">Resources For Mobile Car</span>{" "}
-                Service In Dubai
+                {t("services.expertTips.title")}{" "}
+                <span className="text-green-600">
+                  {t("services.expertTips.titleHighlight")}
+                </span>{" "}
+                {t("services.expertTips.titleEnd")}
               </h2>
               <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed">
-                At <strong>Aman Al Nukhba</strong>, we don't just service your
-                car—we guide you on how to maintain it between visits. Regular
-                oil changes, monitoring tire pressure, and keeping an eye on
-                warning lights can extend the life of your vehicle. We also
-                publish resources to help car owners in Dubai understand
-                seasonal challenges, such as protecting engines during extreme
-                heat or maintaining battery health in humid conditions. Our goal
-                is to empower you with knowledge so that your car stays
-                dependable all year.
+                {t("services.professionalService.at")} <strong>{t("services.professionalService.amanalnukhba")}</strong>, {t("services.expertTips.description")}
               </p>
             </div>
 
@@ -1272,7 +1348,7 @@ const Services = () => {
               <div className="relative w-full h-full min-h-[250px] sm:min-h-[300px] md:min-h-[400px] rounded-lg overflow-hidden">
                 <img
                   src="/showing-customer-problem.webp"
-                  alt="Expert Tips & Car Care Resources"
+                  alt={t("services.expertTips.altImage")}
                   className="w-full h-full object-cover rounded-lg"
                   loading="lazy"
                 />
@@ -1287,12 +1363,14 @@ const Services = () => {
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="text-center mb-10 sm:mb-12">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-5 leading-tight">
-              Get <span className="text-green-600">Zero-Stress</span> Services
-              at <span className="text-green-600">Doorstep</span>
+              {t("services.zeroStress.title")}{" "}
+              <span className="text-green-600">
+                {t("services.zeroStress.titleHighlight")}
+              </span>{" "}
+              {t("services.zeroStress.titleEnd")}
             </h2>
             <p className="text-[12px] sm:text-sm md:text-base text-gray-600">
-              Our minor mobile car service packages are designed to fit your
-              budget and your schedule
+              {t("services.zeroStress.subtitle")}
             </p>
           </div>
 
@@ -1319,15 +1397,16 @@ const Services = () => {
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="text-center mb-10 sm:mb-12">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-5 leading-tight">
-              Why Choose Our Doorstep{" "}
-              <span className="text-green-600">Car Servicing in UAE</span>
+              {t("services.whyChoose.title")}{" "}
+              <span className="text-green-600">
+                {t("services.whyChoose.titleHighlight")}
+              </span>
             </h2>
             <p className="text-[12px] sm:text-sm md:text-base text-gray-700 leading-relaxed mb-12">
               <Link to="/contact" className="font-semibold hover:underline">
-                Aman Al Nukhba
+                {t("services.professionalService.amanalnukhba")}
               </Link>{" "}
-              isn't just another car service provider—we are your trusted
-              partner in vehicle care. Here is why customers rely on us:
+              {t("services.whyChoose.description")}
             </p>
           </div>
 
@@ -1337,7 +1416,7 @@ const Services = () => {
               <div className="relative w-full h-full min-h-[250px] sm:min-h-[300px] md:min-h-[400px] rounded-lg overflow-hidden">
                 <img
                   src="/Check-Your-Vehicle.webp"
-                  alt="Why Choose Our Doorstep Car Servicing"
+                  alt={t("services.whyChoose.altImage")}
                   className="w-full h-full object-cover rounded-lg"
                   loading="lazy"
                 />
@@ -1371,12 +1450,7 @@ const Services = () => {
                 ))}
               </ul>
               <p className="text-[12px] sm:text-sm md:text-base text-gray-700 leading-relaxed">
-                When you select{" "}
-                <Link to="/contact" className="font-semibold hover:underline">
-                  Aman Al Nukhba
-                </Link>
-                , you're not just booking a service—you're investing in a
-                smoother, safer driving experience.
+                {t("services.whyChoose.conclusion")} <strong>{t("services.professionalService.amanalnukhba")}</strong>, {t("services.whyChoose.conclusion2")}
               </p>
             </div>
           </div>
@@ -1388,26 +1462,22 @@ const Services = () => {
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="text-center">
             <h2 className="text-2xl sm:text-3xl md:text-4xl xl:text-5xl font-bold text-gray-900 mb-4 sm:mb-5 leading-tight">
-              Book Your Mobile Car Service Now{" "}
-              <span className="text-green-600">& Pay Later</span>
+              {t("services.bookNow.title")}{" "}
+              <span className="text-green-600">
+                {t("services.bookNow.titleHighlight")}
+              </span>
             </h2>
             <p className="text-sm sm:text-base md:text-lg text-gray-700 mb-6 sm:mb-8 font-semibold">
-              Service Your Car, Wherever You Are
+              {t("services.bookNow.subtitle")}
             </p>
-            <p className="text-sm sm:text-base md:text-lg text-gray-700 mb-6 sm:mb-8 leading-relaxed max-w-6xl mx-auto">
-              Your car deserves professional care, and you deserve peace of
-              mind. With <strong>Aman Al Nukhba</strong>, you get both—delivered
-              straight to your doorstep. We make sure every vehicle receives
-              expert attention. Book your home car service in Dubai today and
-              let <strong>Aman Al Nukhba</strong>
-              keep you moving with confidence. We also provide{" "}
-              <strong>pre-delivery inspection in dubai</strong>.
+            <p className="text-sm sm:text-base md:text-lg text-gray-700 mb-6 sm:mb-8 leading-relaxed mx-auto">
+              {t("services.bookNow.description")} {t("services.comprehensiveService.with")} <strong>{t("services.professionalService.amanalnukhba")}</strong>, {t("services.bookNow.description2")} <strong>{t("services.professionalService.amanalnukhba")}</strong> {t("services.bookNow.description3")}
             </p>
 
             {/* Pricing */}
             <div className="mb-6 sm:mb-8">
               <p className="text-sm sm:text-base text-gray-600 mb-2">
-                Starts From
+                {t("services.bookNow.startsFrom")}
               </p>
               <div className="flex items-baseline justify-center gap-2 mb-2">
                 <span className="text-lg sm:text-xl text-gray-500 line-through">
@@ -1419,7 +1489,7 @@ const Services = () => {
                 <span className="text-lg sm:text-xl text-gray-900">AED</span>
               </div>
               <p className="text-xs sm:text-sm text-gray-600">
-                per month • per year *Conditions apply
+                {t("services.bookNow.perMonth")}
               </p>
             </div>
 
@@ -1433,7 +1503,7 @@ const Services = () => {
                 className="inline-flex items-center justify-center px-6 sm:px-8 md:px-10 py-3 sm:py-4 bg-red-600 text-white text-sm sm:text-base md:text-lg font-semibold rounded-lg hover:bg-red-700 transition-colors duration-300 shadow-lg hover:shadow-xl transform hover:scale-105"
               >
                 <span className="uppercase tracking-wide">
-                  CALL US ON (06) 535 6383
+                  {t("services.bookNow.callUs")}
                 </span>
               </a>
             </div>
@@ -1445,9 +1515,9 @@ const Services = () => {
                   tabby
                 </span>
                 <span className="text-gray-700">
-                  Split your yearly contract in{" "}
+                  {t("services.bookNow.tabby")}{" "}
                   <span className="font-bold">
-                    12 interest-free EMI payments
+                    {t("services.bookNow.tabbyBold")}
                   </span>
                 </span>
               </div>
@@ -1461,6 +1531,7 @@ const Services = () => {
 
 // Countdown Timer Component
 const CountdownTimer = () => {
+  const { t } = useLanguage();
   const [timeLeft, setTimeLeft] = useState({
     days: 3,
     hours: 6,
@@ -1507,20 +1578,20 @@ const CountdownTimer = () => {
   return (
     <div className="mb-6 sm:mb-8">
       <p className="text-sm sm:text-base font-semibold text-gray-900 mb-3 sm:mb-4">
-        Intro Limited Time Offer
+        {t("services.bookNow.limitedOffer")}
       </p>
       <div className="flex items-center justify-center gap-2 sm:gap-3">
         <span className="bg-black text-white px-3 sm:px-4 py-2 rounded-lg text-sm sm:text-base font-bold">
-          {timeLeft.days} Days
+          {timeLeft.days} {t("services.bookNow.days")}
         </span>
         <span className="bg-white text-black px-3 sm:px-4 py-2 rounded-lg text-sm sm:text-base font-bold border border-gray-300">
-          {timeLeft.hours} Hrs
+          {timeLeft.hours} {t("services.bookNow.hrs")}
         </span>
         <span className="bg-white text-black px-3 sm:px-4 py-2 rounded-lg text-sm sm:text-base font-bold border border-gray-300">
-          {timeLeft.minutes} Min
+          {timeLeft.minutes} {t("services.bookNow.min")}
         </span>
         <span className="bg-white text-black px-3 sm:px-4 py-2 rounded-lg text-sm sm:text-base font-bold border border-gray-300">
-          {timeLeft.seconds} Sec
+          {timeLeft.seconds} {t("services.bookNow.sec")}
         </span>
       </div>
     </div>

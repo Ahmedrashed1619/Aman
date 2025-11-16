@@ -1,4 +1,8 @@
+import { useLanguage } from "../context/LanguageContext";
+
 const About = () => {
+  const { t } = useLanguage();
+
   return (
     <div className="min-h-screen">
       {/* Header Section */}
@@ -6,8 +10,8 @@ const About = () => {
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="text-center mb-10 sm:mb-12 md:mb-16">
             <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-4 sm:mb-6 leading-tight">
-              <span className="text-green-600">About </span>
-              <span className="text-gray-900">Us</span>
+              <span className="text-green-600">{t("about.title")} </span>
+              <span className="text-gray-900">{t("about.titleHighlight")}</span>
             </h1>
           </div>
 
@@ -29,20 +33,11 @@ const About = () => {
               {/* Text Content */}
               <div className="order-1 lg:order-2">
                 <h4 className="text-xl sm:text-2xl md:text-3xl font-bold text-green-600 mb-4 sm:mb-6">
-                  Who We Are
+                  {t("about.whoWeAre.title")}
                 </h4>
                 <div className="space-y-4 sm:space-y-5 text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed">
-                  <p>
-                    <strong>Aman Al Nukhba</strong> is an advanced vehicle
-                    inspection center located in Sharjah, specializing in
-                    high-accuracy automotive diagnostics using the latest
-                    technologies and AI-powered systems.
-                  </p>
-                  <p>
-                    We provide transparent, precise reports that help
-                    individuals, traders, and companies make confident decisions
-                    before buying or selling any vehicle.
-                  </p>
+                  <p><strong>{t("services.professionalService.amanalnukhba")}</strong> {t("about.whoWeAre.description1")}</p>
+                  <p>{t("about.whoWeAre.description2")}</p>
                 </div>
               </div>
             </div>
@@ -55,11 +50,10 @@ const About = () => {
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="text-center">
             <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold text-green-600 mb-4 sm:mb-6">
-              Our Vision
+              {t("about.vision.title")}
             </h3>
             <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed mx-auto max-w-4xl">
-              To be the most trusted and technologically advanced vehicle
-              inspection center in the UAE.
+              {t("about.vision.description")}
             </p>
           </div>
         </div>
@@ -72,12 +66,10 @@ const About = () => {
             {/* Text Content */}
             <div className="order-2 lg:order-1">
               <h4 className="text-xl sm:text-2xl md:text-3xl font-bold text-green-600 mb-4 sm:mb-6">
-                Our Mission
+                {t("about.mission.title")}
               </h4>
               <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed">
-                To deliver accurate, comprehensive inspection services for all
-                types of vehicles, with clear explanations that help every
-                client understand their car's condition thoroughly.
+                {t("about.mission.description")}
               </p>
             </div>
 
@@ -101,13 +93,13 @@ const About = () => {
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="text-center mb-8 sm:mb-10 md:mb-12 lg:mb-16">
             <h3 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-green-600 mb-3 sm:mb-4 md:mb-5 lg:mb-6 leading-tight">
-              Our Values
+              {t("about.values.title")}
             </h3>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4 md:gap-6">
             {[
               {
-                name: "Integrity",
+                name: t("about.values.value1"),
                 icon: (
                   <svg
                     className="w-5 h-5 sm:w-6 sm:h-6 md:w-7 md:h-7 lg:w-8 lg:h-8 text-white"
@@ -119,7 +111,7 @@ const About = () => {
                 ),
               },
               {
-                name: "Transparency",
+                name: t("about.values.value2"),
                 icon: (
                   <svg
                     className="w-5 h-5 sm:w-6 sm:h-6 md:w-7 md:h-7 lg:w-8 lg:h-8 text-white"
@@ -131,7 +123,7 @@ const About = () => {
                 ),
               },
               {
-                name: "Accuracy",
+                name: t("about.values.value3"),
                 icon: (
                   <svg
                     className="w-5 h-5 sm:w-6 sm:h-6 md:w-7 md:h-7 lg:w-8 lg:h-8 text-white"
@@ -143,7 +135,7 @@ const About = () => {
                 ),
               },
               {
-                name: "Speed & Efficiency",
+                name: t("about.values.value4"),
                 icon: (
                   <svg
                     className="w-5 h-5 sm:w-6 sm:h-6 md:w-7 md:h-7 lg:w-8 lg:h-8 text-white"
@@ -155,7 +147,7 @@ const About = () => {
                 ),
               },
               {
-                name: "High Quality",
+                name: t("about.values.value5"),
                 icon: (
                   <svg
                     className="w-5 h-5 sm:w-6 sm:h-6 md:w-7 md:h-7 lg:w-8 lg:h-8 text-white"
