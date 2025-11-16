@@ -308,7 +308,7 @@ const Services = () => {
 
   // const faqs = [
   //   {
-  //     question: "How much does mobile car service in Dubai cost?",
+  //     question: "How much does mobile car service in Sharjah cost?",
   //     answer:
   //       "Our prices depend on the service package and car type, but we keep costs transparent and competitive. You'll know the full price before we begin.",
   //   },
@@ -321,11 +321,11 @@ const Services = () => {
   //     question:
   //       "How quickly can you reach my location for doorstep car service UAE?",
   //     answer:
-  //       "We aim to reach most locations in Dubai the same day or at your chosen time slot for maximum convenience.",
+  //       "We aim to reach most locations in Sharjah the same day or at your chosen time slot for maximum convenience.",
   //   },
   //   {
   //     question:
-  //       "Do you provide car servicing at home Dubai for all car brands?",
+  //       "Do you provide car servicing at home Sharjah for all car brands?",
   //     answer:
   //       "Yes, we service all major car brands, from daily-use vehicles to luxury models.",
   //   },
@@ -421,7 +421,8 @@ const Services = () => {
               </div>
 
               <p className="text-sm sm:text-base text-gray-700">
-                {t("services.hero.phone")} <strong dir="ltr">{t("common.phone")}</strong>
+                {t("services.hero.phone")}{" "}
+                <strong dir="ltr">{t("common.phone")}</strong>
               </p>
             </div>
 
@@ -456,7 +457,9 @@ const Services = () => {
               </span>
             </h2>
             <p className="text-[12px] sm:text-sm md:text-base text-gray-700 leading-relaxed">
-              {t("services.professionalService.at")} <strong>{t("services.professionalService.amanalnukhba")}</strong> {t("services.professionalService.description")}
+              {t("services.professionalService.at")}{" "}
+              <strong>{t("services.professionalService.amanalnukhba")}</strong>{" "}
+              {t("services.professionalService.description")}
             </p>
           </div>
         </div>
@@ -504,7 +507,7 @@ const Services = () => {
         </div>
       </section>
 
-      {/* Comprehensive Home Car Service in Dubai */}
+      {/* Comprehensive Home Car Service in Sharjah */}
       <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 md:gap-12">
@@ -518,7 +521,16 @@ const Services = () => {
                 {t("services.comprehensiveService.titleEnd")}
               </h1>
               <p className="text-[12px] sm:text-sm md:text-base text-gray-700 leading-relaxed mb-6 sm:mb-8">
-                {t("services.professionalService.at")} <strong>{t("services.professionalService.amanalnukhba")}</strong>, {t("services.comprehensiveService.description")}, {t("services.comprehensiveService.with")} <strong>{t("services.professionalService.amanalnukhba")}</strong> {t("services.comprehensiveService.description2")}
+                {t("services.professionalService.at")}{" "}
+                <strong>
+                  {t("services.professionalService.amanalnukhba")}
+                </strong>
+                , {t("services.comprehensiveService.description")},{" "}
+                {t("services.comprehensiveService.with")}{" "}
+                <strong>
+                  {t("services.professionalService.amanalnukhba")}
+                </strong>{" "}
+                {t("services.comprehensiveService.description2")}
               </p>
               <Link
                 to="/contact"
@@ -557,7 +569,10 @@ const Services = () => {
               {t("services.minorPackages.titleEnd")}
             </h2>
             <p className="text-[12px] sm:text-sm md:text-base text-gray-600">
-              {t("services.minorPackages.subtitle")} {t("services.professionalService.at")} <strong>{t("services.professionalService.amanalnukhba")}</strong>, {t("services.minorPackages.subtitle2")}
+              {t("services.minorPackages.subtitle")}{" "}
+              {t("services.professionalService.at")}{" "}
+              <strong>{t("services.professionalService.amanalnukhba")}</strong>,{" "}
+              {t("services.minorPackages.subtitle2")}
             </p>
           </div>
 
@@ -1213,7 +1228,10 @@ const Services = () => {
             {/* Left Section - Text */}
             <div className="order-2 lg:order-1">
               <p className="text-[12px] sm:text-sm md:text-base text-gray-700 mb-6 sm:mb-8 leading-relaxed">
-                <strong>{t("services.professionalService.amanalnukhba")}</strong> {t("services.serviceAreas.description")}
+                <strong>
+                  {t("services.professionalService.amanalnukhba")}
+                </strong>{" "}
+                {t("services.serviceAreas.description")}
               </p>
 
               <ul className="space-y-3 sm:space-y-4 mb-6 sm:mb-8">
@@ -1287,7 +1305,7 @@ const Services = () => {
         </div>
       </section>
 
-      {/* How Our Home Car Service in Dubai Process Works */}
+      {/* How Our Home Car Service in Sharjah Process Works */}
       <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="text-center mb-10 sm:mb-12">
@@ -1339,7 +1357,11 @@ const Services = () => {
                 {t("services.expertTips.titleEnd")}
               </h2>
               <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed">
-                {t("services.professionalService.at")} <strong>{t("services.professionalService.amanalnukhba")}</strong>, {t("services.expertTips.description")}
+                {t("services.professionalService.at")}{" "}
+                <strong>
+                  {t("services.professionalService.amanalnukhba")}
+                </strong>
+                , {t("services.expertTips.description")}
               </p>
             </div>
 
@@ -1450,7 +1472,11 @@ const Services = () => {
                 ))}
               </ul>
               <p className="text-[12px] sm:text-sm md:text-base text-gray-700 leading-relaxed">
-                {t("services.whyChoose.conclusion")} <strong>{t("services.professionalService.amanalnukhba")}</strong>, {t("services.whyChoose.conclusion2")}
+                {t("services.whyChoose.conclusion")}{" "}
+                <strong>
+                  {t("services.professionalService.amanalnukhba")}
+                </strong>
+                , {t("services.whyChoose.conclusion2")}
               </p>
             </div>
           </div>
@@ -1471,7 +1497,12 @@ const Services = () => {
               {t("services.bookNow.subtitle")}
             </p>
             <p className="text-sm sm:text-base md:text-lg text-gray-700 mb-6 sm:mb-8 leading-relaxed mx-auto">
-              {t("services.bookNow.description")} {t("services.comprehensiveService.with")} <strong>{t("services.professionalService.amanalnukhba")}</strong>, {t("services.bookNow.description2")} <strong>{t("services.professionalService.amanalnukhba")}</strong> {t("services.bookNow.description3")}
+              {t("services.bookNow.description")}{" "}
+              {t("services.comprehensiveService.with")}{" "}
+              <strong>{t("services.professionalService.amanalnukhba")}</strong>,{" "}
+              {t("services.bookNow.description2")}{" "}
+              <strong>{t("services.professionalService.amanalnukhba")}</strong>{" "}
+              {t("services.bookNow.description3")}
             </p>
 
             {/* Pricing */}
