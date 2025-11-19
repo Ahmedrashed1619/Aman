@@ -146,20 +146,20 @@ const Footer = () => {
               <div className="flex items-start gap-2 sm:gap-3">
                 <span className="text-lg sm:text-xl flex-shrink-0">📧</span>
                 <a
-                  href="mailto:Amanalnukhba@gmail.com"
+                  href="mailto:Info@amanalnukhba.com"
                   className="text-sm sm:text-base text-gray-300 hover:text-green-600 transition-colors duration-200 break-all"
                 >
-                  Amanalnukhba@gmail.com
+                  {t("common.email")}
                 </a>
               </div>
               <div className="flex items-center gap-2 sm:gap-3">
                 <span className="text-lg sm:text-xl flex-shrink-0">📞</span>
                 <a
-                  href="tel:+97165356383"
+                  href="tel:+971065356383"
                   className="text-sm sm:text-base text-gray-300 hover:text-green-600 transition-colors duration-200"
                   dir="ltr"
                 >
-                  (06) 535 6383
+                  {t("common.phone")}
                 </a>
               </div>
               <div className="flex items-center gap-2 sm:gap-3">
@@ -169,7 +169,7 @@ const Footer = () => {
                   className="text-sm sm:text-base text-gray-300 hover:text-green-600 transition-colors duration-200"
                   dir="ltr"
                 >
-                  (55) 500 0315
+                  {t("common.phone2")}
                 </a>
               </div>
               <div className="flex items-start gap-2 sm:gap-3">
@@ -187,10 +187,11 @@ const Footer = () => {
         <div className="border-t border-gray-800 mt-8 sm:mt-10 pt-6 sm:pt-8">
           <div className="flex flex-col sm:flex-row justify-between items-center gap-4">
             <p className="text-xs sm:text-sm text-gray-400 text-center sm:text-start">
-              {t("footer.copyright")}{" "}
-              {new Date().getFullYear()}{" "}
-              <strong className="text-green-600">{t("services.professionalService.amanalnukhba")}</strong>.{" "}
-              {t("footer.rightsReserved")}
+              {t("footer.copyright")} {new Date().getFullYear()}{" "}
+              <strong className="text-green-600">
+                {t("services.professionalService.amanalnukhba")}
+              </strong>
+              . {t("footer.rightsReserved")}
             </p>
             <div className="flex gap-4 sm:gap-6">
               <Link

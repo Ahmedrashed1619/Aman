@@ -6,25 +6,27 @@
     "contact": "Contact Us"
   },
   "common": {
-    "phone": "(06) 535 6383",
-    "email": "Amanalnukhba@gmail.com",
+    "phone": "06 535 6383",
+    "phone2": "055 500 0315",
+    "email": "Info@amanalnukhba.com",
     "address": "Sharjah - Al Ruqa Al Hamra - Al Weam Center - Opposite Souq Al Haraj - Showroom No. 8",
     "bookNow": "Book Now",
     "checkPlans": "Check Our Inspection Plans",
     "contactUs": "Contact Us",
-    "learnMore": "Learn More"
+    "learnMore": "Learn More",
+    "aed": "AED"
   },
   "home": {
     "hero": {
-      "title": "Get Any Car",
-      "titleHighlight": "Inspected Without",
-      "titleEnd": "Leaving Home",
-      "subtitle": "Buying a Used/New Car in the UAE?",
-      "description": "Buy it risk-free with our expert Pre-Purchase Inspection (PPI) service at your Doorstep.",
+      "title": "You can bring your car",
+      "titleHighlight": "to the center",
+      "titleEnd": "for a comprehensive inspection",
+      "subtitle": "We provide a comprehensive inspection that includes",
+      "description": "the structure, chassis, engine, gearbox, electrical systems, and computer, with a detailed explanation of all inspection points before buying or selling.",
       "features": {
         "feature1": "200-Point Pre-Purchase Inspection",
-        "feature2": "Doorstep Inspection at Seller's Location",
-        "feature3": "Dedicated Manager for Every Inspection",
+        "feature2": "Comprehensive inspection using the latest devices",
+        "feature3": "Specialized technician for each inspection",
         "feature4": "AI-powered report conversation feature"
       },
       "cta": "Check Our Inspection Plans"
@@ -144,8 +146,8 @@
     },
     "whatIsPPI": {
       "title": "What is a Pre-Purchase",
-      "titleHighlight": "Car Inspection in Dubai?",
-      "description": "A Pre Purchase Car Inspection in Sharjah is a thorough assessment of a used car's condition before finalizing the purchase. Our certified inspectors examine various aspects of the vehicle, including:",
+      "titleHighlight": "Car Inspection (PPI)?",
+      "description": "A Pre Purchase Car Inspection (PPI) is a thorough assessment of a used car's condition before finalizing the purchase. Our certified inspectors examine various aspects of the vehicle, including:",
       "items": {
         "item1": "Engine performance and transmission",
         "item2": "Brakes and suspension",
@@ -220,7 +222,7 @@
     },
     "howItWorks": {
       "title": "How Does a Pre-Purchase",
-      "titleHighlight": "Car Inspection Work?",
+      "titleHighlight": "Car Inspection (PPI) Work?",
       "step1": {
         "title": "Schedule an Appointment",
         "text": "Book online or call us to schedule an inspection."
@@ -298,7 +300,7 @@
     "address": "Address",
     "workingHours": {
       "title": "Working Hours",
-      "weekdays": "Sunday - Thursday:",
+      "weekdays": "Saturday - Thursday:",
       "weekdaysTime": "9:00 AM - 9:00 PM",
       "friday": "Friday:",
       "fridayTime": "4:00 PM - 9:00 PM"
@@ -509,7 +511,7 @@
       "title": "Service Areas",
       "titleHighlight": "Mobile Car",
       "titleEnd": "Service Coverage",
-      "description": "is proud to serve customers across Sharjah with our mobile car service. Our team covers key locations, ensuring timely support wherever you are:",
+      "description": "is proud to serve customers in all of UAE with our mobile car service. Our team covers key locations, ensuring timely support wherever you are:",
       "areas": {
         "area1": "Sharjah Marina",
         "area2": "Downtown Dubai",
@@ -519,7 +521,7 @@
         "area6": "Deira"
       },
       "cta": "Book Inspection Now",
-      "conclusion": "If you're in one of these areas, you can count on us to arrive on time & deliver professional service right at your location."
+      "conclusion": "If you're in any of these areas, you can count on us to arrive on time & deliver professional service right at your location."
     },
     "howItWorks": {
       "title": "How Our Home Car Service in Sharjah Process Works",
@@ -617,7 +619,7 @@
       "hrs": "Hrs",
       "min": "Min",
       "sec": "Sec",
-      "callUs": "CALL US ON (06) 535 6383",
+      "callUs": "CALL US ON",
       "tabby": "Split your yearly contract in",
       "tabbyBold": "12 interest-free EMI payments"
     }

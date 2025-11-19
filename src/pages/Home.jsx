@@ -903,7 +903,7 @@ const Home = () => {
       </section>
 
       {/* Areas We Serve Section */}
-      <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
+      {/* <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="mb-8 sm:mb-10 md:mb-12 text-center">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-5 leading-tight">
@@ -918,7 +918,7 @@ const Home = () => {
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 sm:gap-10 md:gap-12 items-center">
-            {/* Image */}
+
             <div className="order-2 lg:order-1">
               <div className="relative w-full h-full min-h-[250px] sm:min-h-[300px] md:min-h-[400px] rounded-lg overflow-hidden">
                 <img
@@ -930,7 +930,6 @@ const Home = () => {
               </div>
             </div>
 
-            {/* List */}
             <div className="order-1 lg:order-2">
               <ul className="space-y-4 sm:space-y-5 mb-6 sm:mb-8">
                 {[
@@ -963,7 +962,7 @@ const Home = () => {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Book Your Pre-Purchase Car Inspection Today Section */}
       <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">

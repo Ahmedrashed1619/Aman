@@ -94,10 +94,10 @@ const Terms = () => {
                     />
                   </svg>
                   <a
-                    href="mailto:Amanalnukhba@gmail.com"
+                    href="mailto:Info@amanalnukhba.com"
                     className="text-sm sm:text-base md:text-lg text-green-600 hover:text-green-700 font-medium transition-colors duration-300"
                   >
-                    Amanalnukhba@gmail.com
+                    {t("common.email")}
                   </a>
                 </li>
                 <li className="flex items-center">
@@ -115,10 +115,11 @@ const Terms = () => {
                     />
                   </svg>
                   <a
-                    href="tel:+97165356383"
+                    href="tel:+971555000315"
                     className="text-sm sm:text-base md:text-lg text-green-600 hover:text-green-700 font-medium transition-colors duration-300"
+                    dir="ltr"
                   >
-                    (06) 535 6383
+                    {t("common.phone2")}
                   </a>
                 </li>
               </ul>

@@ -129,7 +129,7 @@ const Contact = () => {
                         {t("contact.phone")}
                       </h3>
                       <a
-                        href="tel:+97165356383"
+                        href="tel:+971065356383"
                         className="mb-2 block text-sm sm:text-base text-gray-600 hover:text-green-600 transition-colors duration-300"
                       >
                         {t("common.phone")}

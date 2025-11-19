@@ -1226,42 +1226,48 @@ const Services = () => {
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 md:gap-12">
             {/* Left Section - Text */}
-            <div className="order-2 lg:order-1">
-              <p className="text-[12px] sm:text-sm md:text-base text-gray-700 mb-6 sm:mb-8 leading-relaxed">
-                <strong>
-                  {t("services.professionalService.amanalnukhba")}
-                </strong>{" "}
-                {t("services.serviceAreas.description")}
-              </p>
+            <div className="order-2 lg:order-1 flex flex-col justify-between">
+              <div>
+                <p className="text-[12px] sm:text-sm md:text-base text-gray-700 mb-6 sm:mb-8 leading-relaxed">
+                  <strong>
+                    {t("services.professionalService.amanalnukhba")}
+                  </strong>{" "}
+                  {t("services.serviceAreas.description")}
+                </p>
 
-              <ul className="space-y-3 sm:space-y-4 mb-6 sm:mb-8">
-                {serviceAreas.map((area, index) => (
-                  <li key={index} className="flex items-start">
-                    <span className="flex-shrink-0 me-2 sm:me-3 mt-0.5 sm:mt-1">
-                      <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        className="w-5 h-5 sm:w-6 sm:h-6 text-green-600"
-                        viewBox="0 0 475 475"
-                      >
-                        <title>check-svg</title>
-                        <path
-                          className="fill-current"
-                          d="M396.3 257.1q-1.7-0.9-3.4-0.9-3.8 0-6.6 2.9l-18.3 18.3q-2.6 2.5-2.6 6.2v72.6q0.1 18.8-13.4 32.2-13.4 13.4-32.2 13.4h-237.6q-18.8 0-32.2-13.4-13.5-13.4-13.5-32.2v-237.6q0-18.8 13.5-32.2 13.4-13.5 32.2-13.5h237.6q6.3 0 12.8 1.8 1.7 0.5 2.6 0.5 3.7 0 6.5-2.8l14-14q3.5-3.4 2.6-8.3-0.9-4.6-5.1-6.6-15.4-7.1-33.4-7.1h-237.6q-33.9 0-58.1 24.1-24.1 24.2-24.1 58.1v237.6q0 33.9 24.1 58.1 24.2 24.1 58.1 24.1h237.6q33.9 0 58.1-24.1 24.1-24.2 24.1-58.1v-90.8q0-6-5.7-8.3z"
-                        />
-                        <path
-                          className="fill-current text-green-600"
-                          d="M467.9 93.2l-31.4-31.4q-6.8-6.8-16.2-6.8-9.5 0-16.3 6.8l-184.7 184.7-75.1-75.1q-6.9-6.8-16.3-6.8-9.4 0-16.3 6.8l-31.4 31.4q-6.8 6.9-6.8 16.3 0 9.4 6.8 16.3l122.8 122.8q6.8 6.8 16.3 6.8 9.4 0 16.2-6.8l232.4-232.4q6.9-6.9 6.9-16.3 0-9.4-6.9-16.3z"
-                        />
-                      </svg>
-                    </span>
-                    <span className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed">
-                      {area}
-                    </span>
-                  </li>
-                ))}
-              </ul>
+                {/* <ul className="space-y-3 sm:space-y-4 mb-6 sm:mb-8">
+                  {serviceAreas.map((area, index) => (
+                    <li key={index} className="flex items-start">
+                      <span className="flex-shrink-0 me-2 sm:me-3 mt-0.5 sm:mt-1">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          className="w-5 h-5 sm:w-6 sm:h-6 text-green-600"
+                          viewBox="0 0 475 475"
+                        >
+                          <title>check-svg</title>
+                          <path
+                            className="fill-current"
+                            d="M396.3 257.1q-1.7-0.9-3.4-0.9-3.8 0-6.6 2.9l-18.3 18.3q-2.6 2.5-2.6 6.2v72.6q0.1 18.8-13.4 32.2-13.4 13.4-32.2 13.4h-237.6q-18.8 0-32.2-13.4-13.5-13.4-13.5-32.2v-237.6q0-18.8 13.5-32.2 13.4-13.5 32.2-13.5h237.6q6.3 0 12.8 1.8 1.7 0.5 2.6 0.5 3.7 0 6.5-2.8l14-14q3.5-3.4 2.6-8.3-0.9-4.6-5.1-6.6-15.4-7.1-33.4-7.1h-237.6q-33.9 0-58.1 24.1-24.1 24.2-24.1 58.1v237.6q0 33.9 24.1 58.1 24.2 24.1 58.1 24.1h237.6q33.9 0 58.1-24.1 24.1-24.2 24.1-58.1v-90.8q0-6-5.7-8.3z"
+                          />
+                          <path
+                            className="fill-current text-green-600"
+                            d="M467.9 93.2l-31.4-31.4q-6.8-6.8-16.2-6.8-9.5 0-16.3 6.8l-184.7 184.7-75.1-75.1q-6.9-6.8-16.3-6.8-9.4 0-16.3 6.8l-31.4 31.4q-6.8 6.9-6.8 16.3 0 9.4 6.8 16.3l122.8 122.8q6.8 6.8 16.3 6.8 9.4 0 16.2-6.8l232.4-232.4q6.9-6.9 6.9-16.3 0-9.4-6.9-16.3z"
+                          />
+                        </svg>
+                      </span>
+                      <span className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed">
+                        {area}
+                      </span>
+                    </li>
+                  ))}
+                </ul> */}
 
-              <div className="mb-4 sm:mb-6">
+                <p className="text-sm sm:text-base text-gray-700 mb-6 sm:mb-8">
+                  {t("services.serviceAreas.conclusion")}
+                </p>
+              </div>
+
+              <div>
                 <Link
                   to="/contact"
                   className="inline-flex items-center justify-center px-4 sm:px-5 md:px-6 py-3 sm:py-4 bg-gray-900 text-white text-xs sm:text-sm md:text-base font-semibold rounded-lg hover:bg-gray-800 transition-colors duration-300 shadow-lg hover:shadow-xl transform hover:scale-105 w-full sm:w-auto"
@@ -1284,10 +1290,6 @@ const Services = () => {
                   </span>
                 </Link>
               </div>
-
-              <p className="text-sm sm:text-base text-gray-700">
-                {t("services.serviceAreas.conclusion")}
-              </p>
             </div>
 
             {/* Right Section - Image */}
@@ -1489,9 +1491,9 @@ const Services = () => {
           <div className="text-center">
             <h2 className="text-2xl sm:text-3xl md:text-4xl xl:text-5xl font-bold text-gray-900 mb-4 sm:mb-5 leading-tight">
               {t("services.bookNow.title")}{" "}
-              <span className="text-green-600">
+              {/* <span className="text-green-600">
                 {t("services.bookNow.titleHighlight")}
-              </span>
+              </span> */}
             </h2>
             <p className="text-sm sm:text-base md:text-lg text-gray-700 mb-6 sm:mb-8 font-semibold">
               {t("services.bookNow.subtitle")}
@@ -1512,12 +1514,12 @@ const Services = () => {
               </p>
               <div className="flex items-baseline justify-center gap-2 mb-2">
                 <span className="text-lg sm:text-xl text-gray-500 line-through">
-                  AED 299
+                  500 {t("common.aed")}
                 </span>
                 <span className="text-4xl sm:text-5xl md:text-6xl font-bold text-green-600">
-                  149
+                  350
                 </span>
-                <span className="text-lg sm:text-xl text-gray-900">AED</span>
+                <span className="text-lg sm:text-xl text-gray-900">{t("common.aed")}</span>
               </div>
               <p className="text-xs sm:text-sm text-gray-600">
                 {t("services.bookNow.perMonth")}
@@ -1530,17 +1532,17 @@ const Services = () => {
             {/* CTA Button */}
             <div className="mb-6 sm:mb-8">
               <a
-                href="tel:+97165356383"
+                href="tel:+971555000315"
                 className="inline-flex items-center justify-center px-6 sm:px-8 md:px-10 py-3 sm:py-4 bg-red-600 text-white text-sm sm:text-base md:text-lg font-semibold rounded-lg hover:bg-red-700 transition-colors duration-300 shadow-lg hover:shadow-xl transform hover:scale-105"
               >
                 <span className="uppercase tracking-wide">
-                  {t("services.bookNow.callUs")}
+                  {t("services.bookNow.callUs")} <span dir="ltr">{t("common.phone2")}</span>
                 </span>
               </a>
             </div>
 
             {/* Tabby Payment */}
-            <div className="flex justify-center items-center mb-6 sm:mb-8">
+            {/* <div className="flex justify-center items-center mb-6 sm:mb-8">
               <div className="flex items-center gap-1 sm:gap-2 text-sm sm:text-base">
                 <span className="bg-green-600 text-white font-bold p-2 sm:p-3 rounded-lg">
                   tabby
@@ -1552,7 +1554,7 @@ const Services = () => {
                   </span>
                 </span>
               </div>
-            </div>
+            </div> */}
           </div>
         </div>
       </section>

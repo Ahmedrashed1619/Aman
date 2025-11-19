@@ -22,9 +22,10 @@ const About = () => {
               <div className="order-2 lg:order-1">
                 <div className="relative w-full h-full min-h-[250px] sm:min-h-[300px] md:min-h-[400px] rounded-lg overflow-hidden">
                   <img
-                    src="/about.webp"
+                    // src="/about.webp"
+                    src="/image12.jpeg"
                     alt="About Aman - Vehicle Inspection Center"
-                    className="w-full h-full min-h-[250px] sm:min-h-[300px] md:min-h-[400px] object-cover rounded-lg"
+                    className="w-full h-full min-h-[250px] sm:min-h-[300px] md:min-h-[400px] max-h-[500px] object-cover rounded-lg"
                     loading="lazy"
                   />
                 </div>
