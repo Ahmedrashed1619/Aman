@@ -49,14 +49,14 @@ const Services = () => {
     },
   ];
 
-  const serviceAreas = [
-    t("services.serviceAreas.areas.area1"),
-    t("services.serviceAreas.areas.area2"),
-    t("services.serviceAreas.areas.area3"),
-    t("services.serviceAreas.areas.area4"),
-    t("services.serviceAreas.areas.area5"),
-    t("services.serviceAreas.areas.area6"),
-  ];
+  // const serviceAreas = [
+  //   t("services.serviceAreas.areas.area1"),
+  //   t("services.serviceAreas.areas.area2"),
+  //   t("services.serviceAreas.areas.area3"),
+  //   t("services.serviceAreas.areas.area4"),
+  //   t("services.serviceAreas.areas.area5"),
+  //   t("services.serviceAreas.areas.area6"),
+  // ];
 
   const processSteps = [
     {
@@ -431,9 +431,10 @@ const Services = () => {
               <figure className="relative w-full">
                 <div className="relative w-full h-full min-h-[250px] sm:min-h-[300px] md:min-h-[400px] xl:min-h-[450px] rounded-lg overflow-hidden">
                   <img
-                    src="/aman.webp"
+                    // src="/aman.webp"
+                    src="/image4.jpeg"
                     alt={t("services.hero.altImage")}
-                    className="w-full h-full object-cover rounded-lg"
+                    className="w-full h-full min-h-[250px] sm:min-h-[300px] md:min-h-[400px] max-h-[450px] object-cover rounded-lg"
                     loading="lazy"
                   />
                 </div>
@@ -546,9 +547,10 @@ const Services = () => {
             <div className="order-1 lg:order-2">
               <div className="relative w-full h-full min-h-[250px] sm:min-h-[300px] md:min-h-[400px] rounded-lg overflow-hidden">
                 <img
-                  src="/portrait.webp"
+                  // src="/portrait.webp"
+                  src="/image6.jpeg"
                   alt="Mobile Car Service"
-                  className="w-full h-full max-h-[350px] sm:max-h-[400px] md:max-h-[500px] object-cover rounded-lg"
+                  className="w-full h-full min-h-[250px] sm:min-h-[300px] md:min-h-[400px] max-h-[500px] object-cover rounded-lg"
                   loading="lazy"
                 />
               </div>
@@ -1296,9 +1298,10 @@ const Services = () => {
             <div className="order-1 lg:order-2">
               <div className="relative w-full h-full min-h-[250px] sm:min-h-[300px] md:min-h-[400px] rounded-lg overflow-hidden">
                 <img
-                  src="/new-car.webp"
+                  // src="/new-car.webp"
+                  src="/image8.jpeg"
                   alt="Mobile Car Service"
-                  className="w-full h-full object-cover rounded-lg"
+                  className="w-full h-full min-h-[250px] sm:min-h-[300px] md:min-h-[400px] max-h-[450px] object-cover rounded-lg"
                   loading="lazy"
                 />
               </div>
@@ -1371,7 +1374,8 @@ const Services = () => {
             <div className="order-1 lg:order-2">
               <div className="relative w-full h-full min-h-[250px] sm:min-h-[300px] md:min-h-[400px] rounded-lg overflow-hidden">
                 <img
-                  src="/showing-customer-problem.webp"
+                  // src="/showing-customer-problem.webp"
+                  src="/image5.jpeg"
                   alt={t("services.expertTips.altImage")}
                   className="w-full h-full object-cover rounded-lg"
                   loading="lazy"
@@ -1439,7 +1443,8 @@ const Services = () => {
             <div className="order-2 lg:order-1">
               <div className="relative w-full h-full min-h-[250px] sm:min-h-[300px] md:min-h-[400px] rounded-lg overflow-hidden">
                 <img
-                  src="/Check-Your-Vehicle.webp"
+                  // src="/Check-Your-Vehicle.webp"
+                  src="/image1.jpeg"
                   alt={t("services.whyChoose.altImage")}
                   className="w-full h-full object-cover rounded-lg"
                   loading="lazy"

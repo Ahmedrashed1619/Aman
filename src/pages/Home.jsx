@@ -403,9 +403,10 @@ const Home = () => {
             <div className="order-2 lg:order-1">
               <div className="relative w-full h-full min-h-[250px] sm:min-h-[300px] md:min-h-[450px] rounded-lg overflow-hidden">
                 <img
-                  src="/imgi2.webp"
+                  // src="/imgi2.webp"
+                  src="/image7.jpeg"
                   alt="Car inspection service"
-                  className="w-full h-full min-h-[250px] sm:min-h-[300px] md:min-h-[450px] object-cover rounded-lg"
+                  className="w-full h-full min-h-[250px] sm:min-h-[300px] md:min-h-[400px] max-h-[500px] object-cover rounded-lg"
                   loading="lazy"
                 />
               </div>
@@ -663,9 +664,10 @@ const Home = () => {
             <div className="order-2 lg:order-1">
               <div className="relative w-full h-full rounded-lg overflow-hidden">
                 <img
-                  src="/imgi1.webp"
+                  // src="/imgi1.webp"
+                  src="/image10.jpeg"
                   alt="Car inspection service"
-                  className="w-full h-full object-cover rounded-lg"
+                  className="w-full h-full min-h-[250px] sm:min-h-[300px] md:min-h-[400px] max-h-[500px] object-cover rounded-lg"
                   loading="lazy"
                 />
               </div>
@@ -891,9 +893,10 @@ const Home = () => {
             <div className="order-1 lg:order-2">
               <div className="relative w-full h-full rounded-lg overflow-hidden">
                 <img
-                  src="/imgi2.webp"
+                  // src="/imgi2.webp"
+                  src="/image11.jpeg"
                   alt="Car inspection service"
-                  className="w-full h-full object-cover rounded-lg"
+                  className="w-full h-full min-h-[250px] sm:min-h-[300px] md:min-h-[400px] max-h-[450px] object-cover rounded-lg"
                   loading="lazy"
                 />
               </div>

@@ -161,8 +161,8 @@
     "mobileInspection": {
       "title": "Mobile Car",
       "titleHighlight": "Inspection Service",
-      "titleEnd": "in Dubai",
-      "description": "Our mobile car inspection service brings professional vehicle assessment directly to your location in Dubai. Whether you're at home, work, or the seller's location, our certified inspectors will arrive fully equipped to conduct a comprehensive inspection.",
+      "titleEnd": "in UAE",
+      "description": "Our mobile car inspection service brings professional vehicle assessment directly to your location in UAE. Whether you're at home, work, or the seller's location, our certified inspectors will arrive fully equipped to conduct a comprehensive inspection.",
       "features": {
         "feature1": {
           "title": "Convenient",
@@ -194,7 +194,7 @@
     "benefits": {
       "title": "Benefits of Mobile",
       "titleHighlight": "Car Inspections",
-      "titleEnd": "in Dubai",
+      "titleEnd": "in UAE",
       "card1": {
         "title": "Saves Time & Effort",
         "description": "There is no need to visit a workshop; we inspect the vehicle at your location."
@@ -242,11 +242,11 @@
     },
     "areasWeServe": {
       "title": "Areas We Serve",
-      "titleHighlight": "in Dubai",
-      "description": "We offer vehicle inspection services across Dubai, including",
+      "titleHighlight": "in UAE",
+      "description": "We offer vehicle inspection services across UAE, including",
       "areas": {
         "area1": "Sharjah Marina",
-        "area2": "Downtown Dubai",
+        "area2": "Downtown UAE",
         "area3": "Jumeirah",
         "area4": "Business Bay",
         "area5": "Al Barsha",
@@ -259,7 +259,7 @@
       "title": "Book Your Pre-Purchase",
       "titleHighlight": "Car Inspection",
       "titleEnd": "Today!",
-      "description": "Don't take risks when buying a used car in Dubai. Let",
+      "description": "Don't take risks when buying a used car in UAE. Let",
       "description2": "provide a comprehensive vehicle inspection to ensure you make a wise investment. Book your inspection today!",
       "cta": "Book now"
     }
@@ -352,7 +352,7 @@
     "comprehensiveService": {
       "title": "Comprehensive Home",
       "titleHighlight": "Car Service",
-      "titleEnd": "in Dubai",
+      "titleEnd": "in UAE",
       "description": "we know that convenience matters just as much as quality when it comes to car care. That's why our home car service Sharjah is designed to give you the best of both worlds. Instead of taking time out of your schedule to drive across the city, wait in queues, & deal with the uncertainty of traditional garages, we bring the workshop directly to you. Our team handles a wide range of services. Every service is carried out by certified professionals using advanced equipment and genuine parts, so you can trust that your car is in safe hands. We've built our service model around one simple idea: you shouldn't have to choose between convenience and quality",
       "with": "with",
       "description2": "your car gets expert attention at your doorstep, and you get to carry on with your day uninterrupted.",
@@ -369,7 +369,7 @@
         "description": "Our minor car service package UAE covers the essentials. This includes oil change, filter replacements, brake checks, and fluid top-ups. These are the services that keep your car running reliably day to day. Think of it as preventive care—small steps that help avoid costly breakdowns later."
       },
       "package2": {
-        "title": "Premium Car Servicing at Home Dubai",
+        "title": "Premium Car Servicing at Home UAE",
         "description": "When you want a more detailed service, our premium car servicing at home in Sharjah offers extended checks, system diagnostics, and parts replacements where needed. We inspect your car thoroughly and provide a transparent report so you always know the condition of your vehicle."
       },
       "package3": {
@@ -514,7 +514,7 @@
       "description": "is proud to serve customers in all of UAE with our mobile car service. Our team covers key locations, ensuring timely support wherever you are:",
       "areas": {
         "area1": "Sharjah Marina",
-        "area2": "Downtown Dubai",
+        "area2": "Downtown UAE",
         "area3": "Jumeirah",
         "area4": "Business Bay",
         "area5": "Al Barsha",
@@ -550,7 +550,7 @@
     "expertTips": {
       "title": "Expert Tips & Car Care",
       "titleHighlight": "Resources For Mobile Car",
-      "titleEnd": "Service In Dubai",
+      "titleEnd": "Service In UAE",
       "description": "we don't just service your car—we guide you on how to maintain it between visits. Regular oil changes, monitoring tire pressure, and keeping an eye on warning lights can extend the life of your vehicle. We also publish resources to help car owners in Sharjah understand seasonal challenges, such as protecting engines during extreme heat or maintaining battery health in humid conditions. Our goal is to empower you with knowledge so that your car stays dependable all year.",
       "altImage": "Expert Tips & Car Care Resources"
     },
@@ -594,7 +594,7 @@
         "description": "Clear cost, honest recommendations, & detailed reports."
       },
       "item4": {
-        "title": "Coverage across Dubai",
+        "title": "Coverage across UAE",
         "description": "We reach you in multiple locations without delay."
       },
       "item5": {
@@ -611,7 +611,7 @@
       "subtitle": "Service Your Car, Wherever You Are",
       "description": "Your car deserves professional care, and you deserve peace of mind.",
       "description2": "you get both—delivered straight to your doorstep. We make sure every vehicle receives expert attention. Book your home car service in Sharjah today and let",
-      "description3": "keep you moving with confidence. We also provide pre-delivery inspection in dubai.",
+      "description3": "keep you moving with confidence. We also provide pre-delivery inspection in UAE.",
       "startsFrom": "Starts From",
       "perMonth": "per month • per year *Conditions apply",
       "limitedOffer": "Intro Limited Time Offer",
