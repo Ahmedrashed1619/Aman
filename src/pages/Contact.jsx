@@ -95,7 +95,7 @@ const Contact = () => {
                       </h3>
                       <a
                         href="mailto:Amanalnukhba@gmail.com"
-                        className="block text-sm sm:text-base text-gray-600 hover:text-green-600 transition-colors duration-300"
+                        className="block text-sm sm:text-base font-medium text-gray-600 hover:text-green-600 transition-colors duration-300"
                       >
                         {t("common.email")}
                       </a>
@@ -130,15 +130,15 @@ const Contact = () => {
                       </h3>
                       <a
                         href="tel:+971065356383"
-                        className="mb-2 block text-sm sm:text-base text-gray-600 hover:text-green-600 transition-colors duration-300"
+                        className="mb-2 block text-sm sm:text-base font-medium text-gray-600 hover:text-green-600 transition-colors duration-300"
                       >
                         {t("common.phone")}
                       </a>
                       <a
                         href="tel:+971555000315"
-                        className="block text-sm sm:text-base text-gray-600 hover:text-green-600 transition-colors duration-300"
+                        className="block text-sm sm:text-base font-medium text-gray-600 hover:text-green-600 transition-colors duration-300"
                       >
-                        (55) 500 0315
+                        {t("common.phone2")}
                       </a>
                     </div>
                   </div>
@@ -169,7 +169,7 @@ const Contact = () => {
                       <h3 className="text-base sm:text-lg md:text-xl font-semibold text-gray-900 mb-1 sm:mb-2 group-hover:text-green-600 transition-colors duration-300">
                         {t("contact.address")}
                       </h3>
-                      <p className="text-sm sm:text-base text-gray-600">
+                      <p className="text-sm sm:text-base font-medium text-gray-600">
                         {t("common.address")}
                       </p>
                     </div>
