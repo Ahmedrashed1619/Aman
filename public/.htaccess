@@ -1,6 +1,12 @@
-# Default cPanel .htaccess reset
-Options -Indexes
-RewriteEngine On
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
 
-# Allow index.php to load
-DirectoryIndex index.php index.html index.htm
+  # If the file or directory exists, use it
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+
+  # Otherwise rewrite to index.html
+  RewriteRule ^ index.html [L]
+</IfModule>
