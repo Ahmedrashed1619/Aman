@@ -132,13 +132,13 @@ const Contact = () => {
                         href="tel:+971065356383"
                         className="mb-2 block text-sm sm:text-base font-medium text-gray-600 hover:text-green-600 transition-colors duration-300"
                       >
-                        {t("common.phone")}
+                        <span dir="ltr">{t("common.phone")}</span>
                       </a>
                       <a
                         href="tel:+971555000315"
                         className="block text-sm sm:text-base font-medium text-gray-600 hover:text-green-600 transition-colors duration-300"
                       >
-                        {t("common.phone2")}
+                        <span dir="ltr">{t("common.phone2")}</span>
                       </a>
                     </div>
                   </div>
