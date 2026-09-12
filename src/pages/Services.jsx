@@ -339,10 +339,10 @@ const Services = () => {
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
+      {/* <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 md:gap-12">
-            {/* Left Section - Text Content */}
+
             <div className="order-2 lg:order-1">
               <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold text-gray-900 mb-4 sm:mb-5 leading-tight">
                 {t("services.hero.title")}{" "}
@@ -355,7 +355,6 @@ const Services = () => {
                 {t("services.hero.description")}
               </p>
 
-              {/* Features List */}
               <ul className="space-y-2 mb-4 sm:mb-5">
                 {features.map((feature, index) => (
                   <li key={index} className="flex items-start">
@@ -383,19 +382,6 @@ const Services = () => {
                 ))}
               </ul>
 
-              {/* CTA Button */}
-              {/* <div className="mb-3 sm:mb-4">
-                <Link
-                  to="/contact"
-                  className="inline-flex items-center justify-center px-4 sm:px-5 md:px-6 py-3 sm:py-3.5 md:py-4 bg-green-600 text-white text-sm sm:text-base md:text-lg font-semibold rounded-lg hover:bg-green-700 transition-colors duration-300 shadow-lg hover:shadow-xl transform hover:scale-105"
-                >
-                  <span className="uppercase tracking-wide">
-                    Book Our Service Now
-                  </span>
-                </Link>
-              </div> */}
-
-              {/* CTA Button */}
               <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 items-stretch sm:items-center mb-3 sm:mb-4">
                 <Link
                   to="/contact"
@@ -426,7 +412,6 @@ const Services = () => {
               </p>
             </div>
 
-            {/* Right Section - Image */}
             <div className="order-1 lg:order-2">
               <figure className="relative w-full">
                 <div className="relative w-full h-full min-h-[250px] sm:min-h-[300px] md:min-h-[400px] xl:min-h-[450px] rounded-lg overflow-hidden">
@@ -445,10 +430,10 @@ const Services = () => {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Professional Mobile Car Service Section */}
-      <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
+      {/* <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="text-center">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-6 sm:mb-8 leading-tight">
@@ -464,10 +449,10 @@ const Services = () => {
             </p>
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Why Customers Love Our Doorstep Mobile Car Service */}
-      <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
+      {/* <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="text-center mb-10 sm:mb-12">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-5 leading-tight">
@@ -506,13 +491,13 @@ const Services = () => {
             ))}
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Comprehensive Home Car Service in Sharjah */}
-      <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
+      {/* <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 md:gap-12">
-            {/* Text Content */}
+
             <div className="order-2 lg:order-1">
               <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-6 leading-tight">
                 {t("services.comprehensiveService.title")}{" "}
@@ -543,7 +528,6 @@ const Services = () => {
               </Link>
             </div>
 
-            {/* Image */}
             <div className="order-1 lg:order-2">
               <div className="relative w-full h-full min-h-[250px] sm:min-h-[300px] md:min-h-[400px] rounded-lg overflow-hidden">
                 <img
@@ -557,10 +541,10 @@ const Services = () => {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Our Minor Mobile Car Service Packages in UAE */}
-      <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
+      {/* <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="text-center mb-10 sm:mb-12">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-5 leading-tight">
@@ -602,7 +586,7 @@ const Services = () => {
             ))}
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Technical Vehicle Inspection Services */}
       <section className="bg-gray-50 py-6 sm:py-8 md:py-12 lg:py-16">
@@ -1214,7 +1198,7 @@ const Services = () => {
       </section>
 
       {/* Service Areas Mobile Car Service Coverage */}
-      <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
+      {/* <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="text-center mb-10 sm:mb-12">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 leading-tight">
@@ -1227,7 +1211,7 @@ const Services = () => {
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 md:gap-12">
-            {/* Left Section - Text */}
+
             <div className="order-2 lg:order-1 flex flex-col justify-between">
               <div>
                 <p className="text-[12px] sm:text-sm md:text-base text-gray-700 mb-6 sm:mb-8 leading-relaxed">
@@ -1236,33 +1220,6 @@ const Services = () => {
                   </strong>{" "}
                   {t("services.serviceAreas.description")}
                 </p>
-
-                {/* <ul className="space-y-3 sm:space-y-4 mb-6 sm:mb-8">
-                  {serviceAreas.map((area, index) => (
-                    <li key={index} className="flex items-start">
-                      <span className="flex-shrink-0 me-2 sm:me-3 mt-0.5 sm:mt-1">
-                        <svg
-                          xmlns="http://www.w3.org/2000/svg"
-                          className="w-5 h-5 sm:w-6 sm:h-6 text-green-600"
-                          viewBox="0 0 475 475"
-                        >
-                          <title>check-svg</title>
-                          <path
-                            className="fill-current"
-                            d="M396.3 257.1q-1.7-0.9-3.4-0.9-3.8 0-6.6 2.9l-18.3 18.3q-2.6 2.5-2.6 6.2v72.6q0.1 18.8-13.4 32.2-13.4 13.4-32.2 13.4h-237.6q-18.8 0-32.2-13.4-13.5-13.4-13.5-32.2v-237.6q0-18.8 13.5-32.2 13.4-13.5 32.2-13.5h237.6q6.3 0 12.8 1.8 1.7 0.5 2.6 0.5 3.7 0 6.5-2.8l14-14q3.5-3.4 2.6-8.3-0.9-4.6-5.1-6.6-15.4-7.1-33.4-7.1h-237.6q-33.9 0-58.1 24.1-24.1 24.2-24.1 58.1v237.6q0 33.9 24.1 58.1 24.2 24.1 58.1 24.1h237.6q33.9 0 58.1-24.1 24.1-24.2 24.1-58.1v-90.8q0-6-5.7-8.3z"
-                          />
-                          <path
-                            className="fill-current text-green-600"
-                            d="M467.9 93.2l-31.4-31.4q-6.8-6.8-16.2-6.8-9.5 0-16.3 6.8l-184.7 184.7-75.1-75.1q-6.9-6.8-16.3-6.8-9.4 0-16.3 6.8l-31.4 31.4q-6.8 6.9-6.8 16.3 0 9.4 6.8 16.3l122.8 122.8q6.8 6.8 16.3 6.8 9.4 0 16.2-6.8l232.4-232.4q6.9-6.9 6.9-16.3 0-9.4-6.9-16.3z"
-                          />
-                        </svg>
-                      </span>
-                      <span className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed">
-                        {area}
-                      </span>
-                    </li>
-                  ))}
-                </ul> */}
 
                 <p className="text-sm sm:text-base text-gray-700 mb-6 sm:mb-8">
                   {t("services.serviceAreas.conclusion")}
@@ -1294,7 +1251,6 @@ const Services = () => {
               </div>
             </div>
 
-            {/* Right Section - Image */}
             <div className="order-1 lg:order-2">
               <div className="relative w-full h-full min-h-[250px] sm:min-h-[300px] md:min-h-[400px] rounded-lg overflow-hidden">
                 <img
@@ -1308,10 +1264,10 @@ const Services = () => {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* How Our Home Car Service in Sharjah Process Works */}
-      <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
+      {/* <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="text-center mb-10 sm:mb-12">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-5 leading-tight">
@@ -1346,13 +1302,13 @@ const Services = () => {
             ))}
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Expert Tips & Car Care Resources */}
-      <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
+      {/* <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 md:gap-12">
-            {/* Text Content */}
+
             <div className="order-2 lg:order-1">
               <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-6 leading-tight">
                 {t("services.expertTips.title")}{" "}
@@ -1370,7 +1326,6 @@ const Services = () => {
               </p>
             </div>
 
-            {/* Image */}
             <div className="order-1 lg:order-2">
               <div className="relative w-full h-full min-h-[250px] sm:min-h-[300px] md:min-h-[400px] rounded-lg overflow-hidden">
                 <img
@@ -1384,10 +1339,10 @@ const Services = () => {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Get Zero-Stress Services at Doorstep */}
-      <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
+      {/* <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="text-center mb-10 sm:mb-12">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-5 leading-tight">
@@ -1418,10 +1373,10 @@ const Services = () => {
             ))}
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Why Choose Our Doorstep Car Servicing in UAE */}
-      <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
+      {/* <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="text-center mb-10 sm:mb-12">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-5 leading-tight">
@@ -1439,7 +1394,7 @@ const Services = () => {
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 md:gap-12">
-            {/* Image */}
+
             <div className="order-2 lg:order-1">
               <div className="relative w-full h-full min-h-[250px] sm:min-h-[300px] md:min-h-[400px] rounded-lg overflow-hidden">
                 <img
@@ -1452,7 +1407,6 @@ const Services = () => {
               </div>
             </div>
 
-            {/* Text Content */}
             <div className="order-1 lg:order-2">
               <ul className="space-y-2 sm:space-y-3 mb-5 sm:mb-6">
                 {whyChooseUs.map((item, index) => (
@@ -1488,17 +1442,14 @@ const Services = () => {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Book Your Mobile Car Service Now & Pay Later */}
-      <section className="bg-gray-50 py-6 sm:py-8 md:py-12 lg:py-16">
+      {/* <section className="bg-gray-50 py-6 sm:py-8 md:py-12 lg:py-16">
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="text-center">
             <h2 className="text-2xl sm:text-3xl md:text-4xl xl:text-5xl font-bold text-gray-900 mb-4 sm:mb-5 leading-tight">
               {t("services.bookNow.title")}{" "}
-              {/* <span className="text-green-600">
-                {t("services.bookNow.titleHighlight")}
-              </span> */}
             </h2>
             <p className="text-sm sm:text-base md:text-lg text-gray-700 mb-6 sm:mb-8 font-semibold">
               {t("services.bookNow.subtitle")}
@@ -1512,7 +1463,6 @@ const Services = () => {
               {t("services.bookNow.description3")}
             </p>
 
-            {/* Pricing */}
             <div className="mb-6 sm:mb-8">
               <p className="text-sm sm:text-base text-gray-600 mb-2">
                 {t("services.bookNow.startsFrom")}
@@ -1531,10 +1481,8 @@ const Services = () => {
               </p>
             </div>
 
-            {/* Countdown Timer */}
             <CountdownTimer />
 
-            {/* CTA Button */}
             <div className="mb-6 sm:mb-8">
               <a
                 href="tel:+971555000315"
@@ -1546,94 +1494,80 @@ const Services = () => {
               </a>
             </div>
 
-            {/* Tabby Payment */}
-            {/* <div className="flex justify-center items-center mb-6 sm:mb-8">
-              <div className="flex items-center gap-1 sm:gap-2 text-sm sm:text-base">
-                <span className="bg-green-600 text-white font-bold p-2 sm:p-3 rounded-lg">
-                  tabby
-                </span>
-                <span className="text-gray-700">
-                  {t("services.bookNow.tabby")}{" "}
-                  <span className="font-bold">
-                    {t("services.bookNow.tabbyBold")}
-                  </span>
-                </span>
-              </div>
-            </div> */}
           </div>
         </div>
-      </section>
+      </section> */}
     </div>
   );
 };
 
 // Countdown Timer Component
-const CountdownTimer = () => {
-  const { t } = useLanguage();
-  const [timeLeft, setTimeLeft] = useState({
-    days: 3,
-    hours: 6,
-    minutes: 59,
-    seconds: 1,
-  });
+// const CountdownTimer = () => {
+//   const { t } = useLanguage();
+//   const [timeLeft, setTimeLeft] = useState({
+//     days: 3,
+//     hours: 6,
+//     minutes: 59,
+//     seconds: 1,
+//   });
 
-  useEffect(() => {
-    const countDownDate = new Date().getTime() + 4 * 24 * 60 * 60 * 1000; // 4 days
+//   useEffect(() => {
+//     const countDownDate = new Date().getTime() + 4 * 24 * 60 * 60 * 1000; // 4 days
 
-    const interval = setInterval(() => {
-      const now = new Date().getTime();
-      const distance = countDownDate - now;
+//     const interval = setInterval(() => {
+//       const now = new Date().getTime();
+//       const distance = countDownDate - now;
 
-      if (distance < 0) {
-        // Reset for another 4 days
-        const newCountDownDate = new Date().getTime() + 4 * 24 * 60 * 60 * 1000;
-        setTimeLeft({
-          days: Math.floor((newCountDownDate - now) / (1000 * 60 * 60 * 24)),
-          hours: Math.floor(
-            ((newCountDownDate - now) % (1000 * 60 * 60 * 24)) /
-              (1000 * 60 * 60)
-          ),
-          minutes: Math.floor(
-            ((newCountDownDate - now) % (1000 * 60 * 60)) / (1000 * 60)
-          ),
-          seconds: Math.floor(((newCountDownDate - now) % (1000 * 60)) / 1000),
-        });
-      } else {
-        setTimeLeft({
-          days: Math.floor(distance / (1000 * 60 * 60 * 24)),
-          hours: Math.floor(
-            (distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)
-          ),
-          minutes: Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60)),
-          seconds: Math.floor((distance % (1000 * 60)) / 1000),
-        });
-      }
-    }, 1000);
+//       if (distance < 0) {
+//         // Reset for another 4 days
+//         const newCountDownDate = new Date().getTime() + 4 * 24 * 60 * 60 * 1000;
+//         setTimeLeft({
+//           days: Math.floor((newCountDownDate - now) / (1000 * 60 * 60 * 24)),
+//           hours: Math.floor(
+//             ((newCountDownDate - now) % (1000 * 60 * 60 * 24)) /
+//               (1000 * 60 * 60)
+//           ),
+//           minutes: Math.floor(
+//             ((newCountDownDate - now) % (1000 * 60 * 60)) / (1000 * 60)
+//           ),
+//           seconds: Math.floor(((newCountDownDate - now) % (1000 * 60)) / 1000),
+//         });
+//       } else {
+//         setTimeLeft({
+//           days: Math.floor(distance / (1000 * 60 * 60 * 24)),
+//           hours: Math.floor(
+//             (distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)
+//           ),
+//           minutes: Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60)),
+//           seconds: Math.floor((distance % (1000 * 60)) / 1000),
+//         });
+//       }
+//     }, 1000);
 
-    return () => clearInterval(interval);
-  }, []);
+//     return () => clearInterval(interval);
+//   }, []);
 
-  return (
-    <div className="mb-6 sm:mb-8">
-      <p className="text-sm sm:text-base font-semibold text-gray-900 mb-3 sm:mb-4">
-        {t("services.bookNow.limitedOffer")}
-      </p>
-      <div className="flex items-center justify-center gap-2 sm:gap-3">
-        <span className="bg-black text-white px-3 sm:px-4 py-2 rounded-lg text-sm sm:text-base font-bold">
-          {timeLeft.days} {t("services.bookNow.days")}
-        </span>
-        <span className="bg-white text-black px-3 sm:px-4 py-2 rounded-lg text-sm sm:text-base font-bold border border-gray-300">
-          {timeLeft.hours} {t("services.bookNow.hrs")}
-        </span>
-        <span className="bg-white text-black px-3 sm:px-4 py-2 rounded-lg text-sm sm:text-base font-bold border border-gray-300">
-          {timeLeft.minutes} {t("services.bookNow.min")}
-        </span>
-        <span className="bg-white text-black px-3 sm:px-4 py-2 rounded-lg text-sm sm:text-base font-bold border border-gray-300">
-          {timeLeft.seconds} {t("services.bookNow.sec")}
-        </span>
-      </div>
-    </div>
-  );
-};
+//   return (
+//     <div className="mb-6 sm:mb-8">
+//       <p className="text-sm sm:text-base font-semibold text-gray-900 mb-3 sm:mb-4">
+//         {t("services.bookNow.limitedOffer")}
+//       </p>
+//       <div className="flex items-center justify-center gap-2 sm:gap-3">
+//         <span className="bg-black text-white px-3 sm:px-4 py-2 rounded-lg text-sm sm:text-base font-bold">
+//           {timeLeft.days} {t("services.bookNow.days")}
+//         </span>
+//         <span className="bg-white text-black px-3 sm:px-4 py-2 rounded-lg text-sm sm:text-base font-bold border border-gray-300">
+//           {timeLeft.hours} {t("services.bookNow.hrs")}
+//         </span>
+//         <span className="bg-white text-black px-3 sm:px-4 py-2 rounded-lg text-sm sm:text-base font-bold border border-gray-300">
+//           {timeLeft.minutes} {t("services.bookNow.min")}
+//         </span>
+//         <span className="bg-white text-black px-3 sm:px-4 py-2 rounded-lg text-sm sm:text-base font-bold border border-gray-300">
+//           {timeLeft.seconds} {t("services.bookNow.sec")}
+//         </span>
+//       </div>
+//     </div>
+//   );
+// };
 
 export default Services;

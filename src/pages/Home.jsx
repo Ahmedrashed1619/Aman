@@ -544,7 +544,7 @@ const Home = () => {
       </section>
 
       {/* Mobile Car Inspection Service Section */}
-      <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
+      {/* <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="mb-8 sm:mb-10 md:mb-12 text-center">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-5 leading-tight">
@@ -561,7 +561,7 @@ const Home = () => {
 
           <div className="relative">
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8 sm:gap-10 md:gap-12">
-              {/* Convenient */}
+
               <div className="relative flex flex-col items-center text-center">
                 <div className="w-24 h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 mb-4 sm:mb-6 flex items-center justify-center">
                   <img
@@ -579,7 +579,6 @@ const Home = () => {
                 </p>
               </div>
 
-              {/* Comprehensive Check */}
               <div className="relative flex flex-col items-center text-center">
                 <div className="w-24 h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 mb-4 sm:mb-6 flex items-center justify-center">
                   <img
@@ -597,7 +596,6 @@ const Home = () => {
                 </p>
               </div>
 
-              {/* Fast Service */}
               <div className="relative flex flex-col items-center text-center">
                 <div className="w-24 h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 mb-4 sm:mb-6 flex items-center justify-center">
                   <img
@@ -616,7 +614,6 @@ const Home = () => {
               </div>
             </div>
 
-            {/* CTA Button */}
             <div className="text-center mt-10 sm:mt-12 md:mt-16">
               <Link
                 to="/contact"
@@ -642,7 +639,7 @@ const Home = () => {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Book Car PPI Service Section */}
       <section className="bg-gray-50 py-6 sm:py-8 md:py-12 lg:py-16">
@@ -707,7 +704,7 @@ const Home = () => {
       </section>
 
       {/* Benefits of Mobile Car Inspections Section */}
-      <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
+      {/* <section className="bg-white py-6 sm:py-8 md:py-12 lg:py-16">
         <div className="container 2xl:max-w-7xl xl:max-w-6xl lg:max-w-5xl md:max-w-4xl sm:max-w-2xl max-w-[90%] mx-auto px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="text-center mb-10 sm:mb-12 md:mb-16">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-3 sm:mb-4 leading-tight">
@@ -720,7 +717,7 @@ const Home = () => {
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 sm:gap-8">
-            {/* Card 1 */}
+
             <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-lg hover:border-gray-300 transition-all duration-300">
               <div className="flex flex-col items-center text-center">
                 <div className="w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 mb-4 flex items-center justify-center">
@@ -740,7 +737,6 @@ const Home = () => {
               </div>
             </div>
 
-            {/* Card 2 */}
             <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-lg hover:border-gray-300 transition-all duration-300">
               <div className="flex flex-col items-center text-center">
                 <div className="w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 mb-4 flex items-center justify-center">
@@ -760,7 +756,6 @@ const Home = () => {
               </div>
             </div>
 
-            {/* Card 3 */}
             <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-lg hover:border-gray-300 transition-all duration-300">
               <div className="flex flex-col items-center text-center">
                 <div className="w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 mb-4 flex items-center justify-center">
@@ -780,7 +775,6 @@ const Home = () => {
               </div>
             </div>
 
-            {/* Card 4 */}
             <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-lg hover:border-gray-300 transition-all duration-300">
               <div className="flex flex-col items-center text-center">
                 <div className="w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 mb-4 flex items-center justify-center">
@@ -800,7 +794,6 @@ const Home = () => {
               </div>
             </div>
 
-            {/* Card 5 */}
             <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-lg hover:border-gray-300 transition-all duration-300 sm:col-span-2 md:col-span-1">
               <div className="flex flex-col items-center text-center">
                 <div className="w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 mb-4 flex items-center justify-center">
@@ -820,7 +813,6 @@ const Home = () => {
               </div>
             </div>
 
-            {/* Card 6 */}
             <div className="bg-white p-6 sm:p-8 rounded-lg border border-gray-200 shadow-sm hover:shadow-lg hover:border-gray-300 transition-all duration-300 sm:col-span-2 md:col-span-1">
               <div className="flex flex-col items-center text-center">
                 <div className="w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 mb-4 flex items-center justify-center">
@@ -841,7 +833,7 @@ const Home = () => {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* How Does Pre-Purchase Car Inspection Work Section */}
       <section className="bg-gray-50 py-6 sm:py-8 md:py-12 lg:py-16">
